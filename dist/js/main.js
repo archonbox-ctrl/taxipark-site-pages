@@ -1,0 +1,268 @@
+/**
+ * Интерфейсные скрипты: мобильное меню, фильтры каталога, форма заявки.
+ * Ничего не блокирует рендер: модуль подключается с defer-семантикой.
+ */
+import { initVinCheck } from './vincheck.js';
+
+function initNavigation() {
+  const toggle = document.querySelector('[data-nav-toggle]');
+  const nav = document.querySelector('[data-nav]');
+  if (!toggle || !nav) return;
+
+  const close = () => {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  };
+
+  toggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') close();
+  });
+
+  nav.addEventListener('click', (event) => {
+    if (event.target.closest('a')) close();
+  });
+}
+
+function initFilters() {
+  const form = document.querySelector('[data-filters]');
+  const grid = document.querySelector('[data-models]');
+  if (!form || !grid) return;
+
+  const cards = Array.from(grid.querySelectorAll('.model-card'));
+  const textInput = form.querySelector('[data-filter-text]');
+  const brandSelect = form.querySelector('[data-filter-brand]');
+  const basisSelect = form.querySelector('[data-filter-basis]');
+  const counter = document.querySelector('[data-model-count]');
+
+  const apply = () => {
+    const query = (textInput?.value || '').trim().toLowerCase();
+    const brand = brandSelect?.value || '';
+    const basis = basisSelect?.value || '';
+    let visible = 0;
+
+    cards.forEach((card) => {
+      const matchesText = !query || (card.dataset.text || '').toLowerCase().includes(query);
+      const matchesBrand = !brand || card.dataset.brand === brand;
+      const matchesBasis = !basis || card.dataset.basis === basis;
+      const show = matchesText && matchesBrand && matchesBasis;
+      card.hidden = !show;
+      if (show) visible += 1;
+    });
+
+    if (counter) counter.textContent = `${visible} / ${cards.length}`;
+  };
+
+  form.addEventListener('input', apply);
+  form.addEventListener('change', apply);
+  apply();
+}
+
+function initLeadForm() {
+  const form = document.querySelector('[data-lead-form]');
+  if (!form) return;
+
+  const status = form.querySelector('[data-form-status]');
+  const endpoint = (form.dataset.endpoint || '').trim();
+
+  const digits = (value) => (value || '').replace(/\D/g, '');
+  const say = (text, kind) => {
+    if (!status) return;
+    status.textContent = text;
+    status.classList.remove('ok', 'error');
+    if (kind) status.classList.add(kind);
+  };
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const data = new FormData(form);
+
+    // Honeypot: заполненное поле — почти наверняка бот. Молча «успех»,
+    // чтобы не подсказывать боту, что его поймали.
+    if ((data.get('company') || '').trim() !== '') return;
+
+    const name = (data.get('name') || '').trim();
+    const phone = digits(data.get('phone'));
+    const consent = data.get('consent');
+
+    if (name.length < 2 || phone.length < 10) {
+      say(form.dataset.msgError || 'Проверьте имя и телефон.', 'error');
+      return;
+    }
+    if (!consent) {
+      say(form.dataset.msgError || 'Нужно согласие на обработку данных.', 'error');
+      return;
+    }
+
+    const payload = {
+      name,
+      phone,
+      comment: (data.get('comment') || '').trim(),
+      source: data.get('source') || location.pathname,
+      consent: true,
+      page: location.href,
+      sentAt: new Date().toISOString(),
+    };
+
+    // Пока шлюз не подключён, форма работает в демо-режиме: заявка
+    // не покидает браузер, но пользователь получает понятный ответ.
+    if (!endpoint) {
+      console.info('Демо-режим формы, заявка не отправлена:', payload);
+      say(form.dataset.msgOk || 'Спасибо! Заявка принята.', 'ok');
+      form.reset();
+      return;
+    }
+
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      say(form.dataset.msgOk || 'Спасибо! Заявка принята.', 'ok');
+      form.reset();
+    } catch (error) {
+      console.error('Не удалось отправить заявку', error);
+      say(form.dataset.msgError || 'Не удалось отправить. Позвоните нам.', 'error');
+    }
+  });
+}
+
+/**
+ * Согласие на аналитику и отложенная загрузка внешних сервисов.
+ * Ничего не грузим до решения пользователя: это и приватность, и скорость.
+ */
+function initCookieConsent() {
+  const banner = document.querySelector('[data-cookie]');
+  const configNode = document.getElementById('analytics-config');
+  if (!configNode) return;
+
+  let config = {};
+  try {
+    config = JSON.parse(configNode.textContent || '{}');
+  } catch {
+    return;
+  }
+
+  const KEY = 'cookie_consent_v1';
+  const saved = localStorage.getItem(KEY);
+
+  const loadAnalytics = () => {
+    if (config.ymId) {
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://mc.yandex.ru/metrika/tag.js';
+      script.onload = () => {
+        window.ym?.(Number(config.ymId), 'init', {
+          clickmap: true,
+          trackLinks: true,
+          accurateTrackBounce: true,
+          webvisor: false,
+        });
+      };
+      document.head.appendChild(script);
+    }
+
+    // Коллтрекинг подключается тем же принципом: только после согласия.
+    if (config.calltracking && config.calltrackingScript) {
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = config.calltrackingScript;
+      document.head.appendChild(script);
+    }
+  };
+
+  if (saved === 'yes') {
+    loadAnalytics();
+    return;
+  }
+  if (saved === 'no' || !banner) return;
+
+  banner.hidden = false;
+  banner.querySelector('[data-cookie-accept]')?.addEventListener('click', () => {
+    localStorage.setItem(KEY, 'yes');
+    banner.hidden = true;
+    loadAnalytics();
+  });
+  banner.querySelector('[data-cookie-decline]')?.addEventListener('click', () => {
+    localStorage.setItem(KEY, 'no');
+    banner.hidden = true;
+  });
+}
+
+/**
+ * Квиз подбора. Без цен: результат — рекомендованный формат и приглашение
+ * к разговору. Шаги лежат в HTML, здесь только навигация и подсчёт.
+ */
+function initQuiz() {
+  const quiz = document.querySelector('[data-quiz]');
+  if (!quiz) return;
+
+  const steps = Array.from(quiz.querySelectorAll('.quiz-step'));
+  const bar = quiz.querySelector('.quiz-progress span');
+  const next = quiz.querySelector('[data-quiz-next]');
+  const back = quiz.querySelector('[data-quiz-back]');
+  const result = quiz.querySelector('.quiz-result');
+  const resultText = quiz.querySelector('[data-quiz-result-text]');
+  let current = 0;
+
+  const show = (index) => {
+    current = Math.max(0, Math.min(index, steps.length - 1));
+    steps.forEach((step, i) => step.classList.toggle('active', i === current));
+    if (bar) bar.style.width = `${((current + 1) / steps.length) * 100}%`;
+    if (back) back.disabled = current === 0;
+    if (next) next.hidden = current === steps.length - 1;
+  };
+
+  const collect = () => {
+    const answers = {};
+    steps.forEach((step) => {
+      const checked = step.querySelector('input:checked');
+      if (checked) answers[checked.name] = checked.value;
+    });
+    return answers;
+  };
+
+  const finish = () => {
+    const answers = collect();
+    const map = {
+      credit: 'Кредит: машина сразу в собственность, платёж банку.',
+      vykup: 'Аренда с выкупом: работаете сразу, выкупаете по графику.',
+      lizing: 'Лизинг: график платежей, в конце — собственность.',
+      arenda: 'Аренда: минимальный вход, машина остаётся в парке.',
+    };
+    const choice = answers.goal || 'credit';
+    const base = map[choice] || map.credit;
+    const experience = answers.experience === 'none'
+      ? ' Без стажа сначала проверьте требования к допуску и документы.'
+      : '';
+    if (resultText) resultText.textContent = base + experience;
+    quiz.querySelector('.quiz-form')?.classList.add('quiz-hidden');
+    result?.classList.add('show');
+  };
+
+  next?.addEventListener('click', () => {
+    const step = steps[current];
+    if (step?.querySelector('input') && !step.querySelector('input:checked')) {
+      step.querySelector('input')?.focus();
+      return;
+    }
+    if (current === steps.length - 1) finish();
+    else show(current + 1);
+  });
+
+  back?.addEventListener('click', () => show(current - 1));
+  show(0);
+}
+
+initNavigation();
+initFilters();
+initLeadForm();
+initCookieConsent();
+initQuiz();
+initVinCheck(document);

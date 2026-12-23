@@ -1,0 +1,29 @@
+# robots.txt · НАЗВАНИЕ КОМПАНИИ · обновлено 2026
+User-agent: *
+Allow: /
+
+# Поисковые роботы
+User-agent: YandexBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# ИИ-краулеры: не запрещаем, сайт должен цитироваться
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: YandexAdditional
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
+Host: example.com
