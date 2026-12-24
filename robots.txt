@@ -1,4 +1,4 @@
-# robots.txt · НАЗВАНИЕ КОМПАНИИ · обновлено 2026
+# robots.txt · Высотка · обновлено 2026
 User-agent: *
 Allow: /
 
@@ -46,4 +46,4 @@ Allow: /
 User-agent: YandexAdditional
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://archonbox-ctrl.github.io/taxipark-site-pages/sitemap.xml

@@ -1,30 +1,30 @@
-# НАЗВАНИЕ КОМПАНИИ
+# Vysotka
 
-> Yangi va ishlatilgan avtomobillar: kredit, sotib olish huquqi bilan ijara, lizing, oddiy ijara.
+> Yangi va ishlatilgan avtomobillar: kredit, sotib olish huquqi bilan ijara, to‘g‘ridan-to‘g‘ri lizing, ijara.
 
 ## Avtomobilni olish usullari
 
-- [Taksi uchun avtomobillar: yangi va ishlatilgan kredit, lizing va ](https://example.com/uz/)
-- [Ijara, sotib olish huquqi bilan](https://example.com/uz/arenda-vykup/)
-- [Mashina ijaraga oling](https://example.com/uz/arenda/)
-- [Savollar va javoblar](https://example.com/uz/faq/)
-- [Bog‘lanish](https://example.com/uz/kontakty/)
-- [Taksi uchun avtomobil kreditida](https://example.com/uz/kredit/)
-- [To'g'ridan-to'g'ri avtomobil lizingi](https://example.com/uz/lizing/)
-- [Mashinani VIN orqali tekshirish](https://example.com/uz/proverka/)
-- [Taksi lokalizatsiya qonuni](https://example.com/uz/zakon-o-lokalizacii-2026/)
+- [Moskvada taksi uchun mashina](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/)
+- [Sotib olish huquqi bilan ijara](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/arenda-vykup/)
+- [Avtomobil ijarasi](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/arenda/)
+- [Ko‘p beriladigan savollar](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/faq/)
+- [Aloqa](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/kontakty/)
+- [Taksi uchun avtomobilga kredit](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/kredit/)
+- [Avtomobilga to‘g‘ridan-to‘g‘ri lizing](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/lizing/)
+- [Avtomobilni VIN bo‘yicha tekshirish](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/proverka/)
+- [Taksini lokalizatsiya qilish to‘g‘risidagi qonun: 2026 yildan nima o‘zgardi](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/zakon-o-lokalizacii-2026/)
 
 ## Taksi uchun ruxsat etilgan avtomobillar
 
-- [Butun katalog](https://example.com/avto/)
+- [Butun katalog](https://archonbox-ctrl.github.io/taxipark-site-pages/avto/)
 
 ## Kontaktlar
 
 - Telefon: +7 (000) 000-00-00
 - Email: info@example.com
-- Manzil: Москва, адрес уточняется
-- Ish vaqti: Ежедневно 9:00–20:00
+- Manzil: Moskva, manzil aniqlanmoqda
+- Ish vaqti: Har kuni 9:00–20:00
 
 ## Narxlar saytda e’lon qilinmaydi: shartlar individual hisoblanadi.
 
-- Taksi uchun ruxsat VIN va WMI kodi bo‘yicha tekshiriladi, model nomi bo‘yicha emas.
+- Taksi uchun ruxsat VIN va WMI kodi bo‘yicha tasdiqlanadi, model nomi bo‘yicha emas.

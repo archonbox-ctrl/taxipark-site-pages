@@ -1,22 +1,22 @@
-# НАЗВАНИЕ КОМПАНИИ
+# Высотка
 
 > Новые и б/у автомобили: кредит, аренда с правом выкупа, прямой лизинг, аренда.
 
 ## Способы получить автомобиль
 
-- [Автомобили для такси: новые и б/у в кредит, лизинг и аренду](https://example.com/)
-- [Аренда с правом выкупа](https://example.com/arenda-s-vykupom/)
-- [Аренда автомобиля](https://example.com/arenda/)
-- [Частые вопросы](https://example.com/faq/)
-- [Контакты](https://example.com/kontakty/)
-- [Кредит на автомобиль для такси](https://example.com/kredit/)
-- [Прямой лизинг на автомобиль](https://example.com/lizing/)
-- [Проверка автомобиля по VIN](https://example.com/proverka/)
-- [Закон о локализации такси: что изменилось с 2026 года](https://example.com/zakon-o-lokalizacii-2026/)
+- [Машина под такси в Москве](https://archonbox-ctrl.github.io/taxipark-site-pages/)
+- [Аренда с правом выкупа](https://archonbox-ctrl.github.io/taxipark-site-pages/arenda-s-vykupom/)
+- [Аренда автомобиля](https://archonbox-ctrl.github.io/taxipark-site-pages/arenda/)
+- [Частые вопросы](https://archonbox-ctrl.github.io/taxipark-site-pages/faq/)
+- [Контакты](https://archonbox-ctrl.github.io/taxipark-site-pages/kontakty/)
+- [Кредит на автомобиль для такси](https://archonbox-ctrl.github.io/taxipark-site-pages/kredit/)
+- [Прямой лизинг на автомобиль](https://archonbox-ctrl.github.io/taxipark-site-pages/lizing/)
+- [Проверка автомобиля по VIN](https://archonbox-ctrl.github.io/taxipark-site-pages/proverka/)
+- [Закон о локализации такси: что изменилось с 2026 года](https://archonbox-ctrl.github.io/taxipark-site-pages/zakon-o-lokalizacii-2026/)
 
 ## Автомобили, допущенные в такси
 
-- [Весь каталог](https://example.com/avto/)
+- [Весь каталог](https://archonbox-ctrl.github.io/taxipark-site-pages/avto/)
 
 ## Контакты
 

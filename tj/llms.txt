@@ -1,29 +1,29 @@
-# НАЗВАНИЕ КОМПАНИИ
+# Высотка
 
-> Мошинҳои нав ва истифодашуда: кредит, иҷора бо ҳуқуқи харид, лизинг, иҷораи оддӣ.
+> Мошинҳои нав ва истифодашуда: кредит, иҷора бо ҳуқуқи харид, лизинги мустақим, иҷора.
 
 ## Роҳҳои гирифтани мошин
 
-- [Cars for taxi: new and used on credit, leasing and rent](https://example.com/tj/)
-- [Rent with option to buy](https://example.com/tj/arenda-vykup/)
-- [Rent a car](https://example.com/tj/arenda/)
-- [Саволҳо ва ҷавобҳо](https://example.com/tj/faq/)
-- [Тамос](https://example.com/tj/kontakty/)
-- [Мошин барои таксӣ дар кредит](https://example.com/tj/kredit/)
-- [Direct car leasing](https://example.com/tj/lizing/)
-- [Checking a car by VIN](https://example.com/tj/proverka/)
-- [Қонуни локализатсияи таксӣ](https://example.com/tj/zakon-o-lokalizacii-2026/)
+- [Мошин барои таксӣ дар Москва](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/)
+- [Иҷора бо ҳуқуқи харид](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/arenda-vykup/)
+- [Иҷораи мошин](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/arenda/)
+- [Саволҳои зуд-зуд](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/faq/)
+- [Тамос](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/kontakty/)
+- [Кредит барои мошини таксӣ](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/kredit/)
+- [Лизинги мустақими мошин](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/lizing/)
+- [Санҷиши мошин аз рӯи VIN](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/proverka/)
+- [Қонун дар бораи локализатсияи таксӣ: аз соли 2026 чӣ тағйир ёфт](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/zakon-o-lokalizacii-2026/)
 
 ## Мошинҳое, ки барои таксӣ иҷозат дода шудаанд
 
-- [Тамоми каталог](https://example.com/avto/)
+- [Тамоми каталог](https://archonbox-ctrl.github.io/taxipark-site-pages/avto/)
 
 ## Тамос
 
 - Телефон: +7 (000) 000-00-00
 - Email: info@example.com
-- Суроға: Москва, адрес уточняется
-- Вақти кор: Ежедневно 9:00–20:00
+- Суроға: Москва, суроға дақиқ мешавад
+- Вақти кор: Ҳар рӯз 9:00–20:00
 
 ## Нархҳо дар сайт нашр намешаванд: шартҳо инфиродӣ ҳисоб мешаванд.
 

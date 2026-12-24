@@ -1,133 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Блог — НАЗВАНИЕ КОМПАНИИ</title>
-    <link>https://example.com/blog/</link>
+    <title>Блог — Высотка</title>
+    <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/</link>
     <description>Статьи про автомобили для такси: локализация, документы, форматы покупки.</description>
     <language>ru-RU</language>
     <item>
       <title>Как купить б/у автомобиль для такси</title>
-      <link>https://example.com/blog/avto-b-u-proverka/</link>
-      <guid>https://example.com/blog/avto-b-u-proverka/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/avto-b-u-proverka/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/avto-b-u-proverka/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Чек-лист проверки б/у машины перед покупкой для работы в такси: VIN, WMI, история реестра, модификация.</description>
     </item>
     <item>
       <title>Четыре способа получить автомобиль для такси</title>
-      <link>https://example.com/blog/chetyre-formata/</link>
-      <guid>https://example.com/blog/chetyre-formata/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/chetyre-formata/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/chetyre-formata/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Кредит, аренда с выкупом, прямой лизинг и аренда без выкупа: сравнение условий без публикации цен.</description>
     </item>
     <item>
       <title>Такси в 2027 году: что меняется с 1 января</title>
-      <link>https://example.com/blog/chto-menyaetsya-2027/</link>
-      <guid>https://example.com/blog/chto-menyaetsya-2027/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/chto-menyaetsya-2027/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/chto-menyaetsya-2027/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Закон о локализации такси 2027: баллы растут с 3200 до 3500, с 2028 года — до 3700, электромобили 1500, отсрочки по регионам.</description>
     </item>
     <item>
       <title>Какие документы нужны для кредита на такси</title>
-      <link>https://example.com/blog/dokumenty-dlya-kredita/</link>
-      <guid>https://example.com/blog/dokumenty-dlya-kredita/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/dokumenty-dlya-kredita/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/dokumenty-dlya-kredita/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Список документов на кредит автомобиля для работы в такси: паспорт, водительское удостоверение, справка о доходах, данные авто.</description>
     </item>
     <item>
       <title>Электромобиль в такси: локализация и выгода</title>
-      <link>https://example.com/blog/elektromobili-v-taksi/</link>
-      <guid>https://example.com/blog/elektromobili-v-taksi/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/elektromobili-v-taksi/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/elektromobili-v-taksi/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Электромобили в такси: порог локализации 1500 баллов, зарядка, обслуживание, какие модели подходят.</description>
     </item>
     <item>
-      <title>Иностранные водительские права для работы в такси</title>
-      <link>https://example.com/blog/inostrannye-prava/</link>
-      <guid>https://example.com/blog/inostrannye-prava/</guid>
-      <pubDate>2026-12-23</pubDate>
-      <description>Можно ли работать в такси с иностранными правами, нужна ли замена, где оформить патент.</description>
+      <title>Иностранные права для работы в такси в Москве</title>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/inostrannye-prava/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/inostrannye-prava/</guid>
+      <pubDate>2026-12-25</pubDate>
+      <description>Кому можно работать в такси по своим правам, кому нужны российские, что меняется для иностранцев в Москве с 2027 года.</description>
     </item>
     <item>
       <title>Как читать перечень Минпромторга для такси</title>
-      <link>https://example.com/blog/kak-chitat-perechen/</link>
-      <guid>https://example.com/blog/kak-chitat-perechen/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/kak-chitat-perechen/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/kak-chitat-perechen/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Пошаговая инструкция: как использовать перечень моделей Минпромторга с кодами WMI и ГИСП.</description>
     </item>
     <item>
       <title>Как проверить автомобиль по VIN перед покупкой для такси</title>
-      <link>https://example.com/blog/kak-proverit-avto-po-vin/</link>
-      <guid>https://example.com/blog/kak-proverit-avto-po-vin/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/kak-proverit-avto-po-vin/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/kak-proverit-avto-po-vin/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Инструкция по проверке VIN и кода WMI: где искать код, как сверять с перечнем и что делать, если модель не найдена.</description>
     </item>
     <item>
       <title>Квота самозанятых в такси: 25% мест</title>
-      <link>https://example.com/blog/kvota-samozanyatym/</link>
-      <guid>https://example.com/blog/kvota-samozanyatym/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/kvota-samozanyatym/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/kvota-samozanyatym/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Квота для самозанятых водителей: условия, кто может получить место в региональном реестре без локализации.</description>
     </item>
     <item>
       <title>Лицензия на такси: что нужно знать в 2026</title>
-      <link>https://example.com/blog/licenziya-taksi/</link>
-      <guid>https://example.com/blog/licenziya-taksi/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/licenziya-taksi/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/licenziya-taksi/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Лицензия на такси: кто выдаёт, какие документы нужны, связь с реестром и законом 580-ФЗ.</description>
     </item>
     <item>
       <title>Маркировка интернет-рекламы для таксопарка</title>
-      <link>https://example.com/blog/markirovka-reklamy/</link>
-      <guid>https://example.com/blog/markirovka-reklamy/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/markirovka-reklamy/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/markirovka-reklamy/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Маркировка интернет-рекламы по 38-ФЗ: ОРД, токен ERID, отчётность и штрафы за нарушение.</description>
     </item>
     <item>
       <title>ОСАГО и ОСГОП для такси</title>
-      <link>https://example.com/blog/osago-osgop/</link>
-      <guid>https://example.com/blog/osago-osgop/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/osago-osgop/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/osago-osgop/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>ОСАГО и ОСГОП для такси: какая страховка нужна, где оформить, чем они отличаются.</description>
     </item>
     <item>
       <title>Такси после блокировки: что делать водителю</title>
-      <link>https://example.com/blog/posle-blokirovki/</link>
-      <guid>https://example.com/blog/posle-blokirovki/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/posle-blokirovki/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/posle-blokirovki/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Разбираем причины блокировки в такси, сроки и порядок возврата на линию.</description>
     </item>
     <item>
       <title>Споры при покупке автомобиля для такси</title>
-      <link>https://example.com/blog/spory-po-avto/</link>
-      <guid>https://example.com/blog/spory-po-avto/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/spory-po-avto/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/spory-po-avto/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Частые споры при покупке авто для такси: неверный VIN, отсутствие в реестре, скрытые дефекты, как защитить себя.</description>
     </item>
     <item>
       <title>Спрос на такси по городам России</title>
-      <link>https://example.com/blog/spox-po-gorodom/</link>
-      <guid>https://example.com/blog/spox-po-gorodom/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/spox-po-gorodom/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/spox-po-gorodom/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Обзор спроса на такси по регионам: Москва, Петербург, миллионники, где проще найти заказы и сдать машину.</description>
     </item>
     <item>
       <title>Такси с 2026 года: что изменилось для водителей и парков</title>
-      <link>https://example.com/blog/taksi-s-2026-goda-chto-menyaetsya/</link>
-      <guid>https://example.com/blog/taksi-s-2026-goda-chto-menyaetsya/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/taksi-s-2026-goda-chto-menyaetsya/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/taksi-s-2026-goda-chto-menyaetsya/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Закон о локализации такси: баллы, перечень Минпромторга, отсрочки по регионам, квота самозанятых и проверка VIN.</description>
     </item>
     <item>
       <title>Техническая сверка автомобиля для такси</title>
-      <link>https://example.com/blog/tekhnicheskaya-sverka/</link>
-      <guid>https://example.com/blog/tekhnicheskaya-sverka/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/tekhnicheskaya-sverka/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/tekhnicheskaya-sverka/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Техническая сверка машины перед работой в такси: что проверяют, где пройти, какие документы нужны.</description>
     </item>
     <item>
       <title>WMI и перечень Минпромторга: как проверить автомобиль</title>
-      <link>https://example.com/blog/wmi-i-perechen/</link>
-      <guid>https://example.com/blog/wmi-i-perechen/</guid>
+      <link>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/wmi-i-perechen/</link>
+      <guid>https://archonbox-ctrl.github.io/taxipark-site-pages/blog/wmi-i-perechen/</guid>
       <pubDate>2026-12-23</pubDate>
       <description>Что такое WMI, как найти код в VIN и как использовать перечень Минпромторга для проверки автомобиля под такси.</description>
     </item>

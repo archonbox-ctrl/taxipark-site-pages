@@ -290,17 +290,10 @@ function initQuiz() {
 
   const finish = () => {
     const answers = collect();
-    const map = {
-      credit: 'Кредит: машина сразу в собственность, платёж банку.',
-      vykup: 'Аренда с выкупом: работаете сразу, выкупаете по графику.',
-      lizing: 'Лизинг: график платежей, в конце — собственность.',
-      arenda: 'Аренда: минимальный вход, машина остаётся в парке.',
-    };
+    // Тексты результата приходят из шаблона на языке страницы.
     const choice = answers.goal || 'credit';
-    const base = map[choice] || map.credit;
-    const experience = answers.experience === 'none'
-      ? ' Без стажа сначала проверьте требования к допуску и документы.'
-      : '';
+    const base = result?.dataset[choice] || result?.dataset.credit || '';
+    const experience = answers.experience && answers.experience !== 'more3' ? result?.dataset.exp || '' : '';
     if (resultText) resultText.textContent = base + experience;
     quiz.querySelector('.quiz-form')?.classList.add('quiz-hidden');
     result?.classList.add('show');
@@ -321,15 +314,109 @@ function initQuiz() {
   show(0);
 }
 
-function initReveal() {
-  document.documentElement.classList.add('js');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) entry.target.classList.add('revealed');
-    });
-  }, { rootMargin: '0px 0px -80px 0px', threshold: 0.05 });
-  document.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el));
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function initLenis() {
+  if (prefersReducedMotion || typeof window.Lenis !== 'function') return;
+  const lenis = new window.Lenis({
+    duration: 1.15,
+    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    smoothWheel: true,
+    wheelMultiplier: 0.95,
+  });
+  function raf(time) {
+    lenis.raf(time);
+    requestAnimationFrame(raf);
+  }
+  requestAnimationFrame(raf);
+
+  // Якорные ссылки ведём через Lenis, чтобы не было рывка.
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    const id = link.getAttribute('href');
+    if (!id || id === '#') return;
+    const target = document.querySelector(id);
+    if (!target) return;
+    event.preventDefault();
+    lenis.scrollTo(target, { offset: -84 });
+  });
 }
+
+function initCounters() {
+  const nodes = Array.from(document.querySelectorAll('[data-count]'));
+  if (!nodes.length) return;
+  if (prefersReducedMotion) {
+    nodes.forEach((n) => { n.textContent = n.dataset.count; });
+    return;
+  }
+  const animate = (el) => {
+    const target = Number(el.dataset.count) || 0;
+    const duration = 900;
+    const start = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      animate(entry.target);
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.4 });
+  nodes.forEach((n) => {
+    n.textContent = '0';
+    io.observe(n);
+  });
+}
+
+function initTilt() {
+  if (prefersReducedMotion) return;
+  const cards = Array.from(document.querySelectorAll('[data-tilt]'));
+  cards.forEach((card) => {
+    let raf = 0;
+    card.addEventListener('pointermove', (event) => {
+      if (event.pointerType === 'touch') return;
+      const rect = card.getBoundingClientRect();
+      const px = (event.clientX - rect.left) / rect.width;
+      const py = (event.clientY - rect.top) / rect.height;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        card.style.setProperty('--ry', `${(px - 0.5) * 8}deg`);
+        card.style.setProperty('--rx', `${(0.5 - py) * 8}deg`);
+      });
+    });
+    card.addEventListener('pointerleave', () => {
+      card.style.setProperty('--ry', '0deg');
+      card.style.setProperty('--rx', '0deg');
+    });
+  });
+}
+
+function initMagnetic() {
+  if (prefersReducedMotion) return;
+  const buttons = Array.from(document.querySelectorAll('.btn-magnetic'));
+  buttons.forEach((btn) => {
+    btn.addEventListener('pointermove', (event) => {
+      if (event.pointerType === 'touch') return;
+      const rect = btn.getBoundingClientRect();
+      const x = event.clientX - (rect.left + rect.width / 2);
+      const y = event.clientY - (rect.top + rect.height / 2);
+      btn.style.setProperty('--mx', `${x * 0.18}px`);
+      btn.style.setProperty('--my', `${y * 0.28}px`);
+    });
+    btn.addEventListener('pointerleave', () => {
+      btn.style.setProperty('--mx', '0px');
+      btn.style.setProperty('--my', '0px');
+    });
+  });
+}
+
 initNavigation();
 initFilters();
 initLeadForm();
@@ -337,3 +424,7 @@ initCookieConsent();
 initGoalTracking();
 initQuiz();
 initVinCheck(document);
+initLenis();
+initCounters();
+initTilt();
+initMagnetic();

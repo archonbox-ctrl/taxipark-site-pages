@@ -1,30 +1,30 @@
-# НАЗВАНИЕ КОМПАНИИ
+# Высотка
 
-> Жаңы жана колдонулган унаалар: кредит, сатып алуу укугу менен ижара, лизинг, жөнөкөй ижара.
+> Жаңы жана колдонулган унаалар: кредит, сатып алуу укугу менен ижара, түз лизинг, ижара.
 
 ## Унаа алуу ыкмалары
 
-- [Bakaminio sambu na taksi: ya mpa mpi ya bo me sadilaka na mfuka, ](https://example.com/kg/)
-- [Kufutila ti nzila ya kusumba](https://example.com/kg/arenda-vykup/)
-- [Kufutila kamio](https://example.com/kg/arenda/)
-- [Суроолор жана жооптор](https://example.com/kg/faq/)
-- [Байланыш](https://example.com/kg/kontakty/)
-- [Такси үчүн унаа кредитке](https://example.com/kg/kredit/)
-- [Kufutila mbala mosi kamio](https://example.com/kg/lizing/)
-- [Kutala kamio na VIN](https://example.com/kg/proverka/)
-- [Такси локализация мыйзамы](https://example.com/kg/zakon-o-lokalizacii-2026/)
+- [Москвада такси үчүн унаа](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/)
+- [Сатып алуу укугу менен ижара](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/arenda-vykup/)
+- [Унаа ижарасы](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/arenda/)
+- [Көп берилүүчү суроолор](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/faq/)
+- [Байланыш](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/kontakty/)
+- [Такси үчүн унаага кредит](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/kredit/)
+- [Унаага түз лизинг](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/lizing/)
+- [Унааны VIN боюнча текшерүү](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/proverka/)
+- [Таксини локализациялоо мыйзамы: 2026-жылдан эмне өзгөрдү](https://archonbox-ctrl.github.io/taxipark-site-pages/kg/zakon-o-lokalizacii-2026/)
 
 ## Таксиге уруксат берилген унаалар
 
-- [Бүт каталог](https://example.com/avto/)
+- [Бүт каталог](https://archonbox-ctrl.github.io/taxipark-site-pages/avto/)
 
 ## Байланыш
 
 - Телефон: +7 (000) 000-00-00
 - Email: info@example.com
-- Дарек: Москва, адрес уточняется
-- Иш убактысы: Ежедневно 9:00–20:00
+- Дарек: Москва, дареги такталууда
+- Иш убактысы: Күн сайын 9:00–20:00
 
 ## Баалар сайтта жарыяланбайт: шарттар жекече эсептелет.
 
-- Таксиге уруксат VIN жана WMI коду боюнча текшерилет, модель аты боюнча эмес.
+- Таксиге уруксат VIN жана WMI коду боюнча ырасталат, модель аты боюнча эмес.
