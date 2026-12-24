@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="uz-UZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taksilar uchun sollerlar - modellar, WMI, shartlar</title>
+  <meta name="description" content="Moskvadagi taksilar uchun Sollers avtomobillari: Sanoat va savdo vazirligi ro&#x27;yxatidagi modellar, VIN va WMI tekshiruvi, kredit, ijara, lizing. Narxlar e&#x27;lon">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://example.com/uz/brend/sollers/">
+  <link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/sollers/">
+  <link rel="alternate" hreflang="uz-UZ" href="https://example.com/uz/brend/sollers/">
+  <link rel="alternate" hreflang="tg-TJ" href="https://example.com/tj/brend/sollers/">
+  <link rel="alternate" hreflang="ky-KG" href="https://example.com/kg/brend/sollers/">
+  <link rel="alternate" hreflang="x-default" href="https://example.com/brend/sollers/">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="НАЗВАНИЕ КОМПАНИИ">
+  <meta property="og:title" content="Taksilar uchun sollerlar - modellar, WMI, shartlar">
+  <meta property="og:description" content="Moskvadagi taksilar uchun Sollers avtomobillari: Sanoat va savdo vazirligi ro&#x27;yxatidagi modellar, VIN va WMI tekshiruvi, kredit, ijara, lizing. Narxlar e&#x27;lon">
+  <meta property="og:url" content="https://example.com/uz/brend/sollers/">
+  <meta property="og:locale" content="uz">
+  <meta property="og:image" content="https://example.com/img/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="НАЗВАНИЕ КОМПАНИИ — Taksi uchun sollerlar">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://example.com/img/og-default.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Блог" href="/taxipark-site-pages/blog/rss.xml">
+  <meta name="theme-color" content="#141B2D">
+  <link rel="icon" href="/taxipark-site-pages/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/taxipark-site-pages/img/logo-touch.png">
+  <link rel="stylesheet" href="/taxipark-site-pages/css/style.css">
+  <link rel="stylesheet" href="/taxipark-site-pages/css/journey.css">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Авто для такси: кредит, аренда с выкупом, лизинг","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://example.com/img/og-default.jpg","legalName":"ООО «НАЗВАНИЕ КОМПАНИИ»","logo":{"@type":"ImageObject","url":"https://example.com/img/logo.png"},"name":"НАЗВАНИЕ КОМПАНИИ","openingHours":"Ежедневно 9:00–20:00","openingHoursSpecification":{"@type":"OpeningHoursSpecification","closes":"20:00","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00"},"telephone":"+7 (000) 000-00-00","url":"https://example.com"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://example.com/uz/","name":"Bosh sahifa","position":1},{"@type":"ListItem","item":"https://example.com/uz/brend/","name":"Brendlar","position":2},{"@type":"ListItem","item":"https://example.com/uz/brend/sollers/","name":"Taksi uchun sollerlar","position":3}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":""},"name":"Savol: Qaysi Sollers modellari taksilar uchun mos keladi? Javob: Faqat zarur WMI kodi bilan Sanoat va savdo vazirligi ro'yxatida bo'lganlar. Tranzaktsiyadan oldin VIN kodini tekshiramiz."},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":""},"name":"Savol: Sollersni kredit yoki ijaraga sotib olish mumkinmi? Javob: Ha. Shartlar bank yoki lizing kompaniyasiga bog'liq va veb-saytda e'lon qilinmaydi."},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":""},"name":"Savol: WMI-ni Sollers bilan tekshirasizmi? Javob: Ha. WMI kodi VIN-ning dastlabki uchta belgisidir; tolerantlikni belgilaydi."}]}]</script>
+</head>
+<body>
+  <a class="skip" href="#main">Asosiy kontentga o‘tish</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/taxipark-site-pages/uz/">
+        <img src="/taxipark-site-pages/img/logo-44.webp" srcset="/img/logo-44.webp 1x, /img/logo-88.webp 2x" alt="" width="44" height="44" loading="eager" decoding="async">
+        <span class="brand-text">
+          <span class="brand-name">НАЗВАНИЕ</span>
+          <span class="brand-tagline">Авто для такси: кредит, аренда с выкупом, лизинг</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-text">Menyu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" data-nav aria-label="Menyu">
+        <ul class="nav-list">
+          
+          <li><a href="/taxipark-site-pages/uz/" class="active" aria-current="page">Bosh sahifa</a></li>
+          
+          <li><a href="/taxipark-site-pages/avto/">Avtomobillar</a></li>
+          
+          <li><a href="/taxipark-site-pages/uz/kredit/">Kredit</a></li>
+          
+          <li><a href="/taxipark-site-pages/uz/arenda-vykup/">Ijara va sotib olish</a></li>
+          
+          <li><a href="/taxipark-site-pages/uz/lizing/">Lizing</a></li>
+          
+          <li><a href="/taxipark-site-pages/uz/arenda/">Ijara</a></li>
+          
+          <li><a href="/taxipark-site-pages/uz/proverka/">Tekshirish</a></li>
+          
+          <li><a href="/taxipark-site-pages/uz/zakon-o-lokalizacii-2026/">Qonun 2026</a></li>
+          
+          <li><a href="/taxipark-site-pages/uz/kontakty/">Kontaktlar</a></li>
+          
+        </ul>
+        <div class="header-contacts">
+          
+          <div class="langs" aria-label="Til">
+            <a class="lang" href="/taxipark-site-pages/brend/sollers/">Русский</a><span class="lang current">O‘zbek</span><a class="lang" href="/taxipark-site-pages/tj/brend/sollers/">Тоҷикӣ</a><a class="lang" href="/taxipark-site-pages/kg/brend/sollers/">Кыргызча</a>
+          </div>
+          
+          <a class="header-phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    
+<article class="wrap narrow">
+  
+<nav class="crumbs" aria-label="breadcrumbs">
+  <ol>
+    <li><a href="/taxipark-site-pages/uz/">Bosh sahifa</a></li><li><a href="/taxipark-site-pages/uz/brend/">Brendlar</a></li>
+  </ol>
+</nav>
+
+  <h1>Taksi uchun sollerlar</h1>
+  <p class="lead">Sollers modellari taksilarda ruxsat etiladi: VIN tekshiruvi, WMI kodi, sotib olish va ijaraga olish shartlari.</p>
+  <p class="updated">Yangilangan: 2026-12-24</p>
+
+  <div class="prose">
+    
+
+
+<p>Sollers brendi bizning ro&#x27;yxatimizda 2 ta model bilan ifodalangan. Har birining ma&#x27;qullanishi WMI kodi va Sanoat va savdo vazirligining ro&#x27;yxati yordamida tekshiriladi - model nomining mavjudligi modifikatsiyani tasdiqlashni kafolatlamaydi.</p>
+
+
+
+<h2>Tovar modellari</h2>
+
+
+
+
+
+<h2>Nimani bilish muhim</h2>
+
+
+
+<ul><li>Tranzaksiyadan oldin VIN va WMI-ni tekshirish majburiydir.</li><li>Qabul qilish asoslari: mahalliylashtirish punktlari, SPIC yoki 592-r-son buyrug&#x27;i.</li><li>Sotib olish, ijaraga berish va ijaraga berish shartlari alohida belgilanadi.</li></ul>
+
+
+
+
+
+<h2>Sanoat va savdo vazirligi ro&#x27;yxatidagi Sollers modellari</h2>
+
+
+
+<p>Sanoat va savdo vazirligining taksilar uchun ro&#x27;yxati Sollers modellarini o&#x27;z ichiga oladi: SP7 (WMI EBE, ball), SF1 (WMI EBE, ball). Yakuniy tasdiqlash faqat model nomi bilan emas, balki VIN va modifikatsiya bilan belgilanadi: tranzaktsiyadan oldin biz ishlab chiqaruvchining kodini va tasdiqlash uchun asosni tekshiramiz.</p>
+
+
+
+<h2>Qoidalar 2026–2028: nima o&#x27;zgardi</h2>
+
+
+
+<p>2026-yil 1-martdan mahalliylashtirish punktlarini olgan avtomobillar hududiy taksi reestriga kiritiladi. Chegara: 2026 yildan 3200 ball, 2027 yil 1 yanvardan 3500 ball, 2028 yil 1 yanvardan 3700. Elektromobillar va duragaylar uchun - 1500 ball. Kechiktirishlar: Kaliningrad viloyati va Sibir - 2028 yil 1 martgacha, Uzoq Sharq va yangi hududlar - 2030 yil 1 martgacha. Ushbu sanalardan oldin reestrga kiritilgan transport vositalari ikkinchi mahalliylashtirish tekshiruvidan o&#x27;tmaydi.</p>
+
+
+
+<p>Yakka tartibdagi tadbirkorlar uchun kvota: hududiy reestrdagi o&#x27;rinlarning 25 foizigacha bo&#x27;lgan qismi olti oydan ortiq vaqtga ega bo&#x27;lgan shaxsiy avtomobillar uchun ajratilgan. Tolerantlik ishlab chiqaruvchi kodiga (VIN, WMI ning dastlabki uchta belgisi) va avtomobil modifikatsiyasiga asoslanadi. Sanoat va savdo vazirligining ro&#x27;yxatida modelning mavjudligi qabul qilishni kafolatlamaydi: bu asos va modifikatsiya muhim ahamiyatga ega.</p>
+
+
+
+<ul class="link-list"><li><a href="/taxipark-site-pages/avto/sollers-sp7/">@SP7</a></li></ul>
+
+
+
+<ul class="link-list"><li><a href="/taxipark-site-pages/avto/sollers-sf1/">SF1</a></li></ul>
+
+
+
+<aside class="note">Ushbu matn mashina tarjimasi bilan yaratilgan. Nashr etishdan oldin tilni biladigan odam tomonidan tekshirilishi kerak.</aside>
+
+
+
+  </div>
+
+  
+  
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Ko‘p so‘raladigan savollar</h2>
+  
+  <details class="faq-item">
+    <summary>Savol: Qaysi Sollers modellari taksilar uchun mos keladi? Javob: Faqat zarur WMI kodi bilan Sanoat va savdo vazirligi ro&#x27;yxatida bo&#x27;lganlar. Tranzaktsiyadan oldin VIN kodini tekshiramiz.</summary>
+    <div class="faq-answer"><p></p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Savol: Sollersni kredit yoki ijaraga sotib olish mumkinmi? Javob: Ha. Shartlar bank yoki lizing kompaniyasiga bog&#x27;liq va veb-saytda e&#x27;lon qilinmaydi.</summary>
+    <div class="faq-answer"><p></p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Savol: WMI-ni Sollers bilan tekshirasizmi? Javob: Ha. WMI kodi VIN-ning dastlabki uchta belgisidir; tolerantlikni belgilaydi.</summary>
+    <div class="faq-answer"><p></p></div>
+  </details>
+  
+</section>
+
+</article>
+
+<section class="lead-section" id="zayavka">
+  <div class="lead-inner wrap">
+    <div class="lead-copy">
+      <h2>Ariza qoldiring</h2>
+      <p>Qo‘ng‘iroq qilamiz, vaziyatni aniqlaymiz va modelingizga shartlarni yuboramiz.</p>
+    </div>
+    <form class="lead-form" data-lead-form data-endpoint="" novalidate>
+      <input type="hidden" name="source" value="/uz/brend/sollers/">
+      <label class="field">
+        <span>Ismingiz</span>
+        <input type="text" name="name" autocomplete="name" required minlength="2">
+      </label>
+      <label class="field">
+        <span>Telefon</span>
+        <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="+7 ___ ___-__-__">
+      </label>
+      <label class="field">
+        <span>Izoh</span>
+        <textarea name="comment" rows="3" maxlength="600"></textarea>
+      </label>
+      <div class="honeypot" aria-hidden="true">
+        <label>Company<input type="text" name="company" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <label class="consent">
+        <input type="checkbox" name="consent" required>
+        <span>Shaxsiy ma’lumotlarni qayta ishlashga roziman</span>
+      </label>
+      <p class="consent-note"><a href="/taxipark-site-pages/politika/">Ma’lumotlarni qayta ishlash siyosati</a></p>
+      <button class="btn btn-block" type="submit">Yuborish</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      <p class="form-demo">Demo rejimi: ariza yuborilmaydi.</p>
+    </form>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">НАЗВАНИЕ КОМПАНИИ</p>
+        <p class="footer-note">Yangi va ishlatilgan avtomobillar: kredit, sotib olish huquqi bilan ijara, lizing, oddiy ijara.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Kontaktlar</h2>
+        <ul class="footer-list">
+          <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+          <li><a href="mailto:info@example.com">info@example.com</a></li>
+          <li>Москва, адрес уточняется</li>
+          <li>Ежедневно 9:00–20:00</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Hujjatlar</h2>
+        <ul class="footer-list">
+          <li><a href="/taxipark-site-pages/avto-pod-taksi/">Авто под такси</a></li>
+          <li><a href="/taxipark-site-pages/kredit-bez-vznosa/">Кредит без взноса</a></li>
+          <li><a href="/taxipark-site-pages/podklyuchenie-k-taksoparku/">Подключение к парку</a></li>
+          <li><a href="/taxipark-site-pages/sravnenie-formatov/">Сравнение форматов</a></li>
+          <li><a href="/taxipark-site-pages/o-kompanii/">О компании</a></li>
+          <li><a href="/taxipark-site-pages/dokumenty/">Документы</a></li>
+          <li><a href="/taxipark-site-pages/politika/">Ma’lumotlarni qayta ishlash siyosati</a></li>
+          <li><a href="/taxipark-site-pages/faq/">Ko‘p so‘raladigan savollar</a></li>
+        </ul>
+      </div>
+      <div class="footer-popular">
+        <h2 class="footer-title">Популярное</h2>
+        <ul>
+          <li><a href="/taxipark-site-pages/lp/kredit-na-taxi/">Кредит на авто под такси</a></li>
+          <li><a href="/taxipark-site-pages/lp/arenda-avto-pod-taksi/">Аренда авто под такси</a></li>
+          <li><a href="/taxipark-site-pages/lp/lizing-dlya-taksi/">Лизинг для такси</a></li>
+          <li><a href="/taxipark-site-pages/lp/taksi-bez-stazha/">Такси без стажа</a></li>
+          <li><a href="/taxipark-site-pages/brend/">Бренды и модели</a></li>
+          <li><a href="/taxipark-site-pages/voprosy/">Вопросы и ответы</a></li>
+          <li><a href="/taxipark-site-pages/slovar/">Словарь терминов</a></li>
+          <li><a href="/taxipark-site-pages/sravnenie/">Сравнение форматов</a></li>
+          <li><a href="/taxipark-site-pages/blog/">Блог</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Saytdagi ma’lumot ommaviy oferta emas. Narxlar e’lon qilinmaydi.</p>
+      <p>ООО «НАЗВАНИЕ КОМПАНИИ» · ИНН 0000000000 · ОГРН 0000000000000</p>
+      <p>© 2026 НАЗВАНИЕ КОМПАНИИ</p>
+    </div>
+  </footer>
+
+  <div class="sticky-cta" data-sticky>
+    <a class="sticky-btn" href="tel:+70000000000">Qo‘ng‘iroq</a>
+    <a class="sticky-btn sticky-btn-accent" href="#zayavka">Ariza</a>
+  </div>
+
+  
+
+  <script type="module" src="/taxipark-site-pages/js/main.js"></script>
+  
+  
+</body>
+</html>

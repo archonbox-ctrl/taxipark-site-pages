@@ -4,15 +4,19 @@
 
 ## Avtomobilni olish usullari
 
-- [Taksi uchun yangi va ishlatilgan avtomobillar: kredit, ijara va lizing](https://example.com/uz/)
+- [Taksi uchun avtomobillar: yangi va ishlatilgan kredit, lizing va ](https://example.com/uz/)
 - [Ijara, sotib olish huquqi bilan](https://example.com/uz/arenda-vykup/)
-- [Mashina ijarasi](https://example.com/uz/arenda/)
+- [Mashina ijaraga oling](https://example.com/uz/arenda/)
 - [Savollar va javoblar](https://example.com/uz/faq/)
 - [Bog‘lanish](https://example.com/uz/kontakty/)
 - [Taksi uchun avtomobil kreditida](https://example.com/uz/kredit/)
-- [Lizing](https://example.com/uz/lizing/)
-- [VIN bo‘yicha tekshirish](https://example.com/uz/proverka/)
+- [To'g'ridan-to'g'ri avtomobil lizingi](https://example.com/uz/lizing/)
+- [Mashinani VIN orqali tekshirish](https://example.com/uz/proverka/)
 - [Taksi lokalizatsiya qonuni](https://example.com/uz/zakon-o-lokalizacii-2026/)
+
+## Taksi uchun ruxsat etilgan avtomobillar
+
+- [Butun katalog](https://example.com/avto/)
 
 ## Kontaktlar
 

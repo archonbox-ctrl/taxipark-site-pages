@@ -1,0 +1,7 @@
+# 301-редиректы для старых кириллических слагов (Netlify / Cloudflare Pages / аналоги).
+# Новые адреса — латиница; исходники переименованы, эти правила только для уже
+# проиндексированных старых URL.
+/sravnenie/spik-vs-bal%D0%BB%D1%8B/   /sravnenie/spik-vs-bally/      301
+/voprosy/bal%D0%BB%D1%8B-lokalizacii/ /voprosy/bally-lokalizacii/    301
+/sravnenie/spik-vs-balлы/             /sravnenie/spik-vs-bally/      301
+/voprosy/balлы-lokalizacii/           /voprosy/bally-lokalizacii/    301

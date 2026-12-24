@@ -4,15 +4,19 @@
 
 ## Роҳҳои гирифтани мошин
 
-- [Мошинҳои нав ва истифодашуда барои таксӣ](https://example.com/tj/)
-- [Иҷора бо ҳуқуқи харид](https://example.com/tj/arenda-vykup/)
-- [Иҷораи мошин](https://example.com/tj/arenda/)
+- [Cars for taxi: new and used on credit, leasing and rent](https://example.com/tj/)
+- [Rent with option to buy](https://example.com/tj/arenda-vykup/)
+- [Rent a car](https://example.com/tj/arenda/)
 - [Саволҳо ва ҷавобҳо](https://example.com/tj/faq/)
 - [Тамос](https://example.com/tj/kontakty/)
 - [Мошин барои таксӣ дар кредит](https://example.com/tj/kredit/)
-- [Лизинг барои таксӣ](https://example.com/tj/lizing/)
-- [Санҷиши мошин аз рӯи VIN](https://example.com/tj/proverka/)
+- [Direct car leasing](https://example.com/tj/lizing/)
+- [Checking a car by VIN](https://example.com/tj/proverka/)
 - [Қонуни локализатсияи таксӣ](https://example.com/tj/zakon-o-lokalizacii-2026/)
+
+## Мошинҳое, ки барои таксӣ иҷозат дода шудаанд
+
+- [Тамоми каталог](https://example.com/avto/)
 
 ## Тамос
 

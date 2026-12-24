@@ -4,15 +4,19 @@
 
 ## Унаа алуу ыкмалары
 
-- [Такси үчүн жаңы жана колдонулган унаалар](https://example.com/kg/)
-- [Сатып алуу укугу менен ижара](https://example.com/kg/arenda-vykup/)
-- [Машина ижарага](https://example.com/kg/arenda/)
+- [Bakaminio sambu na taksi: ya mpa mpi ya bo me sadilaka na mfuka, ](https://example.com/kg/)
+- [Kufutila ti nzila ya kusumba](https://example.com/kg/arenda-vykup/)
+- [Kufutila kamio](https://example.com/kg/arenda/)
 - [Суроолор жана жооптор](https://example.com/kg/faq/)
 - [Байланыш](https://example.com/kg/kontakty/)
 - [Такси үчүн унаа кредитке](https://example.com/kg/kredit/)
-- [Лизинг](https://example.com/kg/lizing/)
-- [Унааны VIN боюнча текшерүү](https://example.com/kg/proverka/)
+- [Kufutila mbala mosi kamio](https://example.com/kg/lizing/)
+- [Kutala kamio na VIN](https://example.com/kg/proverka/)
 - [Такси локализация мыйзамы](https://example.com/kg/zakon-o-lokalizacii-2026/)
+
+## Таксиге уруксат берилген унаалар
+
+- [Бүт каталог](https://example.com/avto/)
 
 ## Байланыш
 

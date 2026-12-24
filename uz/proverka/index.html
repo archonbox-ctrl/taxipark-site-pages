@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Avtomobilni VIN va WMI bo‘yicha tekshirish</title>
-  <meta name="description" content="Avtomobilni ro‘yxatda bor-yo‘qligini tekshiring: VIN yoki WMI kodini kiriting.">
+  <title>Taksi mashinasini VIN va WMI orqali tekshirish</title>
+  <meta name="description" content="Onlayn tekshirish: avtomobil taksilar roʻyxatida yoki yoʻqligini. VIN yoki WMI-ni kiriting - biz sizga model mos yoki yo&#x27;qligini va bardoshlik qaysi asosga">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://example.com/uz/proverka/">
   <link rel="alternate" hreflang="ru-RU" href="https://example.com/proverka/">
   <link rel="alternate" hreflang="uz-UZ" href="https://example.com/uz/proverka/">
@@ -14,23 +15,23 @@
   
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="НАЗВАНИЕ КОМПАНИИ">
-  <meta property="og:title" content="Avtomobilni VIN va WMI bo‘yicha tekshirish">
-  <meta property="og:description" content="Avtomobilni ro‘yxatda bor-yo‘qligini tekshiring: VIN yoki WMI kodini kiriting.">
+  <meta property="og:title" content="Taksi mashinasini VIN va WMI orqali tekshirish">
+  <meta property="og:description" content="Onlayn tekshirish: avtomobil taksilar roʻyxatida yoki yoʻqligini. VIN yoki WMI-ni kiriting - biz sizga model mos yoki yo&#x27;qligini va bardoshlik qaysi asosga">
   <meta property="og:url" content="https://example.com/uz/proverka/">
   <meta property="og:locale" content="uz">
   <meta property="og:image" content="https://example.com/img/og-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="НАЗВАНИЕ КОМПАНИИ — VIN bo‘yicha tekshirish">
+  <meta property="og:image:alt" content="НАЗВАНИЕ КОМПАНИИ — Mashinani VIN orqali tekshirish">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://example.com/img/og-default.jpg">
   <link rel="alternate" type="application/rss+xml" title="Блог" href="/taxipark-site-pages/blog/rss.xml">
   <meta name="theme-color" content="#141B2D">
   <link rel="icon" href="/taxipark-site-pages/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/taxipark-site-pages/img/logo.png">
+  <link rel="apple-touch-icon" href="/taxipark-site-pages/img/logo-touch.png">
   <link rel="stylesheet" href="/taxipark-site-pages/css/style.css">
   <link rel="stylesheet" href="/taxipark-site-pages/css/journey.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Авто для такси: кредит, аренда с выкупом, лизинг","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://example.com/img/og-default.jpg","legalName":"ООО «НАЗВАНИЕ КОМПАНИИ»","logo":{"@type":"ImageObject","url":"https://example.com/img/logo.png"},"name":"НАЗВАНИЕ КОМПАНИИ","openingHours":"Ежедневно 9:00–20:00","openingHoursSpecification":{"@type":"OpeningHoursSpecification","closes":"20:00","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00"},"telephone":"+7 (000) 000-00-00","url":"https://example.com"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://example.com/uz/","name":"Bosh sahifa","position":1},{"@type":"ListItem","item":"https://example.com/uz/proverka/","name":"VIN bo‘yicha tekshirish","position":2}]},{"@context":"https://schema.org","@type":"HowTo","name":"VIN bo‘yicha tekshirish","step":[{"@type":"HowToStep","name":"VIN yoki ishlab chiqaruvchi kodining birinchi uch belgisini kiriting.","text":"VIN yoki ishlab chiqaruvchi kodining birinchi uch belgisini kiriting."},{"@type":"HowToStep","name":"WMI kodini taksi uchun ruxsat etilgan modellar ro‘yxati bilan solishtiring.","text":"WMI kodini taksi uchun ruxsat etilgan modellar ro‘yxati bilan solishtiring."},{"@type":"HowToStep","name":"GISPda modifikatsiyani va ro‘yxatdagi yozuv tarixini tekshiring.","text":"GISPda modifikatsiyani va ro‘yxatdagi yozuv tarixini tekshiring."}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Авто для такси: кредит, аренда с выкупом, лизинг","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://example.com/img/og-default.jpg","legalName":"ООО «НАЗВАНИЕ КОМПАНИИ»","logo":{"@type":"ImageObject","url":"https://example.com/img/logo.png"},"name":"НАЗВАНИЕ КОМПАНИИ","openingHours":"Ежедневно 9:00–20:00","openingHoursSpecification":{"@type":"OpeningHoursSpecification","closes":"20:00","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00"},"telephone":"+7 (000) 000-00-00","url":"https://example.com"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://example.com/uz/","name":"Uy","position":1},{"@type":"ListItem","item":"https://example.com/uz/proverka/","name":"Mashinani VIN orqali tekshirish","position":2}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":""},"name":"Savol: VIN-kodni qayerdan olsam bo'ladi? Javob: VIN avtomobil pasportida, salondagi plastinkada yoki kuzovda yozilgan. Odatda 17 ta belgi: lotin harflari va raqamlari."},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":""},"name":"Savol: Agar model topilmasa nima qilishim kerak? Javob: Uchta mumkin bo'lgan yo'l bor: avtomobilning mintaqaviy kechiktirish yoki o'z-o'zini ish bilan ta'minlash kvotasiga (25% gacha) tegishli ekanligini tekshiring, GISPdagi modifikatsiyani tekshiring yoki ro'yxatdan boshqa modelni tanlang."},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":""},"name":"Savol: Avtomobilni tasdiqlashni kafolatlaysizmi? Javob: Yo'q. Biz faqat ommaviy ro'yxatlarda nima borligini ko'rsatamiz. Yakuniy qaror mintaqaviy taksi reestri organi tomonidan qabul qilinadi."}]},{"@context":"https://schema.org","@type":"HowTo","name":"Mashinani VIN orqali tekshirish","step":[{"@type":"HowToStep","name":"VIN yoki ishlab chiqaruvchi kodining birinchi uch belgisini kiriting.","text":"VIN yoki ishlab chiqaruvchi kodining birinchi uch belgisini kiriting."},{"@type":"HowToStep","name":"WMI kodini taksi uchun ruxsat etilgan modellar ro‘yxati bilan solishtiring.","text":"WMI kodini taksi uchun ruxsat etilgan modellar ro‘yxati bilan solishtiring."},{"@type":"HowToStep","name":"GISPda modifikatsiyani va ro‘yxatdagi yozuv tarixini tekshiring.","text":"GISPda modifikatsiyani va ro‘yxatdagi yozuv tarixini tekshiring."}]}]</script>
 </head>
 <body>
   <a class="skip" href="#main">Asosiy kontentga o‘tish</a>
@@ -38,7 +39,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/taxipark-site-pages/uz/">
-        <img src="/taxipark-site-pages/img/logo.png" alt="" width="44" height="44" loading="eager" decoding="async">
+        <img src="/taxipark-site-pages/img/logo-44.webp" srcset="/img/logo-44.webp 1x, /img/logo-88.webp 2x" alt="" width="44" height="44" loading="eager" decoding="async">
         <span class="brand-text">
           <span class="brand-name">НАЗВАНИЕ</span>
           <span class="brand-tagline">Авто для такси: кредит, аренда с выкупом, лизинг</span>
@@ -90,12 +91,12 @@
   
 <nav class="crumbs" aria-label="breadcrumbs">
   <ol>
-    <li><a href="/taxipark-site-pages/uz/">Bosh sahifa</a></li>
+    <li><a href="/taxipark-site-pages/uz/">Uy</a></li>
   </ol>
 </nav>
 
-  <h1>VIN bo‘yicha tekshirish</h1>
-  <p class="lead">Mashinani sotib olish yoki ijara olishdan oldin ro‘yxatdan solishtiring. VIN-ni (17 belgi) yoki birinchi uch belgini (WMI) kiriting va model taksiga ruxsat etiladimi yo‘qmi bilib oling.</p>
+  <h1>Mashinani VIN orqali tekshirish</h1>
+  <p class="lead">Sotib olish yoki ijaraga olishdan oldin mashinani roʻyxat bilan tekshiring. VIN kodini (17 ta belgi) yoki birinchi uchta belgini - WMI kodini kiriting va mashinaning taksi sifatida ishlashiga ruxsat berilganligini bilib oling.</p>
 </div>
 
 <section class="check-block wrap" id="proverka-vin">
@@ -128,16 +129,52 @@
   
 
 
-<ol><li>VIN-ni normalize qilamiz: bo‘sh joylarni olib tashlaymiz va katta harflarga o‘tkazamiz.</li><li>WMI (birinchi uch belgi) ni ruxsat etilgan modellar ro‘yxatiga solishtiramiz.</li><li>Ruxsat asosini ko‘rsatamiz: lokalizatsiya ballari, SPIK yoki 592-r qaror.</li><li>Model kartasi va GISP-ga havola beramiz.</li></ol>
+<h2>Asbob nimani tekshiradi</h2>
 
 
 
-<aside class="note">VIN-ni hech qayerga yubormaydi. Natija — mijozning ishonchi, emas shart.</aside>
+<ol><li>VIN kodini normallashtiradi: bo&#x27;shliqlarni olib tashlaydi, katta harfga aylantiradi.</li><li>WMI kodini (birinchi uchta belgi) tasdiqlangan modellar ro&#x27;yxati bilan taqqoslaydi.</li><li>Qabul qilish uchun asosni ko&#x27;rsatadi: mahalliylashtirish punktlari, SPIC yoki 592-r-son buyrug&#x27;i.</li><li>Model kartasiga va modifikatsiyani batafsil tekshirish uchun GISPga havola beradi.</li></ol>
+
+
+
+<h2>Bu tekshirish nimani almashtirmaydi</h2>
+
+
+
+<ul><li>GISPda modifikatsiya va ishlab chiqarilgan yilni tekshirish.</li><li>Avtotransport tarixi: baxtsiz hodisalar, ta&#x27;mirlashlar, taksi reestriga oldingi yozuv.</li><li>Hududiy hokimiyatning muayyan nusxasini reestrga kiritish to&#x27;g&#x27;risidagi qarori.</li></ul>
+
+
+
+
+
+<aside class="note">Ushbu matn mashina tarjimasi bilan yaratilgan. Nashr etishdan oldin tilni biladigan odam tomonidan tekshirilishi kerak.</aside>
 
 
 
 </div>
 
+
+<div class="wrap narrow">
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Ko‘p so‘raladigan savollar</h2>
+  
+  <details class="faq-item">
+    <summary>Savol: VIN-kodni qayerdan olsam bo&#x27;ladi? Javob: VIN avtomobil pasportida, salondagi plastinkada yoki kuzovda yozilgan. Odatda 17 ta belgi: lotin harflari va raqamlari.</summary>
+    <div class="faq-answer"><p></p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Savol: Agar model topilmasa nima qilishim kerak? Javob: Uchta mumkin bo&#x27;lgan yo&#x27;l bor: avtomobilning mintaqaviy kechiktirish yoki o&#x27;z-o&#x27;zini ish bilan ta&#x27;minlash kvotasiga (25% gacha) tegishli ekanligini tekshiring, GISPdagi modifikatsiyani tekshiring yoki ro&#x27;yxatdan boshqa modelni tanlang.</summary>
+    <div class="faq-answer"><p></p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Savol: Avtomobilni tasdiqlashni kafolatlaysizmi? Javob: Yo&#x27;q. Biz faqat ommaviy ro&#x27;yxatlarda nima borligini ko&#x27;rsatamiz. Yakuniy qaror mintaqaviy taksi reestri organi tomonidan qabul qilinadi.</summary>
+    <div class="faq-answer"><p></p></div>
+  </details>
+  
+</section>
+</div>
 
 
 <section class="lead-section" id="zayavka">
