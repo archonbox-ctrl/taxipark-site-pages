@@ -62,6 +62,65 @@ function initFilters() {
   apply();
 }
 
+/**
+ * Атрибуция рекламы: UTM, yclid, gclid и referrer. Первый клик запоминается
+ * на сессию, чтобы заявка не теряла источник, даже если человек ушёл
+ * на другую страницу и вернулся.
+ */
+function captureAttribution() {
+  const keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'yclid', 'gclid'];
+  const params = new URLSearchParams(location.search);
+  const found = {};
+  keys.forEach((k) => {
+    const v = params.get(k);
+    if (v) found[k] = v;
+  });
+
+  if (Object.keys(found).length === 0) {
+    try {
+      return JSON.parse(sessionStorage.getItem('attribution') || '{}');
+    } catch {
+      return {};
+    }
+  }
+
+  found.landing = location.pathname;
+  found.referrer = document.referrer || '';
+  found.capturedAt = new Date().toISOString();
+  try {
+    sessionStorage.setItem('attribution', JSON.stringify(found));
+  } catch {
+    /* приватный режим — просто не сохраняем */
+  }
+  return found;
+}
+
+/** Цель в Метрике. Молча выходит, если счётчик не подключён или нет согласия. */
+function reachGoal(name, params) {
+  try {
+    const node = document.getElementById('analytics-config');
+    const id = node ? JSON.parse(node.textContent || '{}').ymId : '';
+    if (id && window.ym) window.ym(Number(id), 'reachGoal', name, params);
+  } catch {
+    /* аналитика не должна ломать интерфейс */
+  }
+}
+
+function initGoalTracking() {
+  document.addEventListener('click', (event) => {
+    const phone = event.target.closest('a[href^="tel:"]');
+    if (phone) reachGoal('phone_click');
+  });
+
+  document.addEventListener('vin:checked', (event) => {
+    reachGoal('vin_check', { status: event.detail?.status || 'unknown' });
+  });
+
+  document.addEventListener('quiz:complete', (event) => {
+    reachGoal('quiz_complete', { choice: event.detail?.choice || 'unknown' });
+  });
+}
+
 function initLeadForm() {
   const form = document.querySelector('[data-lead-form]');
   if (!form) return;
@@ -106,6 +165,7 @@ function initLeadForm() {
       consent: true,
       page: location.href,
       sentAt: new Date().toISOString(),
+      attribution: captureAttribution(),
     };
 
     // Пока шлюз не подключён, форма работает в демо-режиме: заявка
@@ -244,6 +304,7 @@ function initQuiz() {
     if (resultText) resultText.textContent = base + experience;
     quiz.querySelector('.quiz-form')?.classList.add('quiz-hidden');
     result?.classList.add('show');
+    document.dispatchEvent(new CustomEvent('quiz:complete', { detail: { choice } }));
   };
 
   next?.addEventListener('click', () => {
@@ -260,9 +321,19 @@ function initQuiz() {
   show(0);
 }
 
+function initReveal() {
+  document.documentElement.classList.add('js');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) entry.target.classList.add('revealed');
+    });
+  }, { rootMargin: '0px 0px -80px 0px', threshold: 0.05 });
+  document.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el));
+}
 initNavigation();
 initFilters();
 initLeadForm();
 initCookieConsent();
+initGoalTracking();
 initQuiz();
 initVinCheck(document);

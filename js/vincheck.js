@@ -128,6 +128,7 @@ export function initVinCheck(root = document) {
     const result = checkVehicle(models, data.get('vin'), data.get('model'));
     resultBox.innerHTML = formatResult(result, ui);
     resultBox.hidden = false;
+    document.dispatchEvent(new CustomEvent('vin:checked', { detail: { status: result.status } }));
     resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 }

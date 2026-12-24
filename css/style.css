@@ -432,7 +432,8 @@ strong {
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: var(--orange);
+  /* затемнённый оранжевый: контраст с белым ≥ 4.5:1 */
+  color: #B3440E;
 }
 
 .card h3 {
@@ -1259,4 +1260,233 @@ tr:last-child td {
   body {
     background: #fff;
   }
+}
+
+/* ========== Лендинги (lp) ========== */
+.lp-hero {
+  position: relative;
+  padding: clamp(56px, 10vw, 120px) 0 clamp(80px, 12vw, 140px);
+  background: var(--ink);
+  color: #fff;
+  overflow: hidden;
+}
+
+.lp-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: clamp(24px, 6vw, 60px);
+  align-items: center;
+}
+
+.lp-hero-text .eyebrow {
+  display: inline-block;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 12px;
+}
+
+.lp-hero h1 {
+  color: #fff;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.12;
+  margin-bottom: 18px;
+}
+
+.lp-hero .lead {
+  font-size: clamp(1rem, 1.8vw, 1.25rem);
+  color: #d7e0f0;
+  margin-bottom: 24px;
+  max-width: 480px;
+}
+
+.lp-points {
+  list-style: none;
+  margin: 0 0 26px;
+  padding: 0;
+}
+
+.lp-points li {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 10px;
+  color: #cfdaec;
+  font-size: 1rem;
+}
+
+.lp-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.2em;
+  width: 16px;
+  height: 16px;
+  background: var(--yellow);
+  border-radius: 4px;
+}
+
+.lp-actions,
+.actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn {
+  background: var(--yellow);
+  color: #141b2d;
+}
+
+.btn.btn-ghost {
+  background: transparent;
+  color: #141b2d;
+  border-color: rgba(20, 27, 45, 0.35);
+}
+
+.lp-hero .btn-ghost {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.btn.btn-block {
+  width: 100%;
+  text-align: center;
+}
+
+.btn:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.lp-hero-form .lead-form-short {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  padding: 22px;
+  backdrop-filter: blur(10px);
+}
+
+.lp-form-title {
+  margin: 0 0 14px;
+  font-size: 1.05rem;
+  color: #fff;
+}
+
+.lp-final {
+  background: var(--surface);
+  padding: clamp(40px, 8vw, 64px) 0;
+  border-top: 1px solid var(--line);
+}
+
+.lp-final-inner {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.lp-final h2 {
+  margin-bottom: 12px;
+}
+
+.lp-final p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* ========== Motion ========== */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 400ms ease, transform 400ms ease;
+}
+
+.js [data-reveal].revealed {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Состояние загрузки: скрываем ревлии, пока скрипт не повесил классы */
+html:not(.js) [data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+
+/* Карточки моделей: мягкий подъём */
+.model-card {
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.model-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+@media (max-width: 768px) {
+  .lp-hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-hero-form .lead-form-short {
+    padding: 18px;
+  }
+}
+
+/* ========== Блок «Популярное» в футере ========== */
+.footer-popular {
+  margin-top: 20px;
+}
+
+.footer-popular h2 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.footer-popular ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 24px;
+}
+
+.footer-popular li {
+  margin-bottom: 6px;
+  break-inside: avoid;
+}
+
+.footer-popular a {
+  color: #dfe7f4;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-popular a:hover {
+  color: var(--yellow);
+  text-decoration: underline;
 }

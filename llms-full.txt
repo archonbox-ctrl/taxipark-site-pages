@@ -1,0 +1,198 @@
+# НАЗВАНИЕ КОМПАНИИ — полные факты
+
+> Автомобили для такси: кредит, аренда с выкупом, прямой лизинг, аренда. Проверка допуска по VIN и коду WMI. Цены не публикуются.
+
+## Допуск автомобиля в такси
+
+- С 1 марта 2026 года в реестры такси включают только автомобили с нужным числом баллов локализации, по СПИК или по отдельному решению правительства.
+- Баллы: 3 200 до 2027 года, 3 500 с 1 января 2027, 3 700 с 1 января 2028. Электромобили — 1 500.
+- Отсрочки: Калининград и Сибирь — до 1 марта 2028; Дальний Восток и новые регионы — до 1 марта 2030.
+- Квота самозанятых: до 25 % мест в регионе, владение свыше шести месяцев, за рулём только собственник.
+- Допуск подтверждается по VIN и модификации, а не по названию модели.
+
+## Модели из перечня
+
+- Lada Granta — WMI XTA, основание: по баллам локализации
+- Lada Iskra — WMI XTA, основание: по баллам локализации
+- Lada Vesta — WMI XTA, основание: по баллам локализации
+- Lada Aura — WMI XTA, основание: по баллам локализации
+- Lada Largus — WMI XTA, основание: по баллам локализации
+- Lada Niva Legend — WMI XTA, основание: по баллам локализации
+- Lada Niva Travel — WMI XTA, основание: по баллам локализации
+- Москвич 3 — WMI X7L, XTC, основание: по баллам локализации
+- Москвич 3е — WMI X7L, XTC, основание: по баллам локализации
+- Москвич 6 — WMI X7L, основание: по баллам локализации
+- Москвич 8 — WMI X7L, основание: по баллам локализации
+- Москвич М70 — WMI EEL, основание: по баллам локализации
+- Москвич М90 — WMI EEL, основание: по баллам локализации
+- Sollers SP7 — WMI EBE, основание: по баллам локализации
+- Sollers SF1 — WMI EBE, основание: по баллам локализации
+- Evolute I-JOY — WMI EDA, основание: по баллам локализации
+- Evolute I-SKY — WMI EDA, основание: по баллам локализации
+- Evolute I-SPACE — WMI EDA, основание: по баллам локализации
+- Voyah Free — WMI EDA, основание: по баллам локализации
+- Voyah Dream — WMI EDA, основание: по баллам локализации
+- Voyah Passion — WMI EDA, основание: по баллам локализации
+- UMO 5 — WMI EAU, основание: по баллам локализации
+- КАМА Атом — WMI EAY, основание: по баллам локализации
+- АТС 2022-01-CNG — WMI XZJ, основание: по баллам локализации
+- АТС 2022-01-LPG — WMI XZJ, основание: по баллам локализации
+- Haval Jolion — WMI XZG, основание: по СПИК
+- Haval F7 — WMI XZG, основание: по СПИК
+- Haval F7x — WMI XZG, основание: по СПИК
+- Haval H3 — WMI XZG, основание: по СПИК
+- Haval Dargo — WMI XZG, основание: по СПИК
+- Tenet T7 — WMI EDE, EDX, основание: по СПИК
+- Tenet T4L — WMI EDE, основание: по СПИК
+- Tenet T8 — WMI EDX, основание: по СПИК
+- Tenet A8 — WMI EDX, основание: по СПИК
+- Omoda C5 — WMI EDE, основание: по СПИК
+- Omoda C7 — WMI EDE, основание: по СПИК
+- Jetour X70 Plus — WMI EC3, основание: по СПИК
+- Jetour Dashing — WMI EC3, основание: по СПИК
+- Jeland J6 — WMI EDX, основание: по СПИК
+
+## Форматы
+
+- [Кредит на новые и б/у](https://example.com/kredit/): Покупка в собственность с ежемесячным платежом. Условия зависят от банка, взноса и срока.
+- [Аренда с правом выкупа](https://example.com/arenda-s-vykupom/): Работаете и постепенно выкупаете автомобиль. Переход права — после выполнения условий договора.
+- [Прямой лизинг на водителя](https://example.com/lizing/): Автомобиль у лизингодателя, водитель платит по графику и получает машину в собственность в конце срока.
+- [Аренда без выкупа](https://example.com/arenda/): Машина остаётся в парке: фиксированная плата, обслуживание и документы на стороне партнёра.
+
+## Страницы
+
+- [Автомобили для такси: новые и б/у в кредит, лизинг и аренду](https://example.com/)
+- [Аренда с правом выкупа](https://example.com/arenda-s-vykupom/)
+- [Аренда автомобиля](https://example.com/arenda/)
+- [Авто под такси: как выбрать машину и оформить её](https://example.com/avto-pod-taksi/)
+- [Каталог автомобилей для такси](https://example.com/avto/)
+- [Блог](https://example.com/blog/)
+- [Проверка б/у автомобиля для такси](https://example.com/blog/avto-b-u-proverka/)
+- [Четыре способа получить автомобиль для такси](https://example.com/blog/chetyre-formata/)
+- [Такси в 2027 году: что меняется](https://example.com/blog/chto-menyaetsya-2027/)
+- [Документы на кредит автомобиля для такси](https://example.com/blog/dokumenty-dlya-kredita/)
+- [Электромобиль в такси](https://example.com/blog/elektromobili-v-taksi/)
+- [Иностранные водительские права в такси](https://example.com/blog/inostrannye-prava/)
+- [Как читать перечень Минпромторга](https://example.com/blog/kak-chitat-perechen/)
+- [Как проверить автомобиль по VIN](https://example.com/blog/kak-proverit-avto-po-vin/)
+- [Квота самозанятых в такси](https://example.com/blog/kvota-samozanyatym/)
+- [Лицензия на такси в 2026 году](https://example.com/blog/licenziya-taksi/)
+- [Маркировка интернет-рекламы](https://example.com/blog/markirovka-reklamy/)
+- [ОСАГО и ОСГОП для такси](https://example.com/blog/osago-osgop/)
+- [Такси после блокировки](https://example.com/blog/posle-blokirovki/)
+- [Споры при покупке автомобиля для такси](https://example.com/blog/spory-po-avto/)
+- [Спрос на такси по городам](https://example.com/blog/spox-po-gorodom/)
+- [Такси с 2026 года: что изменилось](https://example.com/blog/taksi-s-2026-goda-chto-menyaetsya/)
+- [Техническая сверка для такси](https://example.com/blog/tekhnicheskaya-sverka/)
+- [WMI и перечень Минпромторга](https://example.com/blog/wmi-i-perechen/)
+- [Автомобили для такси по брендам](https://example.com/brend/)
+- [АТС для такси](https://example.com/brend/ats/)
+- [Evolute для такси](https://example.com/brend/evolute/)
+- [Haval для такси](https://example.com/brend/haval/)
+- [Jeland для такси](https://example.com/brend/jeland/)
+- [Jetour для такси](https://example.com/brend/jetour/)
+- [КАМА для такси](https://example.com/brend/kama/)
+- [Lada для такси](https://example.com/brend/lada/)
+- [Москвич для такси](https://example.com/brend/moskvich/)
+- [Omoda для такси](https://example.com/brend/omoda/)
+- [Sollers для такси](https://example.com/brend/sollers/)
+- [Tenet для такси](https://example.com/brend/tenet/)
+- [UMO для такси](https://example.com/brend/umo/)
+- [Voyah для такси](https://example.com/brend/voyah/)
+- [Документы](https://example.com/dokumenty/)
+- [Частые вопросы](https://example.com/faq/)
+- [Как мы работаем](https://example.com/kak-rabotaet/)
+- [Контакты](https://example.com/kontakty/)
+- [Кредит на автомобиль для такси без первоначального взноса](https://example.com/kredit-bez-vznosa/)
+- [Кредит на автомобиль для такси](https://example.com/kredit/)
+- [Прямой лизинг на автомобиль](https://example.com/lizing/)
+- [Лендинги: авто для такси](https://example.com/lp/)
+- [Аренда авто под такси](https://example.com/lp/arenda-avto-pod-taksi/)
+- [Аренда с выкупом под такси](https://example.com/lp/arenda-s-vypokom-taxi/)
+- [Б/у авто для такси](https://example.com/lp/bu-avto-dlya-taksi/)
+- [Кредит на автомобиль под такси](https://example.com/lp/kredit-na-taxi/)
+- [Лизинг авто для такси](https://example.com/lp/lizing-dlya-taksi/)
+- [Такси без стажа](https://example.com/lp/taksi-bez-stazha/)
+- [Такси с иностранными правами](https://example.com/lp/taksi-s-inostrannymi-pravami/)
+- [О компании](https://example.com/o-kompanii/)
+- [Подбор автомобиля для такси](https://example.com/podbor/)
+- [Подключение к таксопарку](https://example.com/podklyuchenie-k-taksoparku/)
+- [Политика обработки персональных данных](https://example.com/politika/)
+- [Проверка автомобиля по VIN](https://example.com/proverka/)
+- [Б/у автомобиль для такси](https://example.com/situacii/b-u-avto/)
+- [Работа в такси без стажа](https://example.com/situacii/bez-stazha/)
+- [Электромобиль для такси](https://example.com/situacii/elektromobil/)
+- [Своё авто для такси](https://example.com/situacii/svoe-avto/)
+- [Словарь терминов такси](https://example.com/slovar/)
+- [Аренда](https://example.com/slovar/arenda/)
+- [Допуск](https://example.com/slovar/dopusk/)
+- [ЕГРЮЛ](https://example.com/slovar/egryul/)
+- [ИНН](https://example.com/slovar/inn/)
+- [ИП](https://example.com/slovar/ip/)
+- [КАСКО](https://example.com/slovar/kasko/)
+- [Квота самозанятых](https://example.com/slovar/kvota/)
+- [Лицензия такси](https://example.com/slovar/licenziya/)
+- [Лизинг](https://example.com/slovar/lizing/)
+- [Локализация](https://example.com/slovar/lokalizaciya/)
+- [ОГРН](https://example.com/slovar/ogrn/)
+- [ОСАГО](https://example.com/slovar/osago/)
+- [ОСГОП](https://example.com/slovar/osgop/)
+- [Патент](https://example.com/slovar/patent/)
+- [СПИК](https://example.com/slovar/spik/)
+- [Техническая сверка](https://example.com/slovar/tekhsverka/)
+- [VIN](https://example.com/slovar/vin/)
+- [Выкуп](https://example.com/slovar/vykup/)
+- [WMI](https://example.com/slovar/wmi/)
+- [Залог](https://example.com/slovar/zalog/)
+- [Кредит, аренда с выкупом, лизинг, аренда: сравнение](https://example.com/sravnenie-formatov/)
+- [Сравнение форматов и моделей](https://example.com/sravnenie/)
+- [Аренда без залога vs выкуп](https://example.com/sravnenie/arenda-bez-zaloga-vs-vykup/)
+- [Аренда vs выкуп](https://example.com/sravnenie/arenda-vs-vykup/)
+- [Электромобиль vs бензин](https://example.com/sravnenie/elektro-vs-benzin/)
+- [Haval Jolion vs Tenet T7](https://example.com/sravnenie/haval-jolion-vs-tenet-t7/)
+- [Кредит vs аренда](https://example.com/sravnenie/kredit-vs-arenda/)
+- [Кредит vs лизинг](https://example.com/sravnenie/kredit-vs-lizing/)
+- [Lada Vesta vs Moskvich 6](https://example.com/sravnenie/lada-vesta-vs-moskvich-6/)
+- [Лизинг vs аренда](https://example.com/sravnenie/lizing-vs-arenda/)
+- [Новый vs б/у](https://example.com/sravnenie/novyi-vs-bu/)
+- [СПИК vs баллы локализации](https://example.com/sravnenie/spik-vs-balлы/)
+- [Такси под ключ](https://example.com/taksi-pod-klyuch/)
+- [Вопросы и ответы по такси](https://example.com/voprosy/)
+- [Аренда на месяц возможна?](https://example.com/voprosy/arenda-mesyac/)
+- [Сколько баллов локализации нужно?](https://example.com/voprosy/balлы-lokalizacii/)
+- [Можно ли в такси без стажа?](https://example.com/voprosy/bez-stazha/)
+- [Как восстановить после блокировки?](https://example.com/voprosy/blokirovka-yandex/)
+- [Можно ли в такси с б/у машиной?](https://example.com/voprosy/bu-avto/)
+- [Какие документы для лицензии?](https://example.com/voprosy/dokumenty-dlya-licenzii/)
+- [Можно ли электромобиль в такси?](https://example.com/voprosy/elektromobil-taxi/)
+- [Можно ли работать в такси с иностранными правами?](https://example.com/voprosy/inostrannye-prava/)
+- [ИП или самозанятый?](https://example.com/voprosy/ip-ili-samozanyatyi/)
+- [Как выбрать таксопарк?](https://example.com/voprosy/kak-vybrat-park/)
+- [Кредит без взноса возможен?](https://example.com/voprosy/kredit-bez-vznosa/)
+- [Квота самозанятых в такси?](https://example.com/voprosy/kvota-samozanyatym/)
+- [Как обменять иностранные права?](https://example.com/voprosy/obmen-prav-procedura/)
+- [Нужен ли ОСАГО для такси?](https://example.com/voprosy/osago-taxi/)
+- [Что такое ОСГОП?](https://example.com/voprosy/osgop-taxi/)
+- [Какой налог для таксиста?](https://example.com/voprosy/patent-nalogi/)
+- [Что такое перечень Минпромторга?](https://example.com/voprosy/perechen-minpromtorg/)
+- [Как проверить лицензию парка?](https://example.com/voprosy/proverka-licenzii-parka/)
+- [Как проверить авто по VIN?](https://example.com/voprosy/proverka-vin/)
+- [Какие регионы с отсрочкой?](https://example.com/voprosy/regiony-otsrochki/)
+- [Кто ремонтирует арендованный авто?](https://example.com/voprosy/remont-obsluzhivanie/)
+- [Какие штрафы в такси?](https://example.com/voprosy/shtrafy-taxi/)
+- [Сколько ждать одобрения кредита?](https://example.com/voprosy/skolko-zhdat-odobreniya/)
+- [Какой стаж нужен для такси?](https://example.com/voprosy/stazh-i-vozrast/)
+- [Сколько стоит лицензия?](https://example.com/voprosy/stoimost-licenzii/)
+- [Как проходит техсверка?](https://example.com/voprosy/tekhsverka-procedura/)
+- [Сколько оформлять документы?](https://example.com/voprosy/vremya-oformleniya/)
+- [Выкуп без взноса?](https://example.com/voprosy/vykup-bez-vznosa/)
+- [Что такое залог при аренде?](https://example.com/voprosy/zalog-i-uderzhaniya/)
+- [Что удерживают при возврате авто?](https://example.com/voprosy/zalog-uderzhaniya/)
+- [Закон о локализации такси: что изменилось с 2026 года](https://example.com/zakon-o-lokalizacii-2026/)
+
+## Контакты
+
+- Телефон: +7 (000) 000-00-00
+- Почта: info@example.com
+- Адрес: Москва, адрес уточняется
+- Часы: Ежедневно 9:00–20:00

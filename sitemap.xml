@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://example.com/</loc>
     <lastmod>2026-12-23</lastmod>
@@ -43,6 +43,7 @@
     <loc>https://example.com/blog/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="uz-UZ" href="https://example.com/uz/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/blog/"/>
   </url>
   <url>
@@ -91,6 +92,7 @@
     <loc>https://example.com/blog/kak-proverit-avto-po-vin/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/blog/kak-proverit-avto-po-vin/"/>
+    <xhtml:link rel="alternate" hreflang="uz-UZ" href="https://example.com/uz/blog/kak-proverit-avto-po-vin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/blog/kak-proverit-avto-po-vin/"/>
   </url>
   <url>
@@ -154,6 +156,96 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/blog/wmi-i-perechen/"/>
   </url>
   <url>
+    <loc>https://example.com/brend/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/ats/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/ats/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/ats/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/evolute/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/evolute/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/evolute/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/haval/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/haval/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/haval/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/jeland/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/jeland/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/jeland/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/jetour/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/jetour/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/jetour/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/kama/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/kama/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/kama/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/lada/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/lada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/lada/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/moskvich/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/moskvich/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/moskvich/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/omoda/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/omoda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/omoda/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/sollers/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/sollers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/sollers/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/tenet/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/tenet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/tenet/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/umo/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/umo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/umo/"/>
+  </url>
+  <url>
+    <loc>https://example.com/brend/voyah/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/brend/voyah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/brend/voyah/"/>
+  </url>
+  <url>
+    <loc>https://example.com/dokumenty/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/dokumenty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/dokumenty/"/>
+  </url>
+  <url>
     <loc>https://example.com/faq/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/faq/"/>
@@ -200,6 +292,60 @@
     <xhtml:link rel="alternate" hreflang="tg-TJ" href="https://example.com/tj/lizing/"/>
     <xhtml:link rel="alternate" hreflang="ky-KG" href="https://example.com/kg/lizing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lizing/"/>
+  </url>
+  <url>
+    <loc>https://example.com/lp/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/lp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lp/"/>
+  </url>
+  <url>
+    <loc>https://example.com/lp/arenda-avto-pod-taksi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/lp/arenda-avto-pod-taksi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lp/arenda-avto-pod-taksi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/lp/arenda-s-vypokom-taxi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/lp/arenda-s-vypokom-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lp/arenda-s-vypokom-taxi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/lp/bu-avto-dlya-taksi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/lp/bu-avto-dlya-taksi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lp/bu-avto-dlya-taksi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/lp/kredit-na-taxi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/lp/kredit-na-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lp/kredit-na-taxi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/lp/lizing-dlya-taksi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/lp/lizing-dlya-taksi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lp/lizing-dlya-taksi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/lp/taksi-bez-stazha/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/lp/taksi-bez-stazha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lp/taksi-bez-stazha/"/>
+  </url>
+  <url>
+    <loc>https://example.com/lp/taksi-s-inostrannymi-pravami/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/lp/taksi-s-inostrannymi-pravami/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/lp/taksi-s-inostrannymi-pravami/"/>
+  </url>
+  <url>
+    <loc>https://example.com/o-kompanii/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/o-kompanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/o-kompanii/"/>
   </url>
   <url>
     <loc>https://example.com/podbor/</loc>
@@ -253,16 +399,394 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/situacii/svoe-avto/"/>
   </url>
   <url>
+    <loc>https://example.com/slovar/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/arenda/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/arenda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/arenda/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/dopusk/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/dopusk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/dopusk/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/egryul/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/egryul/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/egryul/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/inn/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/inn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/inn/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/ip/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/ip/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/ip/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/kasko/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/kasko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/kasko/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/kvota/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/kvota/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/kvota/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/licenziya/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/licenziya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/licenziya/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/lizing/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/lizing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/lizing/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/lokalizaciya/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/lokalizaciya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/lokalizaciya/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/ogrn/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/ogrn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/ogrn/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/osago/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/osago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/osago/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/osgop/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/osgop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/osgop/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/patent/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/patent/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/patent/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/spik/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/spik/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/spik/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/tekhsverka/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/tekhsverka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/tekhsverka/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/vin/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/vin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/vin/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/vykup/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/vykup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/vykup/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/wmi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/wmi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/wmi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/slovar/zalog/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/slovar/zalog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/slovar/zalog/"/>
+  </url>
+  <url>
     <loc>https://example.com/sravnenie-formatov/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie-formatov/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie-formatov/"/>
   </url>
   <url>
+    <loc>https://example.com/sravnenie/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/arenda-bez-zaloga-vs-vykup/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/arenda-bez-zaloga-vs-vykup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/arenda-bez-zaloga-vs-vykup/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/arenda-vs-vykup/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/arenda-vs-vykup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/arenda-vs-vykup/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/elektro-vs-benzin/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/elektro-vs-benzin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/elektro-vs-benzin/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/haval-jolion-vs-tenet-t7/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/haval-jolion-vs-tenet-t7/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/haval-jolion-vs-tenet-t7/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/kredit-vs-arenda/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/kredit-vs-arenda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/kredit-vs-arenda/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/kredit-vs-lizing/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/kredit-vs-lizing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/kredit-vs-lizing/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/lada-vesta-vs-moskvich-6/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/lada-vesta-vs-moskvich-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/lada-vesta-vs-moskvich-6/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/lizing-vs-arenda/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/lizing-vs-arenda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/lizing-vs-arenda/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/novyi-vs-bu/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/novyi-vs-bu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/novyi-vs-bu/"/>
+  </url>
+  <url>
+    <loc>https://example.com/sravnenie/spik-vs-balлы/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/sravnenie/spik-vs-balлы/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/sravnenie/spik-vs-balлы/"/>
+  </url>
+  <url>
     <loc>https://example.com/taksi-pod-klyuch/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/taksi-pod-klyuch/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/taksi-pod-klyuch/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/arenda-mesyac/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/arenda-mesyac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/arenda-mesyac/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/balлы-lokalizacii/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/balлы-lokalizacii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/balлы-lokalizacii/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/bez-stazha/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/bez-stazha/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/bez-stazha/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/blokirovka-yandex/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/blokirovka-yandex/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/blokirovka-yandex/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/bu-avto/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/bu-avto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/bu-avto/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/dokumenty-dlya-licenzii/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/dokumenty-dlya-licenzii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/dokumenty-dlya-licenzii/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/elektromobil-taxi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/elektromobil-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/elektromobil-taxi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/inostrannye-prava/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/inostrannye-prava/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/inostrannye-prava/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/ip-ili-samozanyatyi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/ip-ili-samozanyatyi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/ip-ili-samozanyatyi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/kak-vybrat-park/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/kak-vybrat-park/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/kak-vybrat-park/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/kredit-bez-vznosa/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/kredit-bez-vznosa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/kredit-bez-vznosa/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/kvota-samozanyatym/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/kvota-samozanyatym/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/kvota-samozanyatym/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/obmen-prav-procedura/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/obmen-prav-procedura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/obmen-prav-procedura/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/osago-taxi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/osago-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/osago-taxi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/osgop-taxi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/osgop-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/osgop-taxi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/patent-nalogi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/patent-nalogi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/patent-nalogi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/perechen-minpromtorg/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/perechen-minpromtorg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/perechen-minpromtorg/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/proverka-licenzii-parka/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/proverka-licenzii-parka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/proverka-licenzii-parka/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/proverka-vin/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/proverka-vin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/proverka-vin/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/regiony-otsrochki/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/regiony-otsrochki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/regiony-otsrochki/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/remont-obsluzhivanie/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/remont-obsluzhivanie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/remont-obsluzhivanie/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/shtrafy-taxi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/shtrafy-taxi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/shtrafy-taxi/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/skolko-zhdat-odobreniya/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/skolko-zhdat-odobreniya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/skolko-zhdat-odobreniya/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/stazh-i-vozrast/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/stazh-i-vozrast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/stazh-i-vozrast/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/stoimost-licenzii/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/stoimost-licenzii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/stoimost-licenzii/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/tekhsverka-procedura/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/tekhsverka-procedura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/tekhsverka-procedura/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/vremya-oformleniya/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/vremya-oformleniya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/vremya-oformleniya/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/vykup-bez-vznosa/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/vykup-bez-vznosa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/vykup-bez-vznosa/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/zalog-i-uderzhaniya/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/zalog-i-uderzhaniya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/zalog-i-uderzhaniya/"/>
+  </url>
+  <url>
+    <loc>https://example.com/voprosy/zalog-uderzhaniya/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/voprosy/zalog-uderzhaniya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/voprosy/zalog-uderzhaniya/"/>
   </url>
   <url>
     <loc>https://example.com/zakon-o-lokalizacii-2026/</loc>
@@ -299,6 +823,30 @@
     <xhtml:link rel="alternate" hreflang="tg-TJ" href="https://example.com/tj/arenda/"/>
     <xhtml:link rel="alternate" hreflang="ky-KG" href="https://example.com/kg/arenda/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/arenda/"/>
+  </url>
+  <url>
+    <loc>https://example.com/uz/blog/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="uz-UZ" href="https://example.com/uz/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://example.com/uz/blog/chetyre-formata/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uz-UZ" href="https://example.com/uz/blog/chetyre-formata/"/>
+  </url>
+  <url>
+    <loc>https://example.com/uz/blog/chto-menyaetsya-2027/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uz-UZ" href="https://example.com/uz/blog/chto-menyaetsya-2027/"/>
+  </url>
+  <url>
+    <loc>https://example.com/uz/blog/kak-proverit-avto-po-vin/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://example.com/blog/kak-proverit-avto-po-vin/"/>
+    <xhtml:link rel="alternate" hreflang="uz-UZ" href="https://example.com/uz/blog/kak-proverit-avto-po-vin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/blog/kak-proverit-avto-po-vin/"/>
   </url>
   <url>
     <loc>https://example.com/uz/faq/</loc>
@@ -518,119 +1066,236 @@
   </url>
   <url>
     <loc>https://example.com/avto/lada-granta/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/sedan.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/lada-iskra/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/sedan.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/lada-vesta/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/sedan.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/lada-aura/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/sedan.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/lada-largus/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/wagon.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/lada-niva-legend/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/lada-niva-travel/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/moskvich-3/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/moskvich-3e/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/moskvich-6/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/sedan.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/moskvich-8/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/moskvich-m70/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/sedan.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/moskvich-m90/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/sollers-sp7/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/van.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/sollers-sf1/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/van.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/evolute-i-joy/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/electric.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/evolute-i-sky/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/electric.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/evolute-i-space/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/electric.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/voyah-free/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/electric.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/voyah-dream/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/electric.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/voyah-passion/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/electric.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/umo-5/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/kama-atom/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/hatchback.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/ats-2022-01-cng/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/van.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/ats-2022-01-lpg/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/van.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/haval-jolion/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/haval-f7/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/haval-f7x/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/haval-h3/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/haval-dargo/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/tenet-t7/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/tenet-t4l/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/tenet-t8/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/tenet-a8/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/omoda-c5/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/omoda-c7/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/jetour-x70-plus/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/jetour-dashing/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://example.com/avto/jeland-j6/</loc>
+    <image:image>
+      <image:loc>https://example.com/img/cars/crossover.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
