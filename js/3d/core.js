@@ -213,6 +213,8 @@ export function dragSpin(el, { speed = 0.008 } = {}) {
   let lastX = 0;
   el.style.touchAction = 'pan-y';
   el.addEventListener('pointerdown', (e) => {
+    // Захват указателя переносит click на сцену: кнопки и поля внутри неё переставали работать.
+    if (e.button || e.target.closest('a, button, input, select, textarea, label, summary, form')) return;
     state.dragging = true;
     lastX = e.clientX;
     state.velocity = 0;

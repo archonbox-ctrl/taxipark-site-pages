@@ -54,7 +54,12 @@ function update(time) {
     header.classList.toggle('is-scrolled', y > 24);
     if (Math.abs(y - lastY) > 2) header.classList.toggle('is-hidden', down && y > window.innerHeight * 1.2);
   }
-  if (sticky && lead) sticky.classList.toggle('is-off', lead.getBoundingClientRect().top < window.innerHeight * 0.8 && lead.getBoundingClientRect().bottom > 0);
+  if (sticky) {
+    // Нижняя панель не закрывает кнопки первого экрана и блок звонка.
+    const box = lead?.getBoundingClientRect();
+    const overLead = box && box.top < window.innerHeight * 0.8 && box.bottom > 0;
+    sticky.classList.toggle('is-off', Boolean(overLead) || (Boolean(hero) && y < window.innerHeight * 0.6));
+  }
   heroStep();
 
   if (!reduced) {

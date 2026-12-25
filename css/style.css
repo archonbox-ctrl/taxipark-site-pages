@@ -792,3 +792,33 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
   .model-name { font-size: 14px; }
   .model-meta { font-size: 10px; gap: 4px; margin-top: 4px; }
 }
+
+/* Звонок вместо формы, пока заявки некуда отправлять */
+.call-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.call-list li { padding-left: 24px; position: relative; }
+.call-list li::before { content: "✓"; position: absolute; left: 0; color: var(--yellow); font-weight: 700; }
+.call-panel .call-btn { flex-direction: column; gap: 4px; min-height: 76px; height: auto; justify-content: center; }
+.call-panel .call-btn b { font-size: 22px; letter-spacing: 0.02em; white-space: nowrap; }
+.sticky-cta .btn { white-space: nowrap; }
+
+/* Приезжий водитель: язык и звонок видны сразу */
+.head-langs { display: flex; gap: 4px; margin-left: auto; }
+.head-langs + .menu-btn { margin-left: 0; }
+@media (min-width: 1380px) { .head-langs { display: none; } }
+@media (max-width: 559px) {
+  .head-langs .lang { min-width: 34px; }
+  .menu-btn { padding: 8px 12px; }
+  .menu-btn span:not(.menu-bars) { display: none; }
+  .logo small { display: none; }
+  .logo b { font-size: 17px; }
+}
+.hero-call { display: inline-block; margin-top: 14px; padding: 10px 14px; font-weight: 700; color: var(--snow); background: rgba(11, 14, 36, 0.86); box-shadow: inset 3px 0 0 var(--yellow); }
+.hero-call b { color: var(--yellow); white-space: nowrap; }
+@media (max-width: 900px) { .hero-call { margin-top: 8px; } }
+/* Невысокие ноутбуки: убираем украшения, чтобы кнопки и звонок помещались на первом экране */
+@media (min-width: 981px) and (max-height: 860px) {
+  .hero-copy .hud-chip, .hero-copy .eyebrow, .hero-copy .hero-note { display: none; }
+  .hero-copy h1 { font-size: min(8.4vh, 64px); }
+  .hero-copy .lead { margin-bottom: 8px; }
+}
+@media (max-width: 400px) { .logo img { width: 34px; height: 34px; } .logo b { font-size: 14px; } .logo { gap: 6px; min-width: 0; } .head-langs { gap: 3px; } .head-langs .lang { min-width: 30px; padding: 0 3px; } .menu-btn { padding: 8px 10px; flex: none; } }
