@@ -833,3 +833,9 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
 }
 /* На узком телефоне длинное слово вроде «первоначального» не должно уходить за край */
 @media (max-width: 420px) { .phero-inner h1, .lp-text h1 { font-size: min(30px, 7.6vw); overflow-wrap: break-word; } }
+/* На 360px длинные слова и кнопка звонка должны помещаться в рамку */
+.call-panel { grid-template-columns: minmax(0, 1fr); }
+.call-panel .call-btn { min-width: 0; white-space: normal; text-align: center; }
+.verdict > * { min-width: 0; }
+.verdict h3 { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 420px) { .verdict h3 { font-size: 18px; } .call-panel .call-btn { padding-inline: 12px; } .call-panel .call-btn b { font-size: 20px; } }

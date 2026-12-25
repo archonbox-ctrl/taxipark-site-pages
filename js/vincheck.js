@@ -7,11 +7,18 @@
  * без сети и без отправки VIN на сервер.
  */
 
-/** Оставляет только латиницу и цифры, приводит к верхнему регистру. */
-export function normalizeVin(raw) {
+// С русской раскладкой водитель набирает буквы, неотличимые от латинских. Буквы O в VIN не бывает: это ноль.
+const LOOKALIKE = { А: 'A', В: 'B', Е: 'E', К: 'K', М: 'M', Н: 'H', Р: 'P', С: 'C', Т: 'T', У: 'Y', Х: 'X', О: '0', O: '0' };
+
+function latinize(raw) {
   return String(raw ?? '')
     .toUpperCase()
-    .replace(/[^A-Z0-9]/g, '');
+    .replace(/[АВЕКМНРСТУХОO]/g, (char) => LOOKALIKE[char]);
+}
+
+/** Оставляет только латиницу и цифры, приводит к верхнему регистру. */
+export function normalizeVin(raw) {
+  return latinize(raw).replace(/[^A-Z0-9]/g, '');
 }
 
 /** WMI — первые три символа VIN. */
@@ -28,10 +35,14 @@ export function findMatches(models, rawVin) {
 
 /**
  * Возвращает структурированный вердикт.
- * status: too_short | not_found | found
+ * status: retype | too_short | not_found | found
  * selected — модель, которую пользователь выбрал вручную (если выбрал).
  */
 export function checkVehicle(models, rawVin, selectedPath = '') {
+  // Молча выброшенная буква сдвигает код и даёт ложное «не возьмут».
+  if (/(?![A-Z])\p{L}/u.test(latinize(rawVin))) {
+    return { status: 'retype', vin: '', wmi: '' };
+  }
   const vin = normalizeVin(rawVin);
   if (vin.length < 3) {
     return { status: 'too_short', vin, wmi: '' };
@@ -65,6 +76,9 @@ export function formatResult(result, ui = {}) {
 
   if (result.status === 'too_short') {
     return `<p>${label('empty')}</p>`;
+  }
+  if (result.status === 'retype') {
+    return `<p>${label('retype')}</p>`;
   }
 
   const found = result.status === 'found';
