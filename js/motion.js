@@ -148,9 +148,9 @@ function observe() {
   setTimeout(() => document.querySelectorAll('[data-reveal],[data-split],[data-type],[data-roll]').forEach((el) => io.observe(el)), delay);
 }
 
-// Для браузеров без cross-document View Transitions — жёлтая шторка.
+// Переход: шторка закрывает экран до загрузки новой страницы, там она уезжает (CSS .wipe-in).
 function wipe() {
-  if (reduced || 'onpagereveal' in window) return;
+  if (reduced) return;
   const layer = document.querySelector('.wipe');
   if (!layer) return;
   document.addEventListener('click', (event) => {
@@ -160,7 +160,9 @@ function wipe() {
     const url = new URL(link.href, location.href);
     if (url.origin !== location.origin || url.pathname === location.pathname) return;
     event.preventDefault();
+    document.documentElement.classList.remove('wipe-in');
     layer.classList.add('is-on');
+    try { sessionStorage.setItem('wipe', '1'); } catch { /* приватный режим */ }
     setTimeout(() => { location.href = url.href; }, 220);
   });
   window.addEventListener('pageshow', () => layer.classList.remove('is-on'));

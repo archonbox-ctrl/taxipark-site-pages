@@ -23,7 +23,7 @@
 - Telefon: +7 (000) 000-00-00
 - Email: info@example.com
 - Manzil: Moskva, manzil aniqlanmoqda
-- Ish vaqti: Telefon orqali aniqlanadi
+- Ish vaqti: Aniqlanmoqda
 
 ## Narxlar saytda e’lon qilinmaydi: shartlar individual hisoblanadi.
 

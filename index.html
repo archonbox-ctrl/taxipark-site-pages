@@ -31,8 +31,9 @@
   <link rel="apple-touch-icon" href="/taxipark-site-pages/img/logo-touch.png">
   <link rel="stylesheet" href="/taxipark-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/taxipark-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Таксопарк в Москве: машины под такси","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","telephone":"+7 (000) 000-00-00","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Да. Работаем с новыми и подержанными машинами. Для б/у обязательна проверка VIN: автомобиль должен подходить по перечню или иметь действующее исключение по прежней записи в реестре такси."},"name":"Можно ли взять б/у автомобиль под такси?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Стоимость зависит от модели, комплектации, года, первоначального взноса, срока и решения банка или лизингодателя. Мы считаем условия индивидуально после короткого разговора."},"name":"Почему на сайте нет цен?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"При аренде с выкупом машина остаётся у парка до выполнения условий договора, а выкуп происходит по графику. В лизинге автомобиль сразу принадлежит лизинговой компании, а водитель получает его в собственность в конце срока."},"name":"Чем аренда с выкупом отличается от лизинга?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Проверьте по VIN на странице «Проверка»: мы покажем, есть ли код производителя в перечне. Окончательное решение зависит от модификации и региона регистрации."},"name":"Подходит ли моя модель для такси?"}]}]</script>
-  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Таксопарк в Москве: машины под такси","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Да. Работаем с новыми и подержанными машинами. Для б/у обязательна проверка VIN: автомобиль должен подходить по перечню или иметь действующее исключение по прежней записи в реестре такси."},"name":"Можно ли взять б/у автомобиль под такси?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Стоимость зависит от модели, комплектации, года, первоначального взноса, срока и решения банка или лизингодателя. Мы считаем условия индивидуально после короткого разговора."},"name":"Почему на сайте нет цен?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"При аренде с выкупом машина остаётся у парка до выполнения условий договора, а выкуп происходит по графику. В лизинге автомобиль сразу принадлежит лизинговой компании, а водитель получает его в собственность в конце срока."},"name":"Чем аренда с выкупом отличается от лизинга?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Проверьте по VIN на странице «Проверка»: мы покажем, есть ли код производителя в перечне. Окончательное решение зависит от модификации и региона регистрации."},"name":"Подходит ли моя модель для такси?"}]}]</script>
+  
+  <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('wipe')){sessionStorage.removeItem('wipe');d.classList.add('wipe-in')}}catch(e){}})(document.documentElement)</script>
   
 <script>try{if(!sessionStorage.getItem('boot')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('boot-on');sessionStorage.setItem('boot','1')}}catch(e){}</script>
 
@@ -83,7 +84,7 @@
           <span class="lang current">ru<span class="sr-only"> Русский</span></span><a class="lang" href="/taxipark-site-pages/uz/" lang="uz-UZ">uz<span class="sr-only"> O‘zbek</span></a><a class="lang" href="/taxipark-site-pages/tj/" lang="tg">tj<span class="sr-only"> Тоҷикӣ</span></a><a class="lang" href="/taxipark-site-pages/kg/" lang="ky">kg<span class="sr-only"> Кыргызча</span></a>
         </div>
         
-        <a class="phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
+        
       </div>
     </nav>
   </header>
@@ -117,7 +118,10 @@
     </div>
 
     <div class="hero-frame" data-hero-frame data-drag>
-      <img class="hero-poster" src="/taxipark-site-pages/img/hero-poster.webp" alt="" width="1600" height="900" fetchpriority="high">
+      <picture>
+        <source media="(max-width: 900px)" srcset="/taxipark-site-pages/img/hero-poster-m.webp" width="780" height="1688">
+        <img class="hero-poster" src="/taxipark-site-pages/img/hero-poster.webp" alt="" width="1600" height="900" fetchpriority="high">
+      </picture>
       <div class="scene" data-scene="hero"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-copy" data-hero-copy>
@@ -183,7 +187,7 @@
         <li data-step data-short="Машина">
           <span class="step-no">Точка 04</span>
           <h3>Готовим машину</h3>
-          <p>Страховки, оклейка и регистрация по договору с партнёром.</p>
+          <p>Страховки, оклейка и регистрация — по договору.</p>
           
         </li>
         
@@ -495,7 +499,7 @@
       <p>Оставьте номер: проверим VIN, посчитаем условия и объясним всё по-человечески.</p>
       <img class="lead-mascot" src="/taxipark-site-pages/img/mascot-keys.webp" alt="Михалыч, маскот таксопарка «Высотка»" width="516" height="900" loading="lazy" decoding="async">
     </div>
-    <form class="lead-form panel" data-lead-form data-endpoint="" data-msg-ok="Спасибо! Заявка принята, скоро свяжемся." data-msg-error="Проверьте имя и телефон: нужен корректный номер." novalidate>
+    <form class="lead-form panel" data-lead-form data-endpoint="" data-msg-ok="Сайт пока в тестовом режиме, заявка не отправлена." data-msg-error="Проверьте имя и телефон: нужен корректный номер." novalidate>
       <h3 class="panel-title">Оставить заявку</h3>
       <p class="panel-hint">Перезвоним, уточним ситуацию и пришлём условия под вашу модель.</p>
       <input type="hidden" name="source" value="/taxipark-site-pages/">
@@ -520,7 +524,7 @@
       </label>
       <button class="btn btn-block" type="submit">Отправить</button>
       <p class="form-status" data-form-status role="status" aria-live="polite"></p>
-      <p class="form-demo">Демо-режим: заявка не отправляется, пока не подключён шлюз.</p>
+      <p class="form-demo">Сайт пока в тестовом режиме: заявки не отправляются.</p>
     </form>
   </div>
 </section>
@@ -555,10 +559,9 @@
         <p class="foot-slogan">Сначала проверка, потом ключи</p>
         <p>Новые и б/у автомобили: кредит, аренда с правом выкупа, прямой лизинг, аренда.</p>
         <ul class="foot-list">
-          <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
-          <li><a href="mailto:info@example.com">info@example.com</a></li>
+          <li>Телефон и почта появятся позже.</li>
           <li>Москва, адрес уточняется</li>
-          <li>Уточняются по телефону</li>
+          
         </ul>
       </div>
       <div>
@@ -600,7 +603,7 @@
   </footer>
 
   <nav class="sticky-cta" data-sticky aria-label="Заявка">
-    <a class="btn btn-ghost" href="tel:+70000000000">Позвонить</a>
+    
     <a class="btn" href="#zayavka">Заявка</a>
   </nav>
 

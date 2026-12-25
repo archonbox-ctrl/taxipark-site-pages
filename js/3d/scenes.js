@@ -258,7 +258,7 @@ function route(host) {
     sign.position.copy(p);
     sign.rotation.y = Math.atan2(tan.x, tan.z) + Math.PI;
     scene.add(sign);
-    return u;
+    return { u, at: Math.min(1, u + 0.035), sign };
   });
 
   const car = buildCar('crossover');
@@ -303,7 +303,16 @@ function route(host) {
     snow.userData.fall(dt, t, 0.4);
 
     let now = 0;
-    marks.forEach((m, i) => { if (u >= m - 0.09) now = i; });
+    const length = curve.getLength();
+    const narrow = view.width <= 900;
+    marks.forEach(({ u: m, at, sign }, i) => {
+      if (u >= m - 0.09) now = i;
+      const ahead = (at - u) * length;
+      const lift = clamp((7 - ahead) / 5);
+      sign.position.y = lift * lift * 9;
+      sign.visible = lift < 1;
+      sign.scale.setScalar(narrow ? 0.62 : 1);
+    });
     if (now !== active) {
       active = now;
       panels.forEach((el, i) => el.classList.toggle('is-active', i === active));

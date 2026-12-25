@@ -132,7 +132,7 @@ function initLeadForm() {
   const say = (text, kind) => {
     if (!status) return;
     status.textContent = text;
-    status.classList.remove('ok', 'error');
+    status.classList.remove('ok', 'warn', 'error');
     if (kind) status.classList.add(kind);
   };
 
@@ -172,8 +172,7 @@ function initLeadForm() {
     // не покидает браузер, но пользователь получает понятный ответ.
     if (!endpoint) {
       console.info('Демо-режим формы, заявка не отправлена:', payload);
-      say(form.dataset.msgOk || 'Спасибо! Заявка принята.', 'ok');
-      form.reset();
+      say(form.dataset.msgOk || 'Сайт в тестовом режиме, заявка не отправлена.', 'warn');
       return;
     }
 

@@ -26,8 +26,9 @@
   <link rel="apple-touch-icon" href="/taxipark-site-pages/img/logo-touch.png">
   <link rel="stylesheet" href="/taxipark-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/taxipark-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Таксопарк в Москве: машины под такси","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","telephone":"+7 (000) 000-00-00","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"Vehicle","additionalProperty":[{"@type":"PropertyValue","name":"WMI","value":"EEL"},{"@type":"PropertyValue","name":"Основание допуска в такси","value":"есть в перечне Минпромторга"}],"brand":{"@type":"Brand","name":"Москвич"},"model":"М90","name":"Москвич М90","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/avto/moskvich-m90/","vehicleConfiguration":"М90"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/","name":"Главная","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/avto/","name":"Автомобили","position":2},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/avto/moskvich-m90/","name":"Москвич М90","position":3}]}]</script>
-  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Таксопарк в Москве: машины под такси","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"Vehicle","additionalProperty":[{"@type":"PropertyValue","name":"WMI","value":"EEL"},{"@type":"PropertyValue","name":"Основание допуска в такси","value":"есть в перечне Минпромторга"}],"brand":{"@type":"Brand","name":"Москвич"},"model":"М90","name":"Москвич М90","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/avto/moskvich-m90/","vehicleConfiguration":"М90"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/","name":"Главная","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/avto/","name":"Автомобили","position":2},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/avto/moskvich-m90/","name":"Москвич М90","position":3}]}]</script>
+  
+  <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('wipe')){sessionStorage.removeItem('wipe');d.classList.add('wipe-in')}}catch(e){}})(document.documentElement)</script>
   
 </head>
 <body class="page-model sec-catalog">
@@ -72,7 +73,7 @@
       </ul>
       <div class="menu-side">
         
-        <a class="phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
+        
       </div>
     </nav>
   </header>
@@ -188,7 +189,7 @@
       <p>Оставьте номер: проверим VIN, посчитаем условия и объясним всё по-человечески.</p>
       <img class="lead-mascot" src="/taxipark-site-pages/img/mascot-keys.webp" alt="Михалыч, маскот таксопарка «Высотка»" width="516" height="900" loading="lazy" decoding="async">
     </div>
-    <form class="lead-form panel" data-lead-form data-endpoint="" data-msg-ok="Спасибо! Заявка принята, скоро свяжемся." data-msg-error="Проверьте имя и телефон: нужен корректный номер." novalidate>
+    <form class="lead-form panel" data-lead-form data-endpoint="" data-msg-ok="Сайт пока в тестовом режиме, заявка не отправлена." data-msg-error="Проверьте имя и телефон: нужен корректный номер." novalidate>
       <h3 class="panel-title">Оставить заявку</h3>
       <p class="panel-hint">Перезвоним, уточним ситуацию и пришлём условия под вашу модель.</p>
       <input type="hidden" name="source" value="/taxipark-site-pages/avto/moskvich-m90/">
@@ -213,7 +214,7 @@
       </label>
       <button class="btn btn-block" type="submit">Отправить</button>
       <p class="form-status" data-form-status role="status" aria-live="polite"></p>
-      <p class="form-demo">Демо-режим: заявка не отправляется, пока не подключён шлюз.</p>
+      <p class="form-demo">Сайт пока в тестовом режиме: заявки не отправляются.</p>
     </form>
   </div>
 </section>
@@ -248,10 +249,9 @@
         <p class="foot-slogan">Сначала проверка, потом ключи</p>
         <p>Новые и б/у автомобили: кредит, аренда с правом выкупа, прямой лизинг, аренда.</p>
         <ul class="foot-list">
-          <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
-          <li><a href="mailto:info@example.com">info@example.com</a></li>
+          <li>Телефон и почта появятся позже.</li>
           <li>Москва, адрес уточняется</li>
-          <li>Уточняются по телефону</li>
+          
         </ul>
       </div>
       <div>
@@ -293,7 +293,7 @@
   </footer>
 
   <nav class="sticky-cta" data-sticky aria-label="Заявка">
-    <a class="btn btn-ghost" href="tel:+70000000000">Позвонить</a>
+    
     <a class="btn" href="#zayavka">Заявка</a>
   </nav>
 
