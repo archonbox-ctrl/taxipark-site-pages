@@ -18,6 +18,13 @@
 
 - [Butun katalog](https://archonbox-ctrl.github.io/taxipark-site-pages/avto/)
 
+## Moskva viloyatidagi haydovchilarga
+
+- [Moskva viloyatidagi haydovchilarga](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/moskovskaya-oblast/): Moskva viloyatidan bo‘lgan haydovchi taksi uchun mashinani kreditga, sotib olish huquqi bilan ijaraga, lizingga yoki oddiy ijaraga olishi mumkin. Biz Moskvada ishlaymiz, shuning uchun rasmiylashtirish va mashina uchun kelish kerak.
+- [Viloyat aeroportlari: taksichi uchun qoidalar](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/moskovskaya-oblast/aeroporty/): Sheremetyevo (Ximki), Domodedovo va Jukovskiy Moskva viloyatida joylashgan. U yerda buyurtmani xizmat ilovasi yoki rasmiy peshtaxtalar orqali oling. Yo‘lovchilarga borib safar taklif qilish mumkin emas: buning uchun jarima bor.
+- [Moskva yoki viloyat: qaysi ruxsatnoma kerak](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/moskovskaya-oblast/moskva-i-oblast/): Bu ikki xil ruxsatnoma. Viloyatdagi buyurtmalar uchun viloyat ruxsatnomasi, Moskvadagi buyurtmalar uchun Moskva ruxsatnomasi kerak va unga mashina sariq bo‘lishi shart. Qayerda ro‘yxatda turishingiz ham muhim.
+- [Moskva viloyatida taksi ruxsatnomasi](https://archonbox-ctrl.github.io/taxipark-site-pages/uz/moskovskaya-oblast/razreshenie-na-taksi/): Ruxsatnomani Moskva viloyati transport va yo‘l infratuzilmasi vazirligi beradi. O‘zini o‘zi band qilgan shaxs boshqa hududda ro‘yxatda bo‘lsa ham olishi mumkin. Ruxsatnomasiz va mashina taksi reyestrida bo‘lmasa buyurtma olib bo‘lmaydi.
+
 ## Kontaktlar
 
 - Telefon: +7 (000) 000-00-00
