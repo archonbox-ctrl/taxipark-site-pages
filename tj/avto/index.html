@@ -90,7 +90,8 @@
   <main id="main">
     
 
-<section class="phero">
+
+<section class="phero shero">
   <div class="phero-art" data-parallax="0.22">
 <picture class="art">
   <source media="(max-width: 760px)" srcset="/taxipark-site-pages/img/bg/garage-800.webp">
@@ -106,32 +107,26 @@
   </ol>
 </nav>
 
-    <p class="eyebrow">Гараж</p>
     <h1 data-split>Каталоги мошинҳо барои таксӣ</h1>
-    <p class="lead">Ҳамаи моделҳо аз рӯйхати Вазорати саноат ва тиҷорат, ки дар таксӣ истифода кардан мумкин аст. Дар назди ҳар модел рамзи WMI нишон дода шудааст.</p>
-    
-    
-<aside class="tip" data-tip>
-  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
-  <p><b>Михалыч</b><span data-type>Модели худро ҷӯед, аммо дар хотир доред: рамзи VIN ва модификатсия ҳал мекунад, на тамға.</span></p>
-</aside>
-
+    <p class="lead">Моделҳо аз рӯйхати таксӣ. Мошини худро ёбед.</p>
+    <ul class="shero-facts">
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 13l2-6h12l4 6v5h-3v-2H6v2H3zm3.5-4l-1.3 4h13l-2.7-4zM5 15h3v-1H5zm11 0h3v-1h-3z"/></svg><span>40 модел</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 13l4-4 4 4 8-9 4 4-12 13z"/></svg><span>Санҷиш аз рӯи VIN</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2l10 6H2zM4 10h3v8H4zm6.5 0h3v8h-3zM17 10h3v8h-3zM2 19h20v3H2z"/></svg><span>Кредит, иҷора, лизинг</span></li>
+    </ul>
+    <p><a class="btn btn-magnetic" href="/taxipark-site-pages/tj/proverka/">Санҷиши VIN</a></p>
   </div>
 </section>
 
 
-<div class="wrap section">
+
+<div class="wrap section catalog">
   <form class="filters panel" data-filters>
+    <div class="brand-chips" role="group" aria-label="Бренд" data-lenis-prevent>
+      <button type="button" data-brand-chip="" aria-pressed="true">Ҳама</button>
+      <button type="button" data-brand-chip="Evolute" aria-pressed="false">Evolute</button><button type="button" data-brand-chip="Haval" aria-pressed="false">Haval</button><button type="button" data-brand-chip="Jeland" aria-pressed="false">Jeland</button><button type="button" data-brand-chip="Jetour" aria-pressed="false">Jetour</button><button type="button" data-brand-chip="Lada" aria-pressed="false">Lada</button><button type="button" data-brand-chip="Omoda" aria-pressed="false">Omoda</button><button type="button" data-brand-chip="Sollers" aria-pressed="false">Sollers</button><button type="button" data-brand-chip="Tenet" aria-pressed="false">Tenet</button><button type="button" data-brand-chip="UMO" aria-pressed="false">UMO</button><button type="button" data-brand-chip="Voyah" aria-pressed="false">Voyah</button><button type="button" data-brand-chip="АТС" aria-pressed="false">АТС</button><button type="button" data-brand-chip="КАМА" aria-pressed="false">КАМА</button><button type="button" data-brand-chip="Москвич" aria-pressed="false">Москвич</button>
+    </div>
     <label class="field">
       <span>Ҷустуҷӯ</span>
       <input type="search" data-filter-text placeholder="Бренд ё модел">
-    </label>
-    <label class="field">
-      <span>Бренд</span>
-      <select data-filter-brand>
-        <option value="">Ҳама</option>
-        <option value="Evolute">Evolute</option><option value="Haval">Haval</option><option value="Jeland">Jeland</option><option value="Jetour">Jetour</option><option value="Lada">Lada</option><option value="Omoda">Omoda</option><option value="Sollers">Sollers</option><option value="Tenet">Tenet</option><option value="UMO">UMO</option><option value="Voyah">Voyah</option><option value="АТС">АТС</option><option value="КАМА">КАМА</option><option value="Москвич">Москвич</option>
-      </select>
     </label>
     <p class="counter" data-model-count></p>
   </form>
@@ -140,7 +135,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/lada-granta/" data-brand="Lada" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Lada Granta" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/sedan.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/lada-granta.webp"><img src="/taxipark-site-pages/img/cars/lada-granta.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Lada</span>
   <span class="model-name">Lada Granta</span>
   <span class="model-meta"><span class="model-wmi">VIN XTA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -149,7 +144,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/lada-iskra/" data-brand="Lada" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Lada Iskra" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/sedan.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/lada-iskra.webp"><img src="/taxipark-site-pages/img/cars/lada-iskra.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Lada</span>
   <span class="model-name">Lada Iskra</span>
   <span class="model-meta"><span class="model-wmi">VIN XTA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -158,7 +153,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/lada-vesta/" data-brand="Lada" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Lada Vesta" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/sedan.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/lada-vesta.webp"><img src="/taxipark-site-pages/img/cars/lada-vesta.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Lada</span>
   <span class="model-name">Lada Vesta</span>
   <span class="model-meta"><span class="model-wmi">VIN XTA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -167,7 +162,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/lada-aura/" data-brand="Lada" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Lada Aura" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/sedan.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/lada-aura.webp"><img src="/taxipark-site-pages/img/cars/lada-aura.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Lada</span>
   <span class="model-name">Lada Aura</span>
   <span class="model-meta"><span class="model-wmi">VIN XTA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -176,7 +171,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/lada-largus/" data-brand="Lada" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Lada Largus" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/wagon.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/lada-largus.webp"><img src="/taxipark-site-pages/img/cars/lada-largus.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Lada</span>
   <span class="model-name">Lada Largus</span>
   <span class="model-meta"><span class="model-wmi">VIN XTA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -185,7 +180,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/lada-niva-legend/" data-brand="Lada" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Lada Niva Legend" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/lada-niva-legend.webp"><img src="/taxipark-site-pages/img/cars/lada-niva-legend.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Lada</span>
   <span class="model-name">Lada Niva Legend</span>
   <span class="model-meta"><span class="model-wmi">VIN XTA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -194,7 +189,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/lada-niva-travel/" data-brand="Lada" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Lada Niva Travel" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/lada-niva-travel.webp"><img src="/taxipark-site-pages/img/cars/lada-niva-travel.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Lada</span>
   <span class="model-name">Lada Niva Travel</span>
   <span class="model-meta"><span class="model-wmi">VIN XTA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -203,7 +198,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/lada-azimut/" data-brand="Lada" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Lada Azimut" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/lada-azimut.webp"><img src="/taxipark-site-pages/img/cars/lada-azimut.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Lada</span>
   <span class="model-name">Lada Azimut</span>
   <span class="model-meta"><span class="model-wmi">VIN XTA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -212,7 +207,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/moskvich-3/" data-brand="Москвич" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Москвич 3" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/moskvich-3.webp"><img src="/taxipark-site-pages/img/cars/moskvich-3.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Москвич</span>
   <span class="model-name">Москвич 3</span>
   <span class="model-meta"><span class="model-wmi">VIN X7L, XTC…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -221,7 +216,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/moskvich-3e/" data-brand="Москвич" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Москвич 3е" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/moskvich-3e.webp"><img src="/taxipark-site-pages/img/cars/moskvich-3e.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Москвич</span>
   <span class="model-name">Москвич 3е</span>
   <span class="model-meta"><span class="model-wmi">VIN X7L, XTC…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -230,7 +225,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/moskvich-6/" data-brand="Москвич" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Москвич 6" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/sedan.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/moskvich-6.webp"><img src="/taxipark-site-pages/img/cars/moskvich-6.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Москвич</span>
   <span class="model-name">Москвич 6</span>
   <span class="model-meta"><span class="model-wmi">VIN X7L…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -239,7 +234,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/moskvich-8/" data-brand="Москвич" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Москвич 8" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/moskvich-8.webp"><img src="/taxipark-site-pages/img/cars/moskvich-8.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Москвич</span>
   <span class="model-name">Москвич 8</span>
   <span class="model-meta"><span class="model-wmi">VIN X7L…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -248,7 +243,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/moskvich-m70/" data-brand="Москвич" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Москвич М70" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/moskvich-m70.webp"><img src="/taxipark-site-pages/img/cars/moskvich-m70.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Москвич</span>
   <span class="model-name">Москвич М70</span>
   <span class="model-meta"><span class="model-wmi">VIN EEL…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -257,7 +252,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/moskvich-m90/" data-brand="Москвич" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Москвич М90" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/moskvich-m90.webp"><img src="/taxipark-site-pages/img/cars/moskvich-m90.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Москвич</span>
   <span class="model-name">Москвич М90</span>
   <span class="model-meta"><span class="model-wmi">VIN EEL…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -266,7 +261,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/sollers-sp7/" data-brand="Sollers" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Sollers SP7" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/van.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/sollers-sp7.webp"><img src="/taxipark-site-pages/img/cars/sollers-sp7.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Sollers</span>
   <span class="model-name">Sollers SP7</span>
   <span class="model-meta"><span class="model-wmi">VIN EBE…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -275,7 +270,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/sollers-sf1/" data-brand="Sollers" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Sollers SF1" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/van.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/sollers-sf1.webp"><img src="/taxipark-site-pages/img/cars/sollers-sf1.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Sollers</span>
   <span class="model-name">Sollers SF1</span>
   <span class="model-meta"><span class="model-wmi">VIN EBE…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -284,7 +279,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/evolute-i-joy/" data-brand="Evolute" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Evolute I-JOY" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/electric.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/evolute-i-joy.webp"><img src="/taxipark-site-pages/img/cars/evolute-i-joy.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Evolute</span>
   <span class="model-name">Evolute I-JOY</span>
   <span class="model-meta"><span class="model-wmi">VIN EDA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -293,7 +288,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/evolute-i-sky/" data-brand="Evolute" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Evolute I-SKY" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/electric.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/evolute-i-sky.webp"><img src="/taxipark-site-pages/img/cars/evolute-i-sky.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Evolute</span>
   <span class="model-name">Evolute I-SKY</span>
   <span class="model-meta"><span class="model-wmi">VIN EDA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -302,7 +297,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/evolute-i-space/" data-brand="Evolute" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Evolute I-SPACE" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/evolute-i-space.webp"><img src="/taxipark-site-pages/img/cars/evolute-i-space.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Evolute</span>
   <span class="model-name">Evolute I-SPACE</span>
   <span class="model-meta"><span class="model-wmi">VIN EDA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -311,7 +306,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/voyah-free/" data-brand="Voyah" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Voyah Free" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/voyah-free.webp"><img src="/taxipark-site-pages/img/cars/voyah-free.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Voyah</span>
   <span class="model-name">Voyah Free</span>
   <span class="model-meta"><span class="model-wmi">VIN EDA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -320,7 +315,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/voyah-dream/" data-brand="Voyah" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Voyah Dream" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/van.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/voyah-dream.webp"><img src="/taxipark-site-pages/img/cars/voyah-dream.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Voyah</span>
   <span class="model-name">Voyah Dream</span>
   <span class="model-meta"><span class="model-wmi">VIN EDA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -329,7 +324,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/voyah-passion/" data-brand="Voyah" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Voyah Passion" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/sedan.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/voyah-passion.webp"><img src="/taxipark-site-pages/img/cars/voyah-passion.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Voyah</span>
   <span class="model-name">Voyah Passion</span>
   <span class="model-meta"><span class="model-wmi">VIN EDA…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -338,7 +333,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/umo-5/" data-brand="UMO" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="UMO 5" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/umo-5.webp"><img src="/taxipark-site-pages/img/cars/umo-5.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">UMO</span>
   <span class="model-name">UMO 5</span>
   <span class="model-meta"><span class="model-wmi">VIN EAU…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -347,7 +342,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/kama-atom/" data-brand="КАМА" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="КАМА Атом" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/hatchback.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/kama-atom.webp"><img src="/taxipark-site-pages/img/cars/kama-atom.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">КАМА</span>
   <span class="model-name">КАМА Атом</span>
   <span class="model-meta"><span class="model-wmi">VIN EAY…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -356,7 +351,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/ats-2022-01-cng/" data-brand="АТС" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="АТС 2022-01-CNG" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/van.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/ats-2022-01-cng.webp"><img src="/taxipark-site-pages/img/cars/ats-2022-01-cng.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">АТС</span>
   <span class="model-name">АТС 2022-01-CNG</span>
   <span class="model-meta"><span class="model-wmi">VIN XZJ…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -365,7 +360,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/ats-2022-01-lpg/" data-brand="АТС" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="АТС 2022-01-LPG" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/van.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/ats-2022-01-lpg.webp"><img src="/taxipark-site-pages/img/cars/ats-2022-01-lpg.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">АТС</span>
   <span class="model-name">АТС 2022-01-LPG</span>
   <span class="model-meta"><span class="model-wmi">VIN XZJ…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -374,7 +369,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/haval-jolion/" data-brand="Haval" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Haval Jolion" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/haval-jolion.webp"><img src="/taxipark-site-pages/img/cars/haval-jolion.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Haval</span>
   <span class="model-name">Haval Jolion</span>
   <span class="model-meta"><span class="model-wmi">VIN XZG…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -383,7 +378,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/haval-f7/" data-brand="Haval" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Haval F7" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/haval-f7.webp"><img src="/taxipark-site-pages/img/cars/haval-f7.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Haval</span>
   <span class="model-name">Haval F7</span>
   <span class="model-meta"><span class="model-wmi">VIN XZG…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -392,7 +387,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/haval-f7x/" data-brand="Haval" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Haval F7x" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/haval-f7x.webp"><img src="/taxipark-site-pages/img/cars/haval-f7x.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Haval</span>
   <span class="model-name">Haval F7x</span>
   <span class="model-meta"><span class="model-wmi">VIN XZG…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -401,7 +396,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/haval-h3/" data-brand="Haval" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Haval H3" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/haval-h3.webp"><img src="/taxipark-site-pages/img/cars/haval-h3.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Haval</span>
   <span class="model-name">Haval H3</span>
   <span class="model-meta"><span class="model-wmi">VIN XZG…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -410,7 +405,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/haval-dargo/" data-brand="Haval" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Haval Dargo" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/haval-dargo.webp"><img src="/taxipark-site-pages/img/cars/haval-dargo.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Haval</span>
   <span class="model-name">Haval Dargo</span>
   <span class="model-meta"><span class="model-wmi">VIN XZG…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -419,7 +414,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/tenet-t7/" data-brand="Tenet" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Tenet T7" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/tenet-t7.webp"><img src="/taxipark-site-pages/img/cars/tenet-t7.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Tenet</span>
   <span class="model-name">Tenet T7</span>
   <span class="model-meta"><span class="model-wmi">VIN EDE, EDX…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -428,7 +423,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/tenet-t4l/" data-brand="Tenet" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Tenet T4L" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/tenet-t4l.webp"><img src="/taxipark-site-pages/img/cars/tenet-t4l.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Tenet</span>
   <span class="model-name">Tenet T4L</span>
   <span class="model-meta"><span class="model-wmi">VIN EDE…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -437,7 +432,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/tenet-t8/" data-brand="Tenet" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Tenet T8" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/tenet-t8.webp"><img src="/taxipark-site-pages/img/cars/tenet-t8.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Tenet</span>
   <span class="model-name">Tenet T8</span>
   <span class="model-meta"><span class="model-wmi">VIN EDX…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -446,7 +441,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/tenet-a8/" data-brand="Tenet" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Tenet A8" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/tenet-a8.webp"><img src="/taxipark-site-pages/img/cars/tenet-a8.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Tenet</span>
   <span class="model-name">Tenet A8</span>
   <span class="model-meta"><span class="model-wmi">VIN EDX…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -455,7 +450,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/omoda-c5/" data-brand="Omoda" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Omoda C5" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/omoda-c5.webp"><img src="/taxipark-site-pages/img/cars/omoda-c5.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Omoda</span>
   <span class="model-name">Omoda C5</span>
   <span class="model-meta"><span class="model-wmi">VIN EDE…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -464,7 +459,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/omoda-c7/" data-brand="Omoda" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Omoda C7" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/omoda-c7.webp"><img src="/taxipark-site-pages/img/cars/omoda-c7.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Omoda</span>
   <span class="model-name">Omoda C7</span>
   <span class="model-meta"><span class="model-wmi">VIN EDE…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -473,7 +468,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/jetour-x70-plus/" data-brand="Jetour" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Jetour X70 Plus" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/jetour-x70-plus.webp"><img src="/taxipark-site-pages/img/cars/jetour-x70-plus.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Jetour</span>
   <span class="model-name">Jetour X70 Plus</span>
   <span class="model-meta"><span class="model-wmi">VIN EC3…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -482,7 +477,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/jetour-dashing/" data-brand="Jetour" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Jetour Dashing" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/jetour-dashing.webp"><img src="/taxipark-site-pages/img/cars/jetour-dashing.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Jetour</span>
   <span class="model-name">Jetour Dashing</span>
   <span class="model-meta"><span class="model-wmi">VIN EC3…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -491,7 +486,7 @@
     
     
 <a class="model-card" href="/taxipark-site-pages/avto/jeland-j6/" data-brand="Jeland" data-basis="Дар рӯйхати таксӣ ҳаст" data-text="Jeland J6" data-tilt>
-  <span class="model-shot"><img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+  <span class="model-shot" data-spin="/img/spin/jeland-j6.webp"><img src="/taxipark-site-pages/img/cars/jeland-j6.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
   <span class="model-brand">Jeland</span>
   <span class="model-name">Jeland J6</span>
   <span class="model-meta"><span class="model-wmi">VIN EDX…</span><span class="badge">Дар рӯйхати таксӣ ҳаст</span></span>
@@ -502,6 +497,7 @@
   <p class="stage-note">Тасвири low-poly-и кузов, на нусхаи модели мушаххас.</p>
 
   <div class="prose narrow">
+    <p class="lead">Ҳамаи моделҳо аз рӯйхати Вазорати саноат ва тиҷорат, ки дар таксӣ истифода кардан мумкин аст. Дар назди ҳар модел рамзи WMI нишон дода шудааст.</p>
     
 
 
@@ -591,6 +587,7 @@
       </label>
       <button class="btn btn-block" type="submit">Фиристодан</button>
       <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      <img class="form-pose" data-form-pose alt="" width="207" height="600" loading="lazy" hidden>
       <p class="form-demo">Сомона ҳоло дар реҷаи санҷишӣ аст: дархостҳо фиристода намешаванд.</p>
     </form>
   </div>

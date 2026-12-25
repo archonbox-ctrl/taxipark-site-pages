@@ -91,7 +91,8 @@
     
 
 
-<section class="phero">
+
+<section class="phero shero">
   <div class="phero-art" data-parallax="0.22">
 <picture class="art">
   <source media="(max-width: 760px)" srcset="/taxipark-site-pages/img/bg/documents-800.webp">
@@ -107,22 +108,49 @@
   </ol>
 </nav>
 
-    
     <h1 data-split>Ҳуҷҷатҳо</h1>
-    <p class="lead">Дар ин ҷо ҳуҷҷатҳое ҷамъ шудаанд, ки кори сомона ва коркарди дархостҳоро танзим мекунанд.</p>
-    
-    
-<aside class="tip" data-tip>
-  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
-  <p><b>Михалыч</b><span data-type>Ҳуҷҷат тартибро дӯст медорад. Як бор ҷамъ кунед ва якҷоя нигоҳ доред.</span></p>
-</aside>
-
+    <p class="lead">Чӣ гирифта биёред ва пеш аз имзо чӣ хонед.</p>
+    <ul class="shero-facts">
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 4h20v16H2zm2 2v12h16V6zm2 2h5v5H6zm0 6h5v2H6zm7-6h5v2h-5zm0 4h5v2h-5z"/></svg><span>Шиноснома ва ҳуқуқ</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h4V2h3v3h4V2h3v3h4v17H3zm2 5v10h14V10zm2 2h3v3H7zm7 0h3v3h-3z"/></svg><span>Собиқа аз 3 сол</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 2h10l5 5v15H5zm9 2v4h4zM8 11h9v2H8zm0 4h9v2H8z"/></svg><span>Ба хориҷиён — ҳуқуқи кор</span></li>
+    </ul>
+    <p><a class="btn btn-magnetic" href="#inventory">Ҷамъ кардани ҳуҷҷатҳо</a></p>
   </div>
 </section>
 
 
+
+
+<section class="wrap lead-visual" id="inventory" aria-labelledby="inv-title">
+  <div class="panel inventory" data-inventory>
+    <h2 id="inv-title">Инвентари ронанда</h2>
+    <p class="check-hint">4 ашёро ҷамъ кунед: онҳоеро, ки доред, пахш кунед</p>
+    <p class="inv-count" aria-live="polite">Ҷамъ шуд: <b data-inv-count>0</b> / 4</p>
+    <div class="slots">
+      
+      <button type="button" class="slot" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 4h20v16H2zm2 2v12h16V6zm2 2h5v5H6zm0 6h5v2H6zm7-6h5v2h-5zm0 4h5v2h-5z"/></svg><b>Шиноснома</b><span>Шиносномаи амалкунанда.</span><em aria-hidden="true">Ҳаст</em></button>
+      
+      <button type="button" class="slot" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 13l2-6h12l4 6v5h-3v-2H6v2H3zm3.5-4l-1.3 4h13l-2.7-4zM5 15h3v-1H5zm11 0h3v-1h-3z"/></svg><b>Ҳуқуқи ронандагӣ</b><span>Категорияи B: Русия, Қирғизистон, Беларус ё Қазоқистон.</span><em aria-hidden="true">Ҳаст</em></button>
+      
+      <button type="button" class="slot" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h4V2h3v3h4V2h3v3h4v17H3zm2 5v10h14V10zm2 2h3v3H7zm7 0h3v3h-3z"/></svg><b>Собиқаи 3 сол</b><span>Агар камтар бошад, дар такси ҳоло мумкин нест.</span><em aria-hidden="true">Ҳаст</em></button>
+      
+      <button type="button" class="slot" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 2h10l5 5v15H5zm9 2v4h4zM8 11h9v2H8zm0 4h9v2H8z"/></svg><b>Ҳуқуқи кор</b><span>Ба хориҷиён — ҳуҷҷатҳое, ки кор карданро иҷозат медиҳанд. Ба шаҳрвандони Русия ва ИИАО патент лозим нест.</span><em aria-hidden="true">Ҳаст</em></button>
+      
+    </div>
+    <div class="inv-done" data-inv-done hidden>
+      <img src="/taxipark-site-pages/img/mascot-yes.webp" alt="" width="308" height="600" loading="lazy">
+      <div><p>Ҳамааш ҷамъ шуд. Дархост гузошта метавонед.</p><a class="btn" href="#zayavka">Гузоштани дархост</a></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
 <div class="wrap page-grid">
   <article class="prose panel" data-reveal>
+    
+    <p class="lead">Дар ин ҷо ҳуҷҷатҳое ҷамъ шудаанд, ки кори сомона ва коркарди дархостҳоро танзим мекунанд.</p>
     
 
 
@@ -175,6 +203,12 @@
       <a class="btn btn-block" href="#zayavka">Дархост гузоштан</a>
       <a class="btn btn-ghost btn-block" href="/taxipark-site-pages/tj/proverka/">Мошинро санҷидан</a>
     </div>
+    
+<aside class="tip" data-tip>
+  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
+  <p><b>Михалыч</b><span data-type>Ҳуҷҷат тартибро дӯст медорад. Як бор ҷамъ кунед ва якҷоя нигоҳ доред.</span></p>
+</aside>
+
   </aside>
 </div>
 
@@ -224,6 +258,7 @@
       </label>
       <button class="btn btn-block" type="submit">Фиристодан</button>
       <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      <img class="form-pose" data-form-pose alt="" width="207" height="600" loading="lazy" hidden>
       <p class="form-demo">Сомона ҳоло дар реҷаи санҷишӣ аст: дархостҳо фиристода намешаванд.</p>
     </form>
   </div>

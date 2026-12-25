@@ -72,8 +72,25 @@ function hero(host) {
   for (let i = 0; i < 22; i++) add(fir(0.8 + rand() * 0.6), -SPAN / 2 + i * 3.9 + rand(), 0, -8 - rand() * 3);
   for (let i = 0; i < 12; i++) add(building(3 + rand() * 2, 2.4 + rand() * 2.6, 3, i), -SPAN / 2 + i * 7 + rand() * 2, 0, -15 - rand() * 3);
 
-  const car = buildCar('sedan');
-  scene.add(car);
+  const cars = new Map();
+  let car;
+  let drop = 0;
+  const setCar = (type) => {
+    if (!BODY_TYPES.includes(type)) return;
+    const next = cars.get(type) || buildCar(type);
+    cars.set(type, next);
+    if (car) scene.remove(car);
+    car = next;
+    // Высокие кузова на телефоне иначе заезжают под требования на первом экране.
+    car.scale.setScalar(view.width <= 900 && (type === 'van' || type === 'wagon') ? 0.84 : 1);
+    scene.add(car);
+  };
+  setCar(document.querySelector('[data-picker-body]')?.value || 'sedan');
+  window.addEventListener('hero:body', (e) => {
+    setCar(e.detail);
+    drop = reducedMotion ? 0 : 1;
+    view.tick(0, 0);
+  });
 
   const snow = snowfall(small ? 500 : 1100, { x: 50, y: 14, z: 30, cz: -6 });
   scene.add(snow);
@@ -107,8 +124,9 @@ function hero(host) {
     camera.position.set(Math.sin(orbit) * dist, 2.5 - eased.y * 1.2 + scroll * 5, Math.cos(orbit) * dist);
     camera.lookAt(0, 1.25 + scroll * 2.5, 0);
 
-    car.rotation.y = spin.update();
-    car.position.y = Math.abs(Math.sin(t * 9)) * 0.012;
+    drop = Math.max(0, drop - dt * 2.4);
+    car.rotation.y = spin.update() + drop * drop * 2;
+    car.position.y = Math.abs(Math.sin(t * 9)) * 0.012 + drop * drop * 1.6;
     car.userData.drive(dt, SPEED);
     roadTex.offset.x = (roadTex.offset.x + (SPEED * dt) / 8) % 1;
     for (const m of movers) {
@@ -385,7 +403,7 @@ function garage(host) {
   const setBody = (type) => {
     if (!BODY_TYPES.includes(type)) return;
     if (car) holder.remove(car);
-    car = cache.get(type) || buildCar(type);
+    car = cache.get(type) || buildCar(type, { model: type === root.dataset.body ? root.dataset.model : '' });
     cache.set(type, car);
     holder.add(car);
     drop = reducedMotion ? 0 : 1;

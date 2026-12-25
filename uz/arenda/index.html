@@ -91,7 +91,8 @@
     
 
 
-<section class="phero">
+
+<section class="phero shero">
   <div class="phero-art" data-parallax="0.22">
 <picture class="art">
   <source media="(max-width: 760px)" srcset="/taxipark-site-pages/img/bg/garage-800.webp">
@@ -107,22 +108,49 @@
   </ol>
 </nav>
 
-    
     <h1 data-split>Avtomobil ijarasi</h1>
-    <p class="lead">Avtomobil parkda qoladi: siz foydalanish uchun to‘laysiz. Hujjatlar, sug‘urta va texnik xizmat uchun kim javobgarligi shartnomada yoziladi.</p>
-    
-    
-<aside class="tip" data-tip>
-  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
-  <p><b>Mixalich</b><span data-type>Mashinani olayotganda ko‘zdan kechiring va hammasini suratga oling. Keyin xotirjam bo‘lasiz.</span></p>
-</aside>
-
+    <p class="lead">Parkdan mashina olib ishlaysiz. Sotib olish yo‘q.</p>
+    <ul class="shero-facts">
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 13l2-6h12l4 6v5h-3v-2H6v2H3zm3.5-4l-1.3 4h13l-2.7-4zM5 15h3v-1H5zm11 0h3v-1h-3z"/></svg><span>Mashina parkda qoladi</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 13l4-4 4 4 8-9 4 4-12 13z"/></svg><span>VIN tekshiruvi</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 2h10l5 5v15H5zm9 2v4h4zM8 11h9v2H8zm0 4h9v2H8z"/></svg><span>Shartlar shartnomada</span></li>
+    </ul>
+    <p><a class="btn btn-magnetic" href="#zayavka">Ijara haqida bilish</a></p>
   </div>
 </section>
 
 
+
+<section class="wrap lead-visual" aria-labelledby="rent-title">
+  <div class="panel rentbox" data-rentbox>
+    <h2 id="rent-title">Ijaraga nima kiradi</h2>
+    <p class="check-hint">Garajdagi buyumni bosing</p>
+    <div class="rent-stage">
+      <img class="rent-car" src="/taxipark-site-pages/img/cars/sedan.webp" data-body-car alt="" width="640" height="360" loading="lazy">
+      
+      <button type="button" class="hot hot-1" data-rent="0" aria-pressed="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 13l4-4 4 4 8-9 4 4-12 13z"/></svg><span>VIN tekshiruvi</span></button>
+      
+      <button type="button" class="hot hot-2" data-rent="1" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 2h10l5 5v15H5zm9 2v4h4zM8 11h9v2H8zm0 4h9v2H8z"/></svg><span>Yopishtirma va hujjatlar</span></button>
+      
+      <button type="button" class="hot hot-3" data-rent="2" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2l9 3v7l-4 7-5 3-5-3-4-7V5zm-1 13l6-6-2-2-4 4-2-2-2 2z"/></svg><span>Sug‘urta va texxizmat</span></button>
+      
+      <button type="button" class="hot hot-4" data-rent="3" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 2h12v20H6zm2 3v13h8V5zm3 14h2v2h-2z"/></svg><span>Agregatorlar</span></button>
+      
+      <button type="button" class="hot hot-5" data-rent="4" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3l7 7-4 4-2-1-2 2 1 2-2 2-2-2-4 4H3v-4l7-7-1-3zM16 8l-2 2 1 1 2-2z"/></svg><span>Sotib olish yo‘q</span></button>
+      
+    </div>
+    <div class="rent-texts" aria-live="polite">
+      <p data-rent-text="0"><b>VIN tekshiruvi.</b> Berishdan oldin mashinaning taksiga ruxsatini kuzov raqami bo‘yicha tekshiramiz.</p><p data-rent-text="1"><b>Yopishtirma va hujjatlar.</b> Ruxsat uchun yopishtirma va hujjatlar — shartnoma shartlari bo‘yicha.</p><p data-rent-text="2"><b>Sug‘urta va texxizmat.</b> Sug‘urta va texnik xizmat — shartnoma shartlari bo‘yicha.</p><p data-rent-text="3"><b>Agregatorlar.</b> Buyurtma xizmatlarida ro‘yxatdan o‘tishga yordam beramiz.</p><p data-rent-text="4"><b>Sotib olish yo‘q.</b> Mashina park mulkida qoladi. O‘zingizga olmoqchi bo‘lsangiz, sotib olish huquqi bilan ijarani ko‘ring.</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
 <div class="wrap page-grid">
   <article class="prose panel" data-reveal>
+    
+    <p class="lead">Avtomobil parkda qoladi: siz foydalanish uchun to‘laysiz. Hujjatlar, sug‘urta va texnik xizmat uchun kim javobgarligi shartnomada yoziladi.</p>
     
 
 
@@ -163,6 +191,12 @@
       <a class="btn btn-block" href="#zayavka">Ariza qoldirish</a>
       <a class="btn btn-ghost btn-block" href="/taxipark-site-pages/uz/proverka/">Avtomobilni tekshirish</a>
     </div>
+    
+<aside class="tip" data-tip>
+  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
+  <p><b>Mixalich</b><span data-type>Mashinani olayotganda ko‘zdan kechiring va hammasini suratga oling. Keyin xotirjam bo‘lasiz.</span></p>
+</aside>
+
   </aside>
 </div>
 
@@ -217,6 +251,7 @@
       </label>
       <button class="btn btn-block" type="submit">Yuborish</button>
       <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      <img class="form-pose" data-form-pose alt="" width="207" height="600" loading="lazy" hidden>
       <p class="form-demo">Sayt hozircha sinov rejimida: arizalar yuborilmaydi.</p>
     </form>
   </div>

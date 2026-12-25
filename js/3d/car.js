@@ -1,5 +1,6 @@
 // Low-poly такси шести типов кузова. Ось X — вперёд, Y — вверх.
 import { THREE, C, facets, box, lambert, basic, ps2, canvasTexture, glow } from './core.js';
+import { VARIANTS, shapeFor } from './variants.js';
 
 // low: [x, низ, верх, полуширина] вдоль кузова; cab: задняя и передняя стойки остекления.
 const BODIES = {
@@ -109,12 +110,15 @@ function wheel(r) {
   return g;
 }
 
-export function buildCar(type = 'sedan', { paint = C.yellow } = {}) {
-  const def = BODIES[type] || BODIES.sedan;
+export function buildCar(type = 'sedan', { paint = C.yellow, model = '' } = {}) {
+  const v = VARIANTS[model];
+  const def = shapeFor(BODIES[type] || BODIES.sedan, v);
   const car = new THREE.Group();
   const f = facets(11 + type.length);
   const paintLow = new THREE.Color(paint).multiplyScalar(0.72).getStyle();
-  const electric = type === 'electric';
+  const electric = v ? Boolean(v.ice) : type === 'electric';
+  const lampStyle = v?.lamp ?? (electric ? 'slim' : 'square');
+  const grille = v?.grille ?? (electric ? 'none' : 'bars');
 
   const rings = def.low.map(([x, yb, yt, w]) => [
     [x, yb, -w * 0.84], [x, yb + 0.2, -w], [x, yt - 0.12, -w * 0.99], [x, yt, -w * 0.86], [x, yt + 0.03, 0],
@@ -177,7 +181,17 @@ export function buildCar(type = 'sedan', { paint = C.yellow } = {}) {
   const lampF = basic(electric ? C.ice : '#fff3c4');
   const lampR = basic('#ff3b2f');
   for (const side of [-1, 1]) {
-    car.add(box(0.08, electric ? 0.07 : 0.15, 0.42, lampF, nose + 0.02, noseTop - 0.1, side * (noseW - 0.26)));
+    const lz = side * (noseW - 0.26);
+    if (lampStyle === 'slim') car.add(box(0.08, 0.07, 0.56, lampF, nose + 0.02, noseTop - 0.08, side * (noseW - 0.32)));
+    else if (lampStyle === 'split') {
+      car.add(box(0.08, 0.05, 0.4, lampF, nose + 0.02, noseTop - 0.04, lz));
+      car.add(box(0.08, 0.13, 0.22, lampF, nose + 0.02, noseTop - 0.24, side * (noseW - 0.16)));
+    } else if (lampStyle === 'round') {
+      const lamp = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, 0.08, 8), lampF);
+      lamp.rotation.z = Math.PI / 2;
+      lamp.position.set(nose + 0.02, noseTop - 0.12, lz);
+      car.add(lamp);
+    } else car.add(box(0.08, 0.17, 0.36, lampF, nose + 0.02, noseTop - 0.1, lz));
     car.add(box(0.06, 0.13, 0.34, lampR, tail - 0.02, tailTop - 0.14, side * (tailW - 0.2)));
     car.add(box(0.05, 0.1, 0.14, basic(C.orange), nose + 0.02, noseTop - 0.1, side * (noseW - 0.02)));
     const g1 = glow('#ffe7a0', 0.9, 0.5);
@@ -190,11 +204,66 @@ export function buildCar(type = 'sedan', { paint = C.yellow } = {}) {
     const [belt, w] = beltAt(f0 - 0.12);
     car.add(box(0.16, 0.14, 0.24, lambert('#1d1e33'), f0 - 0.1, belt + 0.1, side * (w * 0.92 + 0.14)));
   }
-  if (!electric) {
-    const grilleMat = lambert('#14152a');
+  const grilleMat = lambert('#14152a');
+  if (grille === 'bars') {
     for (let i = 0; i < 3; i++) car.add(box(0.04, 0.035, noseW * 0.8, grilleMat, nose + 0.03, noseTop - 0.2 - i * 0.065, 0));
-  } else {
-    car.add(box(0.04, 0.04, noseW * 1.1, basic(C.ice), nose + 0.02, noseTop - 0.04, 0));
+  } else if (grille === 'mesh') {
+    car.add(box(0.04, 0.3, noseW * 1.0, grilleMat, nose + 0.03, noseTop - 0.24, 0));
+    for (let i = -2; i <= 2; i++) car.add(box(0.05, 0.3, 0.035, lambert('#c9cde0'), nose + 0.04, noseTop - 0.24, i * noseW * 0.2));
+  } else if (grille === 'wide') {
+    car.add(box(0.04, 0.24, noseW * 1.45, grilleMat, nose + 0.03, noseTop - 0.22, 0));
+    car.add(box(0.05, 0.04, noseW * 1.45, lambert('#c9cde0'), nose + 0.04, noseTop - 0.1, 0));
+  } else if (grille === 'x') {
+    for (const tilt of [-0.55, 0.55]) {
+      const bar = box(0.05, 0.05, noseW * 1.2, lambert('#c9cde0'), nose + 0.04, noseTop - 0.2, 0);
+      bar.rotation.x = tilt * 0.4;
+      car.add(bar);
+    }
+  }
+  if (electric) car.add(box(0.04, 0.045, noseW * 1.3, basic(C.ice), nose + 0.03, noseTop - 0.03, 0));
+  if (v?.lightbar) car.add(box(0.05, 0.07, tailW * 1.7, basic('#ff3b2f'), tail - 0.03, tailTop - 0.14, 0));
+  if (v?.chrome) {
+    for (const side of [-1, 1]) car.add(box((nose - tail) * 0.82, 0.035, 0.02, basic('#dfe4ff'), (nose + tail) / 2, def.low[2][2] - 0.04, side * (def.low[2][3] + 0.015)));
+  }
+  if (v?.clad) {
+    const clad = lambert('#1a1b30');
+    for (const side of [-1, 1]) car.add(box((nose - tail) * 0.9, 0.24, 0.05, clad, (nose + tail) / 2, def.low[2][1] + 0.1, side * (def.low[2][3] + 0.02)));
+  }
+  if (v?.rails) {
+    const rail = lambert('#14152a');
+    for (const side of [-1, 1]) car.add(box((f1 - r1) * 0.92, 0.07, 0.07, rail, (r1 + f1) / 2, roof + 0.11, side * wr * 0.86));
+  }
+  if (v?.spare) {
+    const spare = new THREE.Mesh(new THREE.TorusGeometry(def.wheels.r * 0.75, def.wheels.r * 0.3, 6, 10), lambert('#15162a'));
+    spare.rotation.y = Math.PI / 2;
+    spare.position.set(tail - 0.16, tailTop - 0.05, 0);
+    car.add(spare);
+  }
+  if (v?.cargo) {
+    // Глухие борта грузового фургона повторяют наклон стёкол.
+    const split = f1 - 0.95;
+    const panels = facets(5, 0);
+    const [belt, w] = beltAt((split + r1) / 2);
+    for (const side of [-1, 1]) {
+      const zb = side * (w * 0.88 + 0.015);
+      const zt = side * (wr + 0.015);
+      const q = [[r0, belt + 0.02, zb], [split, belt + 0.02, zb], [split, roof - 0.01, zt], [r1, roof - 0.01, zt]];
+      panels.quad(...(side > 0 ? q : [...q].reverse()), paint);
+    }
+    const mesh = panels.mesh();
+    mesh.material.side = THREE.DoubleSide;
+    car.add(mesh);
+  }
+  if (v?.tank === 'roof') {
+    const tank = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, (f1 - r1) * 0.55, 8), lambert('#d9dcee'));
+    tank.rotation.z = Math.PI / 2;
+    tank.position.set(r1 + (f1 - r1) * 0.32, roof + 0.26, 0);
+    car.add(tank);
+  } else if (v?.tank === 'rear') {
+    const tank = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, tailW * 1.6, 8), lambert('#d9dcee'));
+    tank.rotation.x = Math.PI / 2;
+    tank.position.set(tail - 0.2, def.low[0][1] + 0.34, 0);
+    car.add(tank);
   }
   const bumper = lambert('#24253c');
   car.add(box(0.14, 0.17, noseW * 2 - 0.06, bumper, nose - 0.01, def.low[def.low.length - 1][1] + 0.02, 0));

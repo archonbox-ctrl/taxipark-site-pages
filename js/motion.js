@@ -94,6 +94,17 @@ function splitHeadings() {
   }
 }
 
+// Шаги, пункты и строки таблиц на внутренних страницах появляются по очереди.
+function stagger() {
+  if (reduced || document.body.classList.contains('page-home')) return;
+  document.querySelectorAll('.prose .steps, .prose .num, .prose .bul, .prose tbody').forEach((list) => {
+    [...list.children].forEach((el, i) => {
+      el.setAttribute('data-reveal', '');
+      el.dataset.delay = String(Math.min(i, 6) * 90);
+    });
+  });
+}
+
 // Реплика печатается по буквам; невидимый остаток держит высоту блока.
 function typeText(el) {
   const text = el.textContent;
@@ -109,10 +120,10 @@ function typeText(el) {
     i += 1;
     shown.textContent = text.slice(0, i);
     rest.textContent = text.slice(i);
-    if (i < text.length) setTimeout(tick, 22);
+    if (i < text.length) setTimeout(tick, 11);
     else shown.classList.remove('typing');
   };
-  setTimeout(tick, 250);
+  setTimeout(tick, 100);
 }
 
 function roll(el) {
@@ -169,6 +180,7 @@ function wipe() {
 }
 
 splitHeadings();
+stagger();
 observe();
 wipe();
 requestAnimationFrame(update);
