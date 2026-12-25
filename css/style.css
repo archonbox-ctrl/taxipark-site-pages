@@ -897,3 +897,5 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
   .model-head > .lead, .model-head > .spec, .model-head > .actions { order: 2; margin: 0; }
   .model-grid .spec { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+/* На узком телефоне все 17 знаков VIN должны быть видны в поле */
+@media (max-width: 420px) { .field-vin input { font-size: 18px !important; letter-spacing: 0.02em; padding-inline: 10px; } }
