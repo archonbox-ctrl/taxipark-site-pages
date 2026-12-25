@@ -873,3 +873,27 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
 @media (min-width: 981px) { .hero-copy > .hero-contact { max-width: min(720px, 100%); } }
 .link-pair { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
 .link-pair .link { flex: none; }
+
+/* 404: заглохший Михалыч крупно рядом с кнопкой «На главную» */
+.nf-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px; }
+.nf-hero .nf-mascot { float: none; display: block; width: auto; height: min(440px, 52vh); margin: 0; }
+@media (max-width: 760px) {
+  .nf-grid { grid-template-columns: minmax(0, 1fr); justify-items: start; }
+  .nf-hero .nf-mascot { justify-self: center; height: 240px; }
+}
+/* Телефон: на первом экране коротко, что нужно, и кнопка звонка */
+.phero-quick { display: none; }
+@media (max-width: 760px) {
+  .phero { padding: 92px 0 32px; }
+  .phero-quick { display: grid; gap: 12px; justify-items: start; margin-top: 4px; }
+  .phero-quick .hero-req { margin: 0; }
+  .phero .tip, .page-proverka .phero-quick, .page-podbor .phero-quick { display: none; }
+}
+/* Телефон: на странице модели машина видна сразу, факты в две колонки */
+@media (max-width: 760px) {
+  .model-grid { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+  .model-head { display: contents; }
+  .model-stage { order: 1; }
+  .model-head > .lead, .model-head > .spec, .model-head > .actions { order: 2; margin: 0; }
+  .model-grid .spec { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
