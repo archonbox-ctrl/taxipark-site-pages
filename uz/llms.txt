@@ -27,10 +27,8 @@
 
 ## Kontaktlar
 
-- Telefon: +7 (000) 000-00-00
-- Email: info@example.com
+- Telefon va pochta keyinroq paydo bo‘ladi.
 - Manzil: Moskva, manzil aniqlanmoqda
-- Ish vaqti: Aniqlanmoqda
 
 ## Narxlar saytda e’lon qilinmaydi: shartlar individual hisoblanadi.
 
