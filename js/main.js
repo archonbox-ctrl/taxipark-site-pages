@@ -72,6 +72,11 @@ function initPicker() {
   const body = new URLSearchParams(location.search).get('body');
   if (body && /^(sedan|crossover|wagon|hatchback|van|electric)$/.test(body)) {
     document.querySelectorAll('[data-body-car]').forEach((img) => { img.src = asset(`cars/${body}.webp`); });
+    const chosen = document.querySelector('[data-chosen]');
+    if (chosen) {
+      chosen.querySelector('b').textContent = JSON.parse(chosen.dataset.bodies)[body];
+      chosen.hidden = false;
+    }
   }
   const form = document.querySelector('[data-picker]');
   if (!form) return;

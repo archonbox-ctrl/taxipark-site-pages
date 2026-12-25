@@ -31,7 +31,7 @@
   <link rel="apple-touch-icon" href="/taxipark-site-pages/img/logo-touch.png">
   <link rel="stylesheet" href="/taxipark-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/taxipark-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":[{"@type":"AdministrativeArea","name":"Москва"},{"@type":"AdministrativeArea","name":"Московская область"}],"description":"Таксопарк в Москве: машины под такси","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","telephone":"+7 (915) 438-88-55","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Да. Работаем с новыми и подержанными машинами. Для б/у обязательна проверка VIN: автомобиль должен подходить по перечню или иметь действующее исключение по прежней записи в реестре такси."},"name":"Можно ли взять б/у автомобиль под такси?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Стоимость зависит от модели, комплектации, года, первоначального взноса, срока и решения банка или лизингодателя. Мы считаем условия индивидуально после короткого разговора."},"name":"Почему на сайте нет цен?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"При аренде с выкупом машина остаётся у парка до выполнения условий договора, а выкуп происходит по графику. В лизинге автомобиль сразу принадлежит лизинговой компании, а водитель получает его в собственность в конце срока."},"name":"Чем аренда с выкупом отличается от лизинга?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Проверьте по VIN на странице «Проверка»: мы покажем, есть ли код производителя в перечне. Окончательное решение зависит от модификации и региона регистрации."},"name":"Подходит ли моя модель для такси?"}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":[{"@type":"AdministrativeArea","name":"Москва"},{"@type":"AdministrativeArea","name":"Московская область"}],"contactPoint":{"@type":"ContactPoint","availableLanguage":"ru","contactType":"customer service","telephone":"+7 (915) 438-88-55"},"description":"Таксопарк в Москве: машины под такси","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","telephone":"+7 (915) 438-88-55","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Да. Работаем с новыми и подержанными машинами. Для б/у обязательна проверка VIN: автомобиль должен подходить по перечню или иметь действующее исключение по прежней записи в реестре такси."},"name":"Можно ли взять б/у автомобиль под такси?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Стоимость зависит от модели, комплектации, года, первоначального взноса, срока и решения банка или лизингодателя. Мы считаем условия индивидуально после короткого разговора."},"name":"Почему на сайте нет цен?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"При аренде с выкупом машина остаётся у парка до выполнения условий договора, а выкуп происходит по графику. В лизинге автомобиль сразу принадлежит лизинговой компании, а водитель получает его в собственность в конце срока."},"name":"Чем аренда с выкупом отличается от лизинга?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Проверьте по VIN на странице «Проверка»: мы покажем, есть ли код производителя в перечне. Окончательное решение зависит от модификации и региона регистрации."},"name":"Подходит ли моя модель для такси?"}]}]</script>
   
   <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('wipe')){sessionStorage.removeItem('wipe');d.classList.add('wipe-in')}}catch(e){}})(document.documentElement)</script>
   
@@ -86,6 +86,10 @@
         </div>
         
         <a class="phone" href="tel:+79154388855">+7 (915) 438-88-55</a>
+        <div class="msg-row"><a class="msg" href="https://wa.me/79154388855" target="_blank" rel="noopener">Написать в WhatsApp</a>
+<a class="msg" href="https://t.me/+79154388855" target="_blank" rel="noopener">Написать в Telegram</a>
+</div>
+        <p class="call-lang">По телефону отвечаем по-русски.</p>
       </div>
     </nav>
   </header>
@@ -146,12 +150,19 @@
             </label>
           </div>
           <div class="actions">
-            <button class="btn btn-magnetic" type="submit">Узнать условия</button>
+            <button class="btn btn-magnetic" type="submit">Подробнее</button>
             <a class="btn btn-ghost btn-magnetic" href="/taxipark-site-pages/proverka/">Проверить свою машину</a>
           </div>
         </form>
         <ul class="hero-req"><li>Стаж от 3 лет</li><li>Паспорт</li><li>Права РФ, Киргизии, Беларуси или Казахстана</li></ul>
-        <a class="hero-call" href="tel:+79154388855">Позвонить: <b>+7 (915) 438-88-55</b></a>
+        <p class="hero-licence">Права Узбекистана или Таджикистана не подходят, пока вы не обменяете их на российские.</p>
+        <div class="hero-contact">
+          <a class="hero-call" href="tel:+79154388855">Позвонить: <b>+7 (915) 438-88-55</b></a>
+          <a class="msg" href="https://wa.me/79154388855" target="_blank" rel="noopener">Написать в WhatsApp</a>
+<a class="msg" href="https://t.me/+79154388855" target="_blank" rel="noopener">Написать в Telegram</a>
+
+        </div>
+        <p class="call-lang">По телефону отвечаем по-русски.</p>
         <p class="hero-note">Цены на сайте не публикуются: условия считаются индивидуально.</p>
       </div>
       <p class="hero-hint" data-hero-copy><span class="hint-drag">Потяните, чтобы повернуть машину</span><span class="hint-scroll">Листайте вниз ↓</span></p>
@@ -484,6 +495,10 @@
     <span>Позвонить</span>
     <b>+7 (915) 438-88-55</b>
   </a>
+  <p class="call-lang">По телефону отвечаем по-русски.</p>
+  <div class="msg-row"><a class="msg" href="https://wa.me/79154388855" target="_blank" rel="noopener">Написать в WhatsApp</a>
+<a class="msg" href="https://t.me/+79154388855" target="_blank" rel="noopener">Написать в Telegram</a>
+</div>
 </div>
 
   </div>
@@ -520,6 +535,9 @@
         <p>Новые и б/у автомобили: кредит, аренда с правом выкупа, прямой лизинг, аренда.</p>
         <ul class="foot-list">
           <li><a href="tel:+79154388855">+7 (915) 438-88-55</a></li>
+          <li>По телефону отвечаем по-русски.</li>
+          <li><a href="https://wa.me/79154388855" target="_blank" rel="noopener">Написать в WhatsApp</a></li>
+          <li><a href="https://t.me/+79154388855" target="_blank" rel="noopener">Написать в Telegram</a></li>
           
           <li>Москва, адрес уточняется</li>
           
@@ -565,7 +583,9 @@
   </footer>
 
   <nav class="sticky-cta" data-sticky aria-label="Заявка">
-    <a class="btn" href="tel:+79154388855">Позвонить +7 (915) 438-88-55</a>
+    <a class="btn" href="tel:+79154388855">Позвонить</a>
+    <a class="btn btn-ghost" href="https://wa.me/79154388855" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">WhatsApp</a>
+    <a class="btn btn-ghost" href="https://t.me/+79154388855" target="_blank" rel="noopener" aria-label="Написать в Telegram">Telegram</a>
   </nav>
 
   
