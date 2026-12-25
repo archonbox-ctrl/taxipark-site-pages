@@ -906,3 +906,5 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
 .say p.say-ru { margin: 6px 0; font-weight: 700; font-size: 17px; line-height: 1.45; color: var(--snow); }
 .say-latin, .say-translation { font-size: 13px; line-height: 1.45; color: var(--muted); }
 .say-latin { margin-bottom: 6px !important; }
+/* Без 3D крутить нечего */
+.no-webgl .drag-hint, .no-webgl .hint-drag { display: none; }
