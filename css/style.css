@@ -831,3 +831,5 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
   .prose table { min-width: 0; width: 100%; table-layout: fixed; font-size: 12.5px; }
   .prose th, .prose td { padding: 8px 6px; overflow-wrap: anywhere; hyphens: auto; vertical-align: top; }
 }
+/* На узком телефоне длинное слово вроде «первоначального» не должно уходить за край */
+@media (max-width: 420px) { .phero-inner h1, .lp-text h1 { font-size: min(30px, 7.6vw); overflow-wrap: break-word; } }
