@@ -31,7 +31,7 @@
   <link rel="apple-touch-icon" href="/taxipark-site-pages/img/logo-touch.png">
   <link rel="stylesheet" href="/taxipark-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/taxipark-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Таксопарк в Москве: машины под такси","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","openingHours":"Ежедневно 9:00–20:00","openingHoursSpecification":{"@type":"OpeningHoursSpecification","closes":"20:00","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00"},"telephone":"+7 (000) 000-00-00","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/","name":"Главная","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/slovar/","name":"Словарь","position":2},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/slovar/spik/","name":"СПИК","position":3}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"В договоре, регламенте парка и на сайте Минпромторга/ГИСП."},"name":"Где проверить участие в СПИК?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Зависит от термина. Уточняйте у парка и проверяйте по VIN."},"name":"Влияет ли СПИК на допуск?"}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Таксопарк в Москве: машины под такси","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","telephone":"+7 (000) 000-00-00","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/","name":"Главная","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/slovar/","name":"Словарь","position":2},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/slovar/spik/","name":"СПИК","position":3}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"В договоре, регламенте парка и на сайте Минпромторга/ГИСП."},"name":"Где проверить участие в СПИК?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Зависит от термина. Уточняйте у парка и проверяйте по VIN."},"name":"Влияет ли СПИК на допуск?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Нет. Проверяют изготовителя по WMI, модификацию и официальные сведения для конкретного автомобиля. Одного совпадения названия модели недостаточно."},"name":"Означает ли СПИК допуск всех автомобилей этой модели?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Нет. Основание нужно сверить по VIN, модификации, перечню Минпромторга и сведениям ГИСП, а возможность записи уточнить в региональном органе."},"name":"Можно ли подтвердить СПИК словами продавца или парка?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Для автомобиля, внесённого до начала действия требований в регионе, повторная проверка локализации не требуется. Сначала официально подтвердите саму запись и её дату."},"name":"Нужна ли проверка СПИК для старой записи в реестре?"}]}]</script>
   <script>document.documentElement.classList.add('js')</script>
   
 </head>
@@ -148,11 +148,43 @@
 
 
 
-<p>С 1 марта 2026 года в региональный реестр такси включаются автомобили, набравшие баллы локализации. Порог: 3200 баллов с 2026 года, 3500 с 1 января 2027 года, 3700 с 1 января 2028 года. Для электромобилей — 1500 баллов. Отсрочки: Калининградская область и Сибирь — до 1 марта 2028 года, Дальний Восток и новые регионы — до 1 марта 2030 года. Автомобили, внесённые в реестр до этих дат, не проходят повторную проверку локализации.</p>
+<p>С 1 марта 2026 года в региональный реестр такси включают автомобили, которые проходят по баллам локализации или по СПИК (для новых контрактов нужно решение правительства). Порог баллов: 3200 баллов с 2026 года, 3500 с 1 января 2027 года, 3700 с 1 января 2028 года. Для электромобилей — 1500 баллов. Отсрочки: Калининградская область и Сибирь — до 1 марта 2028 года, Дальний Восток и новые регионы — до 1 марта 2030 года. Автомобили, внесённые в реестр до этих дат, не проходят повторную проверку локализации.</p>
 
 
 
 <p>Квота для самозанятых: до 25% мест в региональном реестре отводится для личных автомобилей, находящихся в собственности более шести месяцев. Допуск основывается на коде производителя (первые три символа VIN, WMI) и модификации автомобиля. Наличие модели в перечне Минпромторга не гарантирует допуск: важно именно основание и модификация.</p>
+
+
+
+<h2>СПИК: отдельное основание допуска автомобиля</h2>
+
+
+
+<p>Специальный инвестиционный контракт связывает допуск с локализацией производства у конкретного изготовителя. Нельзя распространять это основание на все машины одной марки или модели без проверки документов. Для покупателя значимы код WMI в первых трёх символах VIN, точная модификация и сведения официального перечня. Подключение парка или наличие похожего автомобиля в такси не подтверждает, что проверяемый экземпляр имеет такое же основание.</p>
+
+
+
+<ul class="bul"><li>Считайте первые три символа VIN и сопоставьте WMI с перечнем.</li><li>Проверьте модификацию автомобиля, а не только торговое название модели.</li><li>Сверьте сведения в ГИСП и актуальные материалы Минпромторга.</li><li>Запросите у продавца документальное подтверждение заявленного основания.</li><li>Проверьте возможность включения конкретного VIN в региональный реестр.</li></ul>
+
+
+
+<h2>СПИК и баллы локализации: как не смешивать критерии</h2>
+
+
+
+<p>Баллы локализации и производство по специальному инвестиционному контракту представляют разные основания для включения автомобиля в реестр в переходный период. При проверке важно установить, какое именно основание указано для конкретной модификации, а не складывать сведения из разных строк перечня. Требования применяют на дату новой записи и с учётом региональной отсрочки. С 1 января 2033 года общим критерием станет количество баллов локализации.</p>
+
+
+
+<h2>СПИК при покупке или лизинге автомобиля для такси</h2>
+
+
+
+<p>Способ оформления сделки не заменяет проверку промышленного допуска. При лизинге машина принадлежит компании до выкупа, однако для реестра по-прежнему проверяют VIN, производителя и модификацию. При покупке бывшего в употреблении автомобиля дополнительно выясняют историю записи в реестре. Если VIN внесён до начала действия новых требований для региона, повторная проверка локализации не нужна, но дату записи подтверждают официально.</p>
+
+
+
+<ul class="bul"><li>Проводите проверку до подписания договора и передачи документов.</li><li>Фиксируйте обещания продавца об основании допуска в письменной форме.</li><li>При расхождении VIN на кузове и в документах остановите сделку.</li><li>Уточняйте региональную процедуру у уполномоченного органа.</li><li>После подтверждения основания оформите разрешение и обязательные полисы.</li></ul>
 
 
 
@@ -181,6 +213,21 @@
   <details class="faq-item">
     <summary>Влияет ли СПИК на допуск?</summary>
     <div class="faq-answer"><p>Зависит от термина. Уточняйте у парка и проверяйте по VIN.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Означает ли СПИК допуск всех автомобилей этой модели?</summary>
+    <div class="faq-answer"><p>Нет. Проверяют изготовителя по WMI, модификацию и официальные сведения для конкретного автомобиля. Одного совпадения названия модели недостаточно.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Можно ли подтвердить СПИК словами продавца или парка?</summary>
+    <div class="faq-answer"><p>Нет. Основание нужно сверить по VIN, модификации, перечню Минпромторга и сведениям ГИСП, а возможность записи уточнить в региональном органе.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Нужна ли проверка СПИК для старой записи в реестре?</summary>
+    <div class="faq-answer"><p>Для автомобиля, внесённого до начала действия требований в регионе, повторная проверка локализации не требуется. Сначала официально подтвердите саму запись и её дату.</p></div>
   </details>
   
 </section>
@@ -256,7 +303,7 @@
           <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
           <li><a href="mailto:info@example.com">info@example.com</a></li>
           <li>Москва, адрес уточняется</li>
-          <li>Ежедневно 9:00–20:00</li>
+          <li>Уточняются по телефону</li>
         </ul>
       </div>
       <div>

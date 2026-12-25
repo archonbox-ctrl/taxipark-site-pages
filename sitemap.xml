@@ -4651,6 +4651,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://archonbox-ctrl.github.io/taxipark-site-pages/avto/lada-azimut/</loc>
+    <image:image>
+      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/crossover.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://archonbox-ctrl.github.io/taxipark-site-pages/avto/moskvich-3/</loc>
     <image:image>
       <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/crossover.webp</image:loc>
@@ -4677,7 +4683,7 @@
   <url>
     <loc>https://archonbox-ctrl.github.io/taxipark-site-pages/avto/moskvich-m70/</loc>
     <image:image>
-      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/sedan.webp</image:loc>
+      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/crossover.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -4713,25 +4719,25 @@
   <url>
     <loc>https://archonbox-ctrl.github.io/taxipark-site-pages/avto/evolute-i-space/</loc>
     <image:image>
-      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/electric.webp</image:loc>
+      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/crossover.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://archonbox-ctrl.github.io/taxipark-site-pages/avto/voyah-free/</loc>
     <image:image>
-      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/electric.webp</image:loc>
+      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/crossover.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://archonbox-ctrl.github.io/taxipark-site-pages/avto/voyah-dream/</loc>
     <image:image>
-      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/electric.webp</image:loc>
+      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/van.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://archonbox-ctrl.github.io/taxipark-site-pages/avto/voyah-passion/</loc>
     <image:image>
-      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/electric.webp</image:loc>
+      <image:loc>https://archonbox-ctrl.github.io/taxipark-site-pages/img/cars/sedan.webp</image:loc>
     </image:image>
   </url>
   <url>

@@ -31,7 +31,7 @@
   <link rel="apple-touch-icon" href="/taxipark-site-pages/img/logo-touch.png">
   <link rel="stylesheet" href="/taxipark-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/taxipark-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Таксопарк в Москве: машины под такси","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","openingHours":"Ежедневно 9:00–20:00","openingHoursSpecification":{"@type":"OpeningHoursSpecification","closes":"20:00","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00"},"telephone":"+7 (000) 000-00-00","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/","name":"Главная","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/slovar/","name":"Словарь","position":2},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/slovar/wmi/","name":"WMI","position":3}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"В договоре, регламенте парка и на сайте Минпромторга/ГИСП."},"name":"Где проверить WMI?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Зависит от термина. Уточняйте у парка и проверяйте по VIN."},"name":"Влияет ли WMI на допуск?"}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":["AutoDealer","Organization"],"address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","streetAddress":"Москва, адрес уточняется"},"areaServed":{"@type":"AdministrativeArea","name":"Москва"},"description":"Таксопарк в Москве: машины под такси","email":"info@example.com","geo":{"@type":"GeoCoordinates","latitude":55.7558,"longitude":37.6173},"image":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg","legalName":"Таксопарк «Высотка»","logo":{"@type":"ImageObject","url":"https://archonbox-ctrl.github.io/taxipark-site-pages/img/logo.png"},"name":"Высотка","telephone":"+7 (000) 000-00-00","url":"https://archonbox-ctrl.github.io/taxipark-site-pages"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/","name":"Главная","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/slovar/","name":"Словарь","position":2},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/taxipark-site-pages/slovar/wmi/","name":"WMI","position":3}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"В договоре, регламенте парка и на сайте Минпромторга/ГИСП."},"name":"Где проверить WMI?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Зависит от термина. Уточняйте у парка и проверяйте по VIN."},"name":"Влияет ли WMI на допуск?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Нет. WMI указывает на изготовителя, а модификацию и баллы локализации уточняют по документам и сведениям ГИСП."},"name":"Можно ли определить модификацию только по WMI?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Код присваивается изготовителю. Если одноимённую модель выпускает другое предприятие, первые три символа VIN будут другими."},"name":"Почему у похожих машин разные WMI?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Не считать машину подходящей по одному названию модели. Проверьте точные сведения, историю записи в реестре и при сомнениях обратитесь в уполномоченный орган."},"name":"Что делать, если WMI нет в перечне?"}]}]</script>
   <script>document.documentElement.classList.add('js')</script>
   
 </head>
@@ -148,11 +148,31 @@
 
 
 
-<p>С 1 марта 2026 года в региональный реестр такси включаются автомобили, набравшие баллы локализации. Порог: 3200 баллов с 2026 года, 3500 с 1 января 2027 года, 3700 с 1 января 2028 года. Для электромобилей — 1500 баллов. Отсрочки: Калининградская область и Сибирь — до 1 марта 2028 года, Дальний Восток и новые регионы — до 1 марта 2030 года. Автомобили, внесённые в реестр до этих дат, не проходят повторную проверку локализации.</p>
+<p>С 1 марта 2026 года в региональный реестр такси включают автомобили, которые проходят по баллам локализации или по СПИК (для новых контрактов нужно решение правительства). Порог баллов: 3200 баллов с 2026 года, 3500 с 1 января 2027 года, 3700 с 1 января 2028 года. Для электромобилей — 1500 баллов. Отсрочки: Калининградская область и Сибирь — до 1 марта 2028 года, Дальний Восток и новые регионы — до 1 марта 2030 года. Автомобили, внесённые в реестр до этих дат, не проходят повторную проверку локализации.</p>
 
 
 
 <p>Квота для самозанятых: до 25% мест в региональном реестре отводится для личных автомобилей, находящихся в собственности более шести месяцев. Допуск основывается на коде производителя (первые три символа VIN, WMI) и модификации автомобиля. Наличие модели в перечне Минпромторга не гарантирует допуск: важно именно основание и модификация.</p>
+
+
+
+<h2>WMI в VIN: где искать код и как его читать</h2>
+
+
+
+<p>WMI — это первые три знака семнадцатизначного VIN. Они обозначают изготовителя, а не конкретную модель, комплектацию или тип двигателя. Поэтому по одному коду нельзя сделать вывод обо всей машине: он показывает, кто её выпустил. Найдите VIN в паспорте транспортного средства, в свидетельстве о регистрации и на кузове, выпишите номер целиком и отделите первые три символа. Если знаки в документах и на автомобиле различаются, проверку WMI откладывают до выяснения причины расхождения.</p>
+
+
+
+<ul class="bul"><li>Запишите все 17 символов VIN без пробелов и сокращений.</li><li>Выделите первые три знака и сравните их с кодом в перечне.</li><li>Не путайте латинские буквы с похожими цифрами при переписывании.</li><li>Уточните в ГИСП сведения именно о модификации этой машины.</li><li>Сохраните результат проверки вместе с копиями документов.</li></ul>
+
+
+
+<h2>WMI одной модели у разных изготовителей</h2>
+
+
+
+<p>Автомобили с одинаковым названием могут собирать разные предприятия, и тогда их WMI различаются. Например, в каталоге сайта для Lada Vesta указан код XTA, для Moskvich 6 — X7L, для Haval Jolion — XZG. Эти значения помогают отобрать кандидатов, но окончательный вывод делается по коду конкретного экземпляра. Если WMI машины не совпадает с кодом из перечня для этой модели, название в объявлении не поможет: для такого автомобиля основание допуска нужно искать заново. Быстро разобрать номер можно в проверке VIN на сайте, она выполняется прямо в браузере.</p>
 
 
 
@@ -181,6 +201,21 @@
   <details class="faq-item">
     <summary>Влияет ли WMI на допуск?</summary>
     <div class="faq-answer"><p>Зависит от термина. Уточняйте у парка и проверяйте по VIN.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Можно ли определить модификацию только по WMI?</summary>
+    <div class="faq-answer"><p>Нет. WMI указывает на изготовителя, а модификацию и баллы локализации уточняют по документам и сведениям ГИСП.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Почему у похожих машин разные WMI?</summary>
+    <div class="faq-answer"><p>Код присваивается изготовителю. Если одноимённую модель выпускает другое предприятие, первые три символа VIN будут другими.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Что делать, если WMI нет в перечне?</summary>
+    <div class="faq-answer"><p>Не считать машину подходящей по одному названию модели. Проверьте точные сведения, историю записи в реестре и при сомнениях обратитесь в уполномоченный орган.</p></div>
   </details>
   
 </section>
@@ -256,7 +291,7 @@
           <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
           <li><a href="mailto:info@example.com">info@example.com</a></li>
           <li>Москва, адрес уточняется</li>
-          <li>Ежедневно 9:00–20:00</li>
+          <li>Уточняются по телефону</li>
         </ul>
       </div>
       <div>
