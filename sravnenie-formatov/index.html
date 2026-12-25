@@ -97,7 +97,7 @@
 
 
 
-<section class="phero">
+<section class="phero shero">
   <div class="phero-art" data-parallax="0.22">
 <picture class="art">
   <source media="(max-width: 760px)" srcset="/taxipark-site-pages/img/bg/highway-800.webp">
@@ -113,16 +113,12 @@
   </ol>
 </nav>
 
-    
     <h1 data-split>Кредит, аренда с выкупом, лизинг, аренда: сравнение</h1>
-    <p class="lead">Разбираем форматы по принципу «для кого», «кто владеет», «на какие вложения рассчитывать», чтобы выбрать свой вариант.</p>
-    
-    
-<aside class="tip" data-tip>
-  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
-  <p><b>Михалыч</b><span data-type>Сначала проверка, потом ключи.</span></p>
-</aside>
-
+    <p class="lead">Кредит, выкуп, лизинг или аренда: листайте и сравнивайте.</p>
+    <ul class="shero-facts">
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3L2 8l5 5V10h11V6H7zm10 8v3H6v4h11v3l5-5z"/></svg><span>4 формата</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3l7 7-4 4-2-1-2 2 1 2-2 2-2-2-4 4H3v-4l7-7-1-3zM16 8l-2 2 1 1 2-2z"/></svg><span>Чья машина</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 13l4-4 4 4 8-9 4 4-12 13z"/></svg><span>Без цен и обещаний</span></li>
+    </ul>
+    <p><a class="btn btn-magnetic" href="#select">Выбрать формат</a></p>
   </div>
 </section>
 
@@ -132,12 +128,78 @@
 
 
 
+<section class="wrap lead-visual" id="select" aria-labelledby="sel-title">
+  <div class="panel modesel" data-modesel>
+    <h2 id="sel-title">Выбор формата</h2>
+    <div class="sel-stage">
+      <button type="button" class="sel-arrow prev" data-sel-step="-1" aria-label="Предыдущий">◀</button>
+      <div class="sel-cards">
+        
+        <article class="sel-card" data-sel-card>
+          <span class="sel-no">01</span>
+          <img src="/taxipark-site-pages/img/cars/sedan.webp" alt="" width="640" height="360" loading="lazy">
+          <h3>Кредит</h3>
+          <dl>
+            <div><dt>Чья машина</dt><dd>Ваша, в залоге у банка</dd></div>
+            <div><dt>Когда станет вашей</dt><dd>Сразу</dd></div>
+            <div><dt>За что платите</dt><dd>Платёж банку</dd></div>
+          </dl>
+          <a class="btn btn-sm" href="/taxipark-site-pages/kredit/">Подробнее</a>
+        </article>
+        
+        <article class="sel-card" data-sel-card>
+          <span class="sel-no">02</span>
+          <img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy">
+          <h3>Аренда с выкупом</h3>
+          <dl>
+            <div><dt>Чья машина</dt><dd>Таксопарка</dd></div>
+            <div><dt>Когда станет вашей</dt><dd>После выкупа по договору</dd></div>
+            <div><dt>За что платите</dt><dd>Пользование и выкуп</dd></div>
+          </dl>
+          <a class="btn btn-sm" href="/taxipark-site-pages/arenda-s-vykupom/">Подробнее</a>
+        </article>
+        
+        <article class="sel-card" data-sel-card>
+          <span class="sel-no">03</span>
+          <img src="/taxipark-site-pages/img/cars/wagon.webp" alt="" width="640" height="360" loading="lazy">
+          <h3>Лизинг</h3>
+          <dl>
+            <div><dt>Чья машина</dt><dd>Лизинговой компании</dd></div>
+            <div><dt>Когда станет вашей</dt><dd>После всех платежей</dd></div>
+            <div><dt>За что платите</dt><dd>Платёж по графику</dd></div>
+          </dl>
+          <a class="btn btn-sm" href="/taxipark-site-pages/lizing/">Подробнее</a>
+        </article>
+        
+        <article class="sel-card" data-sel-card>
+          <span class="sel-no">04</span>
+          <img src="/taxipark-site-pages/img/cars/electric.webp" alt="" width="640" height="360" loading="lazy">
+          <h3>Аренда</h3>
+          <dl>
+            <div><dt>Чья машина</dt><dd>Таксопарка</dd></div>
+            <div><dt>Когда станет вашей</dt><dd>Не станет</dd></div>
+            <div><dt>За что платите</dt><dd>Пользование</dd></div>
+          </dl>
+          <a class="btn btn-sm" href="/taxipark-site-pages/arenda/">Подробнее</a>
+        </article>
+        
+      </div>
+      <button type="button" class="sel-arrow next" data-sel-step="1" aria-label="Следующий">▶</button>
+    </div>
+    <div class="sel-tabs" role="group" aria-label="Выбор формата">
+      <button type="button" data-sel-tab="0" aria-pressed="true">Кредит</button><button type="button" data-sel-tab="1" aria-pressed="false">Аренда с выкупом</button><button type="button" data-sel-tab="2" aria-pressed="false">Лизинг</button><button type="button" data-sel-tab="3" aria-pressed="false">Аренда</button>
+    </div>
+  </div>
+</section>
+
+
+
 
 
 <div class="wrap page-grid">
   <article class="prose panel" data-reveal>
     
-    
+    <p class="lead">Разбираем форматы по принципу «для кого», «кто владеет», «на какие вложения рассчитывать», чтобы выбрать свой вариант.</p>
     
 
 
@@ -172,6 +234,11 @@
       <a class="btn btn-ghost btn-block" href="/taxipark-site-pages/proverka/">Проверить автомобиль</a>
     </div>
     
+<aside class="tip" data-tip>
+  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
+  <p><b>Михалыч</b><span data-type>Сначала проверка, потом ключи.</span></p>
+</aside>
+
   </aside>
 </div>
 

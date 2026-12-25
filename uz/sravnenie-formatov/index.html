@@ -97,7 +97,7 @@
 
 
 
-<section class="phero">
+<section class="phero shero">
   <div class="phero-art" data-parallax="0.22">
 <picture class="art">
   <source media="(max-width: 760px)" srcset="/taxipark-site-pages/img/bg/highway-800.webp">
@@ -113,16 +113,12 @@
   </ol>
 </nav>
 
-    
     <h1 data-split>Kredit, sotib olish huquqi bilan ijara, lizing, ijara: taqqoslash</h1>
-    <p class="lead">O‘zingizga mos variantni tanlashingiz uchun shakllarni «kimlar uchun», «egasi kim», «qancha sarmoya kutiladi» tamoyili bo‘yicha tahlil qilamiz.</p>
-    
-    
-<aside class="tip" data-tip>
-  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
-  <p><b>Mixalich</b><span data-type>Avval tekshiruv, keyin kalit.</span></p>
-</aside>
-
+    <p class="lead">Kredit, sotib olish, lizing yoki ijara: varaqlab solishtiring.</p>
+    <ul class="shero-facts">
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3L2 8l5 5V10h11V6H7zm10 8v3H6v4h11v3l5-5z"/></svg><span>4 format</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3l7 7-4 4-2-1-2 2 1 2-2 2-2-2-4 4H3v-4l7-7-1-3zM16 8l-2 2 1 1 2-2z"/></svg><span>Mashina kimniki</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 13l4-4 4 4 8-9 4 4-12 13z"/></svg><span>Narx va va’dalarsiz</span></li>
+    </ul>
+    <p><a class="btn btn-magnetic" href="#select">Format tanlash</a></p>
   </div>
 </section>
 
@@ -132,12 +128,78 @@
 
 
 
+<section class="wrap lead-visual" id="select" aria-labelledby="sel-title">
+  <div class="panel modesel" data-modesel>
+    <h2 id="sel-title">Format tanlash</h2>
+    <div class="sel-stage">
+      <button type="button" class="sel-arrow prev" data-sel-step="-1" aria-label="Oldingi">◀</button>
+      <div class="sel-cards">
+        
+        <article class="sel-card" data-sel-card>
+          <span class="sel-no">01</span>
+          <img src="/taxipark-site-pages/img/cars/sedan.webp" alt="" width="640" height="360" loading="lazy">
+          <h3>Kredit</h3>
+          <dl>
+            <div><dt>Mashina kimniki</dt><dd>Sizniki, bankda garovda</dd></div>
+            <div><dt>Qachon sizniki bo‘ladi</dt><dd>Darhol</dd></div>
+            <div><dt>Nima uchun to‘laysiz</dt><dd>Bankka to‘lov</dd></div>
+          </dl>
+          <a class="btn btn-sm" href="/taxipark-site-pages/uz/kredit/">Batafsil</a>
+        </article>
+        
+        <article class="sel-card" data-sel-card>
+          <span class="sel-no">02</span>
+          <img src="/taxipark-site-pages/img/cars/crossover.webp" alt="" width="640" height="360" loading="lazy">
+          <h3>Sotib olish huquqi bilan ijara</h3>
+          <dl>
+            <div><dt>Mashina kimniki</dt><dd>Parkniki</dd></div>
+            <div><dt>Qachon sizniki bo‘ladi</dt><dd>Shartnoma bo‘yicha sotib olgach</dd></div>
+            <div><dt>Nima uchun to‘laysiz</dt><dd>Foydalanish va sotib olish</dd></div>
+          </dl>
+          <a class="btn btn-sm" href="/taxipark-site-pages/uz/arenda-vykup/">Batafsil</a>
+        </article>
+        
+        <article class="sel-card" data-sel-card>
+          <span class="sel-no">03</span>
+          <img src="/taxipark-site-pages/img/cars/wagon.webp" alt="" width="640" height="360" loading="lazy">
+          <h3>Lizing</h3>
+          <dl>
+            <div><dt>Mashina kimniki</dt><dd>Lizing kompaniyasiniki</dd></div>
+            <div><dt>Qachon sizniki bo‘ladi</dt><dd>Barcha to‘lovlardan keyin</dd></div>
+            <div><dt>Nima uchun to‘laysiz</dt><dd>Jadval bo‘yicha to‘lov</dd></div>
+          </dl>
+          <a class="btn btn-sm" href="/taxipark-site-pages/uz/lizing/">Batafsil</a>
+        </article>
+        
+        <article class="sel-card" data-sel-card>
+          <span class="sel-no">04</span>
+          <img src="/taxipark-site-pages/img/cars/electric.webp" alt="" width="640" height="360" loading="lazy">
+          <h3>Ijara</h3>
+          <dl>
+            <div><dt>Mashina kimniki</dt><dd>Parkniki</dd></div>
+            <div><dt>Qachon sizniki bo‘ladi</dt><dd>Sizniki bo‘lmaydi</dd></div>
+            <div><dt>Nima uchun to‘laysiz</dt><dd>Foydalanish</dd></div>
+          </dl>
+          <a class="btn btn-sm" href="/taxipark-site-pages/uz/arenda/">Batafsil</a>
+        </article>
+        
+      </div>
+      <button type="button" class="sel-arrow next" data-sel-step="1" aria-label="Keyingi">▶</button>
+    </div>
+    <div class="sel-tabs" role="group" aria-label="Format tanlash">
+      <button type="button" data-sel-tab="0" aria-pressed="true">Kredit</button><button type="button" data-sel-tab="1" aria-pressed="false">Sotib olish huquqi bilan ijara</button><button type="button" data-sel-tab="2" aria-pressed="false">Lizing</button><button type="button" data-sel-tab="3" aria-pressed="false">Ijara</button>
+    </div>
+  </div>
+</section>
+
+
+
 
 
 <div class="wrap page-grid">
   <article class="prose panel" data-reveal>
     
-    
+    <p class="lead">O‘zingizga mos variantni tanlashingiz uchun shakllarni «kimlar uchun», «egasi kim», «qancha sarmoya kutiladi» tamoyili bo‘yicha tahlil qilamiz.</p>
     
 
 
@@ -176,6 +238,11 @@
       <a class="btn btn-ghost btn-block" href="/taxipark-site-pages/uz/proverka/">Avtomobilni tekshirish</a>
     </div>
     
+<aside class="tip" data-tip>
+  <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
+  <p><b>Mixalich</b><span data-type>Avval tekshiruv, keyin kalit.</span></p>
+</aside>
+
   </aside>
 </div>
 
