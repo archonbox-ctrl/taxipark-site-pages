@@ -149,7 +149,7 @@ export function buildCar(type = 'sedan', { paint = C.yellow, model = '' } = {}) 
     return [[x, belt, -bw], [x, y, -tw], [x, y + 0.05, 0], [x, y, tw], [x, belt, bw]];
   };
   const cabRings = [ringAt(r0, false), ringAt(r1, true), ringAt(f1, true), ringAt(f0, false)];
-  loft(f, cabRings, (i, k) => (i === 1 && (k === 1 || k === 2) ? paint : C.glass), false);
+  loft(f, cabRings, (i, k) => (i === 1 && (k === 1 || k === 2) ? (v?.blackRoof ? '#1d1e33' : paint) : C.glass), false);
   car.add(f.mesh());
 
   // Блик на лобовом стекле.
@@ -160,7 +160,7 @@ export function buildCar(type = 'sedan', { paint = C.yellow, model = '' } = {}) 
   shine.quad(lerp(a1, b1, 0.1), lerp(a2, b2, 0.45), lerp(a2, b2, 0.62), lerp(a1, b1, 0.24), '#7e9ae0');
   car.add(shine.mesh());
 
-  const paintMat = lambert(paint);
+  const paintMat = lambert(v?.blackRoof ? '#1d1e33' : paint);
   for (const side of [1, 4]) {
     const s = side === 1 ? 0 : 4;
     const t = side === 1 ? 1 : 3;
@@ -223,8 +223,11 @@ export function buildCar(type = 'sedan', { paint = C.yellow, model = '' } = {}) 
   if (electric) car.add(box(0.04, 0.045, noseW * 1.3, basic(C.ice), nose + 0.03, noseTop - 0.03, 0));
   if (v?.lightbar) car.add(box(0.05, 0.07, tailW * 1.7, basic('#ff3b2f'), tail - 0.03, tailTop - 0.14, 0));
   if (v?.chrome) {
-    for (const side of [-1, 1]) car.add(box((nose - tail) * 0.82, 0.035, 0.02, basic('#dfe4ff'), (nose + tail) / 2, def.low[2][2] - 0.04, side * (def.low[2][3] + 0.015)));
+    // Только по дверям и под самой низкой точкой подоконной линии: над капотом полоска повисала бы в воздухе.
+    const chromeY = Math.min(beltAt(r0)[0], beltAt(f0)[0], def.low[2][2]) - 0.07;
+    for (const side of [-1, 1]) car.add(box(f0 - r0, 0.035, 0.02, basic('#dfe4ff'), (r0 + f0) / 2, chromeY, side * (def.low[2][3] + 0.015)));
   }
+  if (v?.spoiler) car.add(box(0.42, 0.07, wr * 1.9, lambert('#14152a'), r1 - 0.14, roof + 0.02, 0));
   if (v?.clad) {
     const clad = lambert('#1a1b30');
     for (const side of [-1, 1]) car.add(box((nose - tail) * 0.9, 0.24, 0.05, clad, (nose + tail) / 2, def.low[2][1] + 0.1, side * (def.low[2][3] + 0.02)));

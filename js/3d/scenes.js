@@ -245,6 +245,7 @@ function route(host) {
     obj.position.set(x, 0, z);
     scene.add(obj);
   }
+  const streetLamps = [];
   for (let i = 0; i < 26; i++) {
     const u = (i + 0.5) / 26;
     const p = curve.getPointAt(u);
@@ -253,6 +254,7 @@ function route(host) {
     const l = lamp();
     l.position.set(p.x - tan.z * 3.9 * dir, 0, p.z + tan.x * 3.9 * dir);
     l.rotation.y = Math.atan2(tan.z * dir, -tan.x * dir);
+    streetLamps.push(l);
     scene.add(l);
   }
   const landmark = (obj, x, z, s) => {
@@ -275,8 +277,10 @@ function route(host) {
     const sign = numberSign(String(i + 1).padStart(2, '0'), panel.dataset.short || '');
     sign.position.copy(p);
     sign.rotation.y = Math.atan2(tan.x, tan.z) + Math.PI;
+    const materials = [];
+    sign.traverse((o) => { if (o.material) { o.material.transparent = true; materials.push(o.material); } });
     scene.add(sign);
-    return { u, at: Math.min(1, u + 0.035), sign };
+    return { u, at: Math.min(1, u + 0.035), sign, materials };
   });
 
   const car = buildCar('crossover');
@@ -312,6 +316,9 @@ function route(host) {
     if (wide) look.set(p.x + tan.x * 5, 1.4, p.z + tan.z * 5);
     else look.set(car.position.x + tan.x * 2.5, 1, car.position.z + tan.z * 2.5);
     camera.lookAt(look);
+    // Фонарь ближе машины перечёркивает её и закрывает часть кадра.
+    const toCar = Math.hypot(car.position.x - camera.position.x, car.position.z - camera.position.z);
+    streetLamps.forEach((l) => { l.visible = Math.hypot(l.position.x - camera.position.x, l.position.z - camera.position.z) > toCar + 1.5; });
 
     color.copy(night).lerp(dawn, clamp((smooth - 0.35) / 0.65));
     scene.fog.color.copy(color);
@@ -323,12 +330,12 @@ function route(host) {
     let now = 0;
     const length = curve.getLength();
     const narrow = view.width <= 900;
-    marks.forEach(({ u: m, at, sign }, i) => {
+    marks.forEach(({ u: m, at, sign, materials }, i) => {
       if (u >= m - 0.09) now = i;
       const ahead = (at - u) * length;
-      const lift = clamp((7 - ahead) / 5);
-      sign.position.y = lift * lift * 9;
-      sign.visible = lift < 1;
+      const fade = 1 - clamp((7 - ahead) / 5);
+      materials.forEach((material) => { material.opacity = fade; });
+      sign.visible = fade > 0;
       sign.scale.setScalar(narrow ? 0.62 : 1);
     });
     if (now !== active) {
