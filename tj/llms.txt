@@ -4,7 +4,7 @@
 
 ## Роҳҳои гирифтани мошин
 
-- [Мошин барои таксӣ дар Москва](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/)
+- [Мошин барои таксӣ дар Маскав](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/)
 - [Иҷора бо ҳуқуқи харид](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/arenda-vykup/)
 - [Иҷораи мошин](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/arenda/)
 - [Саволҳои зуд-зуд](https://archonbox-ctrl.github.io/taxipark-site-pages/tj/faq/)

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Подбор автомобиля для такси за 4 шага</title>
-  <meta name="description" content="Ответьте на 4 вопроса — подберём формат: кредит, аренда с выкупом, лизинг или аренда. Без публикации цен.">
+  <title>Подбор автомобиля для такси за 5 шагов</title>
+  <meta name="description" content="Ответьте на 5 вопросов — подберём формат: кредит, аренда с выкупом, лизинг или аренда. Без публикации цен.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://archonbox-ctrl.github.io/taxipark-site-pages/podbor/">
   <link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/taxipark-site-pages/podbor/">
@@ -15,8 +15,8 @@
   
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Высотка">
-  <meta property="og:title" content="Подбор автомобиля для такси за 4 шага">
-  <meta property="og:description" content="Ответьте на 4 вопроса — подберём формат: кредит, аренда с выкупом, лизинг или аренда. Без публикации цен.">
+  <meta property="og:title" content="Подбор автомобиля для такси за 5 шагов">
+  <meta property="og:description" content="Ответьте на 5 вопросов — подберём формат: кредит, аренда с выкупом, лизинг или аренда. Без публикации цен.">
   <meta property="og:url" content="https://archonbox-ctrl.github.io/taxipark-site-pages/podbor/">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:image" content="https://archonbox-ctrl.github.io/taxipark-site-pages/img/og-default.jpg">
@@ -108,12 +108,12 @@
 
     <p class="eyebrow">Подбор формата</p>
     <h1 data-split>Подбор автомобиля для такси</h1>
-    <p class="lead">Ответьте на 4 вопроса — подберём формат под вашу ситуацию. Без цен: условия рассчитываются индивидуально.</p>
+    <p class="lead">Ответьте на 5 вопросов — подберём формат под вашу ситуацию. Без цен: условия рассчитываются индивидуально.</p>
     
     
 <aside class="tip" data-tip>
   <span class="tip-face"><img src="/taxipark-site-pages/img/mascot-face.webp" alt="" width="240" height="240" loading="lazy"></span>
-  <p><b>Михалыч</b><span data-type>Четыре вопроса, и станет понятно, с какого формата начать.</span></p>
+  <p><b>Михалыч</b><span data-type>Пять вопросов, и станет понятно, с чего начать.</span></p>
 </aside>
 
   </div>
@@ -142,14 +142,22 @@
         </div>
       </div>
       <div class="quiz-step">
-        <h2><small>Шаг 3</small>Есть ли свой автомобиль?</h2>
+        <h2><small>Шаг 3</small>Какие у вас права?</h2>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="rights" value="ru"> Российские</label>
+          <label class="quiz-option"><input type="radio" name="rights" value="eaeu"> Киргизии, Беларуси или Казахстана</label>
+          <label class="quiz-option"><input type="radio" name="rights" value="other"> Другой страны</label>
+        </div>
+      </div>
+      <div class="quiz-step">
+        <h2><small>Шаг 4</small>Есть ли свой автомобиль?</h2>
         <div class="quiz-options">
           <label class="quiz-option"><input type="radio" name="car" value="yes"> Да, есть</label>
           <label class="quiz-option"><input type="radio" name="car" value="no"> Нет, нужна машина</label>
         </div>
       </div>
       <div class="quiz-step">
-        <h2><small>Шаг 4</small>Что важнее в машине?</h2>
+        <h2><small>Шаг 5</small>Что важнее в машине?</h2>
         <div class="quiz-options">
           <label class="quiz-option"><input type="radio" name="priority" value="economy"> Экономия</label>
           <label class="quiz-option"><input type="radio" name="priority" value="comfort"> Комфорт</label>
@@ -162,7 +170,7 @@
       </div>
     </form>
 
-    <div class="quiz-result" data-credit="Кредит: машина сразу в собственности, платёж банку." data-vykup="Аренда с выкупом: работаете и выкупаете по графику." data-lizing="Лизинг: график платежей, в конце срока машина ваша." data-arenda="Аренда: самый простой вход, машина остаётся в парке." data-exp=" Пока стажа меньше трёх лет, водить такси нельзя: подготовьте всё заранее.">
+    <div class="quiz-result" data-credit="Кредит: машина сразу в собственности, платёж банку." data-vykup="Аренда с выкупом: работаете и выкупаете по графику." data-lizing="Лизинг: график платежей, в конце срока машина ваша." data-arenda="Аренда: самый простой вход, машина остаётся в парке." data-stazh="Пока в такси нельзя, нужен стаж 3 года. Не берите машину под такси сейчас: платить придётся сразу, а возить людей нельзя." data-rights="С такими правами в такси пока нельзя: сначала получите российские. Не берите машину под такси, пока не получили их.">
       <h2>Рекомендация</h2>
       <p data-quiz-result-text></p>
       <p><a class="btn" href="#zayavka">Оставить заявку</a></p>
@@ -176,10 +184,6 @@
 
 
 <p class="note">Квиз не обещает одобрение банка или допуск к такси. Результат — рекомендация формата и приглашение к разговору.</p>
-
-
-
-<p>С 1 марта 2026 года для новой записи в региональный реестр такси нужно одно из оснований: баллы локализации за операции, выполненные в России, производство по специнвестконтракту (СПИК) 2022–2025 годов или решение правительства по более новому СПИК. Для машин, которые проходят по баллам, порог с 1 января 2027 года — 3500, с 1 января 2028 года — 3700. Для электромобилей порог установлен ниже — 1500 баллов. Отсрочка: Калининградская область и Сибирь — до 1 марта 2028 года; Дальний Восток и новые регионы — до 1 марта 2030 года. Автомобили, внесённые в реестр до этих дат, могут эксплуатироваться без повторной проверки локализации. Квота для самозанятых: до 25% мест в региональном реестре отводится для личных автомобилей, которые в собственности более шести месяцев. При проверке VIN допуск основывается на коде производителя (первые три символа VIN) и модификации автомобиля. Наличие названия модели в перечне Минпромторга не гарантирует допуск — важна именно модификация. Цены на сайте не публикуются. Стоимость зависит от модели, года выпуска, состояния, первоначального взноса, срока кредита или лизинга и решения банка или лизинговой компании. Все условия считаются индивидуально после консультации.</p>
 
 
 </div>

@@ -67,37 +67,22 @@ export function formatResult(result, ui = {}) {
     return `<p>${label('empty')}</p>`;
   }
 
-  if (result.status === 'found') {
-    const items = result.matches
-      .map(
-        (model) =>
-          `<li><a href="${escapeHtml(model.path)}">${escapeHtml(model.brand)} ${escapeHtml(
-            model.model
-          )}</a> — ${escapeHtml(model.basis)}</li>`
-      )
-      .join('');
-    return [
-      `<h3>${label('found')}: WMI ${escapeHtml(result.wmi)}</h3>`,
-      `<ul>${items}</ul>`,
-      `<p class="check-hint">${label('hint')}</p>`,
-    ].join('');
-  }
-
-  const alternatives = Array.isArray(ui.alts) && ui.alts.length
-    ? `<ul>${ui.alts.map((text) => `<li>${escapeHtml(text)}</li>`).join('')}</ul>`
-    : '';
-
-  const selectedNote = result.selected
-    ? `<p>${escapeHtml(result.selected.brand)} ${escapeHtml(result.selected.model)} — ${escapeHtml(
-        result.selected.basis
-      )}</p>`
-    : '';
+  const found = result.status === 'found';
+  const list = found
+    ? `<ul>${result.matches
+        .map((model) => `<li><a href="${escapeHtml(model.path)}">${escapeHtml(model.brand)} ${escapeHtml(model.model)}</a></li>`)
+        .join('')}</ul>`
+    : `<p>${label('except')}</p>`;
+  const href = found ? '#zayavka' : escapeHtml(ui.quiz ?? '');
 
   return [
-    `<h3>${label('notfound')}: WMI ${escapeHtml(result.wmi)}</h3>`,
-    selectedNote,
-    alternatives,
-    `<p class="check-hint">${label('hint')}</p>`,
+    `<div class="verdict ${found ? 'yes' : 'no'}">`,
+    `<h3>${label(found ? 'yes' : 'no')}</h3>`,
+    `<p class="verdict-tip">${label(found ? 'yesTip' : 'noTip')}</p>`,
+    `<a class="btn" href="${href}">${label(found ? 'yesBtn' : 'noBtn')}</a>`,
+    '</div>',
+    list,
+    `<p class="check-hint">VIN ${escapeHtml(result.wmi)}… · ${label('hint')}</p>`,
   ].join('');
 }
 

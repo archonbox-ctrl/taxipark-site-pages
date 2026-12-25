@@ -4,7 +4,7 @@
 
 ## Способы получить автомобиль
 
-- [Машина под такси в Москве](https://archonbox-ctrl.github.io/taxipark-site-pages/)
+- [Машина для такси в Москве](https://archonbox-ctrl.github.io/taxipark-site-pages/)
 - [Аренда с правом выкупа](https://archonbox-ctrl.github.io/taxipark-site-pages/arenda-s-vykupom/)
 - [Аренда автомобиля](https://archonbox-ctrl.github.io/taxipark-site-pages/arenda/)
 - [Частые вопросы](https://archonbox-ctrl.github.io/taxipark-site-pages/faq/)

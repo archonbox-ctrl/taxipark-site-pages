@@ -36,20 +36,17 @@ function initFilters() {
   const cards = Array.from(grid.querySelectorAll('.model-card'));
   const textInput = form.querySelector('[data-filter-text]');
   const brandSelect = form.querySelector('[data-filter-brand]');
-  const basisSelect = form.querySelector('[data-filter-basis]');
   const counter = document.querySelector('[data-model-count]');
 
   const apply = () => {
     const query = (textInput?.value || '').trim().toLowerCase();
     const brand = brandSelect?.value || '';
-    const basis = basisSelect?.value || '';
     let visible = 0;
 
     cards.forEach((card) => {
       const matchesText = !query || (card.dataset.text || '').toLowerCase().includes(query);
       const matchesBrand = !brand || card.dataset.brand === brand;
-      const matchesBasis = !basis || card.dataset.basis === basis;
-      const show = matchesText && matchesBrand && matchesBasis;
+      const show = matchesText && matchesBrand;
       card.hidden = !show;
       if (show) visible += 1;
     });
@@ -291,9 +288,11 @@ function initQuiz() {
     const answers = collect();
     // Тексты результата приходят из шаблона на языке страницы.
     const choice = answers.goal || 'credit';
-    const base = result?.dataset[choice] || result?.dataset.credit || '';
-    const experience = answers.experience && answers.experience !== 'more3' ? result?.dataset.exp || '' : '';
-    if (resultText) resultText.textContent = base + experience;
+    // Без стажа или с чужими правами формат не советуем: платить пришлось бы, а возить нельзя.
+    let text = result?.dataset[choice] || result?.dataset.credit || '';
+    if (answers.experience && answers.experience !== 'more3') text = result?.dataset.stazh || text;
+    else if (answers.rights === 'other') text = result?.dataset.rights || text;
+    if (resultText) resultText.textContent = text;
     quiz.querySelector('.quiz-form')?.classList.add('quiz-hidden');
     result?.classList.add('show');
     document.dispatchEvent(new CustomEvent('quiz:complete', { detail: { choice } }));

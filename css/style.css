@@ -603,3 +603,22 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
   .js [data-split] .w > span { translate: none; }
   .foot-taxi { animation: none; left: 62%; }
 }
+
+/* Что нужно водителю: чипы на первом экране и три карточки */
+.hero-req { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 18px 0 0; }
+.hero-req li { font: 700 13px/1.35 var(--mono); padding: 8px 12px; background: rgba(11, 14, 36, 0.78); box-shadow: inset 3px 0 0 var(--yellow); }
+.need-grid { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 0; margin: 26px 0 0; }
+.need-grid li { margin: 0; }
+.need-grid h3 { margin: 6px 0 8px; }
+.need-no { font: 800 13px var(--mono); color: var(--yellow); }
+@media (max-width: 760px) { .need-grid { grid-template-columns: 1fr; } }
+
+/* Ответ проверки VIN */
+.verdict { display: grid; gap: 10px; justify-items: start; padding: 18px; margin-bottom: 14px; border: 3px solid; }
+.verdict h3 { margin: 0; font-size: 22px; line-height: 1.25; }
+.verdict.yes { border-color: #49d17d; background: rgba(73, 209, 125, 0.12); }
+.verdict.yes h3 { color: #6ee79b; }
+.verdict.no { border-color: #ff6a2b; background: rgba(255, 106, 43, 0.14); }
+.verdict.no h3 { color: #ff9a6b; }
+.verdict-tip { margin: 0; color: var(--muted); }
+@media (max-width: 760px) { .hero-req { gap: 6px; margin-top: 12px; } .hero-req li { font-size: 12px; padding: 6px 10px; } }
