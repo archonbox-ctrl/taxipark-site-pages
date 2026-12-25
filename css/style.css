@@ -822,3 +822,12 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
   .hero-copy .lead { margin-bottom: 8px; }
 }
 @media (max-width: 400px) { .logo img { width: 34px; height: 34px; } .logo b { font-size: 14px; } .logo { gap: 6px; min-width: 0; } .head-langs { gap: 3px; } .head-langs .lang { min-width: 30px; padding: 0 3px; } .menu-btn { padding: 8px 10px; flex: none; } }
+
+/* Проверка VIN: заголовок и подсказка уже есть в шапке страницы, форма идёт сразу */
+.page-proverka .check-copy { display: none; }
+.page-proverka .check-grid { grid-template-columns: minmax(0, 720px); justify-content: center; }
+/* Таблицы на телефоне помещаются без боковой прокрутки */
+@media (max-width: 560px) {
+  .prose table { min-width: 0; width: 100%; table-layout: fixed; font-size: 12.5px; }
+  .prose th, .prose td { padding: 8px 6px; overflow-wrap: anywhere; hyphens: auto; vertical-align: top; }
+}
