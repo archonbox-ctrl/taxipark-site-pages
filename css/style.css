@@ -899,3 +899,10 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
 }
 /* На узком телефоне все 17 знаков VIN должны быть видны в поле */
 @media (max-width: 420px) { .field-vin input { font-size: 18px !important; letter-spacing: 0.02em; padding-inline: 10px; } }
+/* Готовая фраза для звонка: приезжий водитель читает её по-русски */
+.say { padding: 12px 14px; background: rgba(11, 14, 36, 0.7); box-shadow: inset 3px 0 0 var(--yellow); }
+.say p { margin: 0; }
+.say-title { font-size: 13px; color: var(--muted); }
+.say p.say-ru { margin: 6px 0; font-weight: 700; font-size: 17px; line-height: 1.45; color: var(--snow); }
+.say-latin, .say-translation { font-size: 13px; line-height: 1.45; color: var(--muted); }
+.say-latin { margin-bottom: 6px !important; }
