@@ -4,6 +4,9 @@
  */
 import { initVinCheck } from './vincheck.js';
 
+// Адрес от самого скрипта: сайт может лежать в подпапке, а не в корне домена.
+const asset = (name) => new URL(`../img/${name}`, import.meta.url).href;
+
 function initNavigation() {
   const toggle = document.querySelector('[data-nav-toggle]');
   const nav = document.querySelector('[data-nav]');
@@ -68,7 +71,7 @@ function initFilters() {
 function initPicker() {
   const body = new URLSearchParams(location.search).get('body');
   if (body && /^(sedan|crossover|wagon|hatchback|van|electric)$/.test(body)) {
-    document.querySelectorAll('[data-body-car]').forEach((img) => { img.src = `/img/cars/${body}.webp`; });
+    document.querySelectorAll('[data-body-car]').forEach((img) => { img.src = asset(`cars/${body}.webp`); });
   }
   const form = document.querySelector('[data-picker]');
   if (!form) return;
@@ -267,7 +270,7 @@ function initLeadForm() {
   const mood = (name) => {
     if (!pose) return;
     pose.hidden = !name;
-    if (name) pose.src = `/img/mascot-${name}.webp`;
+    if (name) pose.src = asset(`mascot-${name}.webp`);
   };
   const endpoint = (form.dataset.endpoint || '').trim();
 
@@ -445,7 +448,7 @@ function initQuiz() {
     else if (answers.rights === 'other') { text = result?.dataset.rights || text; suits = false; }
     if (resultText) resultText.textContent = text;
     const pose = quiz.querySelector('[data-quiz-pose]');
-    if (pose) pose.src = `/img/mascot-${suits ? 'yes' : 'no'}.webp`;
+    if (pose) pose.src = asset(`mascot-${suits ? 'yes' : 'no'}.webp`);
     quiz.querySelector('.quiz-form')?.classList.add('quiz-hidden');
     result?.classList.add('show');
     document.dispatchEvent(new CustomEvent('quiz:complete', { detail: { choice } }));

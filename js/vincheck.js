@@ -77,7 +77,7 @@ export function formatResult(result, ui = {}) {
 
   return [
     `<div class="verdict ${found ? 'yes' : 'no'}">`,
-    `<img class="verdict-pose" src="/img/mascot-${found ? 'yes' : 'no'}.webp" alt="" width="${found ? 308 : 207}" height="600">`,
+    `<img class="verdict-pose" src="${new URL(`../img/mascot-${found ? 'yes' : 'no'}.webp`, import.meta.url).href}" alt="" width="${found ? 308 : 207}" height="600">`,
     `<h3>${label(found ? 'yes' : 'no')}</h3>`,
     `<p class="verdict-tip">${label(found ? 'yesTip' : 'noTip')}</p>`,
     `<a class="btn" href="${href}">${label(found ? 'yesBtn' : 'noBtn')}</a>`,
